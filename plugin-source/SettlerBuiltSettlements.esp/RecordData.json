@@ -1,0 +1,28 @@
+{
+  "ModKey": "SettlerBuiltSettlements.esp",
+  "GameRelease": "Fallout4",
+  "ModHeader": {
+    "Flags": [
+      "Small"
+    ],
+    "Stats": {
+      "Version": 0.95
+    },
+    "Author": "DEFAULT",
+    "MasterReferences": [
+      {
+        "Master": "Fallout4.esm",
+        "FileSize": 0
+      },
+      {
+        "Master": "DLCCoast.esm",
+        "FileSize": 0
+      },
+      {
+        "Master": "DLCworkshop03.esm",
+        "FileSize": 0
+      }
+    ],
+    "INTV": "0x01000000"
+  }
+}

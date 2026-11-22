@@ -7,9 +7,9 @@
         "Name": "MagazineRackContainerScript",
         "Properties": [
           {
-            "MutagenObjectType": "ScriptBoolProperty",
-            "Name": "IsSwivelRack",
-            "Data": true
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "BlockWorkshopInteractionKeyword",
+            "Object": "1BDBA6:Fallout4.esm"
           },
           {
             "MutagenObjectType": "ScriptStructListProperty",
@@ -199,13 +199,13 @@
           },
           {
             "MutagenObjectType": "ScriptObjectProperty",
-            "Name": "BlockWorkshopInteractionKeyword",
-            "Object": "1BDBA6:Fallout4.esm"
-          },
-          {
-            "MutagenObjectType": "ScriptObjectProperty",
             "Name": "FeaturedItem",
             "Object": "1B3FAC:Fallout4.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptBoolProperty",
+            "Name": "IsSwivelRack",
+            "Data": true
           },
           {
             "MutagenObjectType": "ScriptObjectProperty",
@@ -214,13 +214,13 @@
           },
           {
             "MutagenObjectType": "ScriptObjectProperty",
-            "Name": "PerkMagKeyword",
-            "Object": "1D4A70:Fallout4.esm"
+            "Name": "MagazineRackContainerNotMagazineMessage",
+            "Object": "1D4A73:Fallout4.esm"
           },
           {
             "MutagenObjectType": "ScriptObjectProperty",
-            "Name": "MagazineRackContainerNotMagazineMessage",
-            "Object": "1D4A73:Fallout4.esm"
+            "Name": "PerkMagKeyword",
+            "Object": "1D4A70:Fallout4.esm"
           }
         ]
       },

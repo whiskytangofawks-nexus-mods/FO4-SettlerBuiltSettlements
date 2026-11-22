@@ -42,11 +42,6 @@
           },
           {
             "MutagenObjectType": "ScriptIntProperty",
-            "Name": "vendorLevel",
-            "Data": 2
-          },
-          {
-            "MutagenObjectType": "ScriptIntProperty",
             "Name": "VendorType",
             "Data": 2
           },
@@ -54,6 +49,11 @@
             "MutagenObjectType": "ScriptObjectProperty",
             "Name": "WorkshopParent",
             "Object": "02058E:Fallout4.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptIntProperty",
+            "Name": "vendorLevel",
+            "Data": 2
           }
         ]
       }
