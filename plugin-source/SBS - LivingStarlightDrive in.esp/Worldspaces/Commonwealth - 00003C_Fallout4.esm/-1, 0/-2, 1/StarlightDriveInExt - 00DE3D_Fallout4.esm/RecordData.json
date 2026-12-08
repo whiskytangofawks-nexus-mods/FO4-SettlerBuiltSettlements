@@ -4200,7 +4200,7 @@
       "Fallout4MajorRecordFlags": [
         "InitiallyDisabled"
       ],
-      "Base": "0008DC:DLCWorkshop02.esm",
+      "Base": "0008DC:DLCworkshop02.esm",
       "EnableParent": {
         "Reference": "000358:SBS - LivingStarlightDrive in.esp",
         "Unknown": "0x000000"
@@ -4221,7 +4221,7 @@
       "Fallout4MajorRecordFlags": [
         "InitiallyDisabled"
       ],
-      "Base": "0008D8:DLCWorkshop02.esm",
+      "Base": "0008D8:DLCworkshop02.esm",
       "EnableParent": {
         "Reference": "000358:SBS - LivingStarlightDrive in.esp",
         "Unknown": "0x000000"
@@ -4242,7 +4242,7 @@
       "Fallout4MajorRecordFlags": [
         "InitiallyDisabled"
       ],
-      "Base": "0008DC:DLCWorkshop02.esm",
+      "Base": "0008DC:DLCworkshop02.esm",
       "EnableParent": {
         "Reference": "000358:SBS - LivingStarlightDrive in.esp",
         "Unknown": "0x000000"
@@ -4263,7 +4263,7 @@
       "Fallout4MajorRecordFlags": [
         "InitiallyDisabled"
       ],
-      "Base": "0008D8:DLCWorkshop02.esm",
+      "Base": "0008D8:DLCworkshop02.esm",
       "EnableParent": {
         "Reference": "000358:SBS - LivingStarlightDrive in.esp",
         "Unknown": "0x000000"

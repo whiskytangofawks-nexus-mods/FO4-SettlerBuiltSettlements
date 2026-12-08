@@ -1205,7 +1205,7 @@
       "Fallout4MajorRecordFlags": [
         "InitiallyDisabled"
       ],
-      "Base": "000937:DLCWorkshop01.esm",
+      "Base": "000937:DLCworkshop01.esm",
       "Layer": "000001:SBS - FalloutTheBedsCastle.esp",
       "EnableParent": {
         "Reference": "0000FC:SBS - FalloutTheBedsCastle.esp",
@@ -1227,7 +1227,7 @@
       "Fallout4MajorRecordFlags": [
         "InitiallyDisabled"
       ],
-      "Base": "0009F4:DLCWorkshop02.esm",
+      "Base": "0009F4:DLCworkshop02.esm",
       "Layer": "000001:SBS - FalloutTheBedsCastle.esp",
       "EnableParent": {
         "Reference": "0000FC:SBS - FalloutTheBedsCastle.esp",
@@ -1271,7 +1271,7 @@
       "Fallout4MajorRecordFlags": [
         "InitiallyDisabled"
       ],
-      "Base": "0008D6:DLCWorkshop02.esm",
+      "Base": "0008D6:DLCworkshop02.esm",
       "Layer": "000001:SBS - FalloutTheBedsCastle.esp",
       "EnableParent": {
         "Reference": "0000FC:SBS - FalloutTheBedsCastle.esp",
@@ -1293,7 +1293,7 @@
       "Fallout4MajorRecordFlags": [
         "InitiallyDisabled"
       ],
-      "Base": "000937:DLCWorkshop01.esm",
+      "Base": "000937:DLCworkshop01.esm",
       "Layer": "000001:SBS - FalloutTheBedsCastle.esp",
       "EnableParent": {
         "Reference": "0000FC:SBS - FalloutTheBedsCastle.esp",
@@ -1315,7 +1315,7 @@
       "Fallout4MajorRecordFlags": [
         "InitiallyDisabled"
       ],
-      "Base": "000937:DLCWorkshop01.esm",
+      "Base": "000937:DLCworkshop01.esm",
       "Layer": "000001:SBS - FalloutTheBedsCastle.esp",
       "EnableParent": {
         "Reference": "0000FC:SBS - FalloutTheBedsCastle.esp",
@@ -1337,7 +1337,7 @@
       "Fallout4MajorRecordFlags": [
         "InitiallyDisabled"
       ],
-      "Base": "000937:DLCWorkshop01.esm",
+      "Base": "000937:DLCworkshop01.esm",
       "Layer": "000001:SBS - FalloutTheBedsCastle.esp",
       "EnableParent": {
         "Reference": "0000FC:SBS - FalloutTheBedsCastle.esp",
@@ -1359,7 +1359,7 @@
       "Fallout4MajorRecordFlags": [
         "InitiallyDisabled"
       ],
-      "Base": "000937:DLCWorkshop01.esm",
+      "Base": "000937:DLCworkshop01.esm",
       "Layer": "000001:SBS - FalloutTheBedsCastle.esp",
       "EnableParent": {
         "Reference": "0000FC:SBS - FalloutTheBedsCastle.esp",
@@ -1381,7 +1381,7 @@
       "Fallout4MajorRecordFlags": [
         "InitiallyDisabled"
       ],
-      "Base": "000937:DLCWorkshop01.esm",
+      "Base": "000937:DLCworkshop01.esm",
       "Layer": "000001:SBS - FalloutTheBedsCastle.esp",
       "EnableParent": {
         "Reference": "0000FC:SBS - FalloutTheBedsCastle.esp",
@@ -1403,7 +1403,7 @@
       "Fallout4MajorRecordFlags": [
         "InitiallyDisabled"
       ],
-      "Base": "000937:DLCWorkshop01.esm",
+      "Base": "000937:DLCworkshop01.esm",
       "Layer": "000001:SBS - FalloutTheBedsCastle.esp",
       "EnableParent": {
         "Reference": "0000FC:SBS - FalloutTheBedsCastle.esp",
@@ -1425,7 +1425,7 @@
       "Fallout4MajorRecordFlags": [
         "InitiallyDisabled"
       ],
-      "Base": "000937:DLCWorkshop01.esm",
+      "Base": "000937:DLCworkshop01.esm",
       "Layer": "000001:SBS - FalloutTheBedsCastle.esp",
       "EnableParent": {
         "Reference": "0000FC:SBS - FalloutTheBedsCastle.esp",
@@ -1447,7 +1447,7 @@
       "Fallout4MajorRecordFlags": [
         "InitiallyDisabled"
       ],
-      "Base": "000937:DLCWorkshop01.esm",
+      "Base": "000937:DLCworkshop01.esm",
       "Layer": "000001:SBS - FalloutTheBedsCastle.esp",
       "EnableParent": {
         "Reference": "0000FC:SBS - FalloutTheBedsCastle.esp",
@@ -1469,7 +1469,7 @@
       "Fallout4MajorRecordFlags": [
         "InitiallyDisabled"
       ],
-      "Base": "000937:DLCWorkshop01.esm",
+      "Base": "000937:DLCworkshop01.esm",
       "Layer": "000001:SBS - FalloutTheBedsCastle.esp",
       "EnableParent": {
         "Reference": "0000FC:SBS - FalloutTheBedsCastle.esp",
@@ -1491,7 +1491,7 @@
       "Fallout4MajorRecordFlags": [
         "InitiallyDisabled"
       ],
-      "Base": "000937:DLCWorkshop01.esm",
+      "Base": "000937:DLCworkshop01.esm",
       "Layer": "000001:SBS - FalloutTheBedsCastle.esp",
       "EnableParent": {
         "Reference": "0000FC:SBS - FalloutTheBedsCastle.esp",
@@ -1513,7 +1513,7 @@
       "Fallout4MajorRecordFlags": [
         "InitiallyDisabled"
       ],
-      "Base": "000937:DLCWorkshop01.esm",
+      "Base": "000937:DLCworkshop01.esm",
       "Layer": "000001:SBS - FalloutTheBedsCastle.esp",
       "EnableParent": {
         "Reference": "0000FC:SBS - FalloutTheBedsCastle.esp",
@@ -1535,7 +1535,7 @@
       "Fallout4MajorRecordFlags": [
         "InitiallyDisabled"
       ],
-      "Base": "000937:DLCWorkshop01.esm",
+      "Base": "000937:DLCworkshop01.esm",
       "Layer": "000001:SBS - FalloutTheBedsCastle.esp",
       "EnableParent": {
         "Reference": "0000FC:SBS - FalloutTheBedsCastle.esp",
@@ -1557,7 +1557,7 @@
       "Fallout4MajorRecordFlags": [
         "InitiallyDisabled"
       ],
-      "Base": "000937:DLCWorkshop01.esm",
+      "Base": "000937:DLCworkshop01.esm",
       "Layer": "000001:SBS - FalloutTheBedsCastle.esp",
       "EnableParent": {
         "Reference": "0000FC:SBS - FalloutTheBedsCastle.esp",
@@ -1579,7 +1579,7 @@
       "Fallout4MajorRecordFlags": [
         "InitiallyDisabled"
       ],
-      "Base": "000937:DLCWorkshop01.esm",
+      "Base": "000937:DLCworkshop01.esm",
       "Layer": "000001:SBS - FalloutTheBedsCastle.esp",
       "EnableParent": {
         "Reference": "0000FC:SBS - FalloutTheBedsCastle.esp",
@@ -1601,7 +1601,7 @@
       "Fallout4MajorRecordFlags": [
         "InitiallyDisabled"
       ],
-      "Base": "000937:DLCWorkshop01.esm",
+      "Base": "000937:DLCworkshop01.esm",
       "Layer": "000001:SBS - FalloutTheBedsCastle.esp",
       "EnableParent": {
         "Reference": "0000FC:SBS - FalloutTheBedsCastle.esp",
@@ -1623,7 +1623,7 @@
       "Fallout4MajorRecordFlags": [
         "InitiallyDisabled"
       ],
-      "Base": "000937:DLCWorkshop01.esm",
+      "Base": "000937:DLCworkshop01.esm",
       "Layer": "000001:SBS - FalloutTheBedsCastle.esp",
       "EnableParent": {
         "Reference": "0000FC:SBS - FalloutTheBedsCastle.esp",
@@ -1645,7 +1645,7 @@
       "Fallout4MajorRecordFlags": [
         "InitiallyDisabled"
       ],
-      "Base": "000937:DLCWorkshop01.esm",
+      "Base": "000937:DLCworkshop01.esm",
       "Layer": "000001:SBS - FalloutTheBedsCastle.esp",
       "EnableParent": {
         "Reference": "0000FC:SBS - FalloutTheBedsCastle.esp",
@@ -1667,7 +1667,7 @@
       "Fallout4MajorRecordFlags": [
         "InitiallyDisabled"
       ],
-      "Base": "000937:DLCWorkshop01.esm",
+      "Base": "000937:DLCworkshop01.esm",
       "Layer": "000001:SBS - FalloutTheBedsCastle.esp",
       "EnableParent": {
         "Reference": "0000FC:SBS - FalloutTheBedsCastle.esp",
@@ -1689,7 +1689,7 @@
       "Fallout4MajorRecordFlags": [
         "InitiallyDisabled"
       ],
-      "Base": "000937:DLCWorkshop01.esm",
+      "Base": "000937:DLCworkshop01.esm",
       "Layer": "000001:SBS - FalloutTheBedsCastle.esp",
       "EnableParent": {
         "Reference": "0000FC:SBS - FalloutTheBedsCastle.esp",
@@ -1711,7 +1711,7 @@
       "Fallout4MajorRecordFlags": [
         "InitiallyDisabled"
       ],
-      "Base": "000937:DLCWorkshop01.esm",
+      "Base": "000937:DLCworkshop01.esm",
       "Layer": "000001:SBS - FalloutTheBedsCastle.esp",
       "EnableParent": {
         "Reference": "0000FC:SBS - FalloutTheBedsCastle.esp",
@@ -1733,7 +1733,7 @@
       "Fallout4MajorRecordFlags": [
         "InitiallyDisabled"
       ],
-      "Base": "000937:DLCWorkshop01.esm",
+      "Base": "000937:DLCworkshop01.esm",
       "Layer": "000001:SBS - FalloutTheBedsCastle.esp",
       "EnableParent": {
         "Reference": "0000FC:SBS - FalloutTheBedsCastle.esp",
@@ -1755,7 +1755,7 @@
       "Fallout4MajorRecordFlags": [
         "InitiallyDisabled"
       ],
-      "Base": "00093B:DLCWorkshop01.esm",
+      "Base": "00093B:DLCworkshop01.esm",
       "Layer": "000001:SBS - FalloutTheBedsCastle.esp",
       "EnableParent": {
         "Reference": "0000FC:SBS - FalloutTheBedsCastle.esp",
@@ -1777,7 +1777,7 @@
       "Fallout4MajorRecordFlags": [
         "InitiallyDisabled"
       ],
-      "Base": "000937:DLCWorkshop01.esm",
+      "Base": "000937:DLCworkshop01.esm",
       "Layer": "000001:SBS - FalloutTheBedsCastle.esp",
       "EnableParent": {
         "Reference": "0000FC:SBS - FalloutTheBedsCastle.esp",
@@ -1799,7 +1799,7 @@
       "Fallout4MajorRecordFlags": [
         "InitiallyDisabled"
       ],
-      "Base": "00093B:DLCWorkshop01.esm",
+      "Base": "00093B:DLCworkshop01.esm",
       "Layer": "000001:SBS - FalloutTheBedsCastle.esp",
       "EnableParent": {
         "Reference": "0000FC:SBS - FalloutTheBedsCastle.esp",
