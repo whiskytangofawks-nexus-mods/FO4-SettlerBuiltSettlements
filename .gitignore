@@ -11,3 +11,5 @@
 !/meshes/**
 !/.github/
 !/.github/**
+!/fomod/
+!/fomod/**
