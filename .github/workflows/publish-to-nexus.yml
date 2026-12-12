@@ -85,7 +85,7 @@ jobs:
           file_id: ${{ env.file_id }}
           filename: ${{ env.zip }}
           display_name: ${{ env.name }}
-          description: "The framework and every settlement plan, with an installer. The framework needs Settlement Menu Manager, Far Harbor and Vault-Tec Workshop; each plan needs only its own DLC, and the installer offers a plan only when they are installed."
+          description: ${{ env.description }}
           primary_mod_manager_download: ${{ env.primary }}
           version: ${{ env.version }}
           changelog: ${{ github.event.release.body }}
