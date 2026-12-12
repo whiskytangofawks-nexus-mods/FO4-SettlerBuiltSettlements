@@ -1,0 +1,475 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://qconsulting.ca/fo3/ModConfig5.0.xsd">
+	<moduleName>Settler Built Settlements</moduleName>
+	<requiredInstallFiles>
+		<file source="SettlerBuiltSettlements.esp" destination="SettlerBuiltSettlements.esp"/>
+		<folder source="Scripts" destination="Scripts"/>
+		<folder source="meshes" destination="meshes"/>
+	</requiredInstallFiles>
+	<installSteps order="Explicit">
+		<installStep name="Settlement plans">
+			<optionalFileGroups order="Explicit">
+				<group name="Zed410's Living Commonwealth" type="SelectAny">
+					<plugins order="Explicit">
+						<plugin name="Abernathy Farm">
+							<description>Zed410's lived-in settlement plan for Abernathy Farm. Needs DLCworkshop01.esm, DLCCoast.esm, DLCworkshop03.esm.</description>
+							<files>
+								<file source="SBS -  LivingAbernathyFarm.esp" destination="SBS -  LivingAbernathyFarm.esp"/>
+							</files>
+							<typeDescriptor>
+								<dependencyType>
+									<defaultType name="NotUsable"/>
+									<patterns>
+										<pattern>
+											<dependencies operator="And">
+												<fileDependency file="DLCworkshop01.esm" state="Active"/>
+												<fileDependency file="DLCCoast.esm" state="Active"/>
+												<fileDependency file="DLCworkshop03.esm" state="Active"/>
+											</dependencies>
+											<type name="Recommended"/>
+										</pattern>
+									</patterns>
+								</dependencyType>
+							</typeDescriptor>
+						</plugin>
+						<plugin name="Coastal Cottage">
+							<description>Zed410's lived-in settlement plan for Coastal Cottage. Needs DLCworkshop01.esm, DLCCoast.esm, DLCworkshop02.esm.</description>
+							<files>
+								<file source="SBS - LivingCoastalCottage.esp" destination="SBS - LivingCoastalCottage.esp"/>
+							</files>
+							<typeDescriptor>
+								<dependencyType>
+									<defaultType name="NotUsable"/>
+									<patterns>
+										<pattern>
+											<dependencies operator="And">
+												<fileDependency file="DLCworkshop01.esm" state="Active"/>
+												<fileDependency file="DLCCoast.esm" state="Active"/>
+												<fileDependency file="DLCworkshop02.esm" state="Active"/>
+											</dependencies>
+											<type name="Recommended"/>
+										</pattern>
+									</patterns>
+								</dependencyType>
+							</typeDescriptor>
+						</plugin>
+						<plugin name="County Crossing">
+							<description>Zed410's lived-in settlement plan for County Crossing. Needs DLCworkshop01.esm, DLCCoast.esm.</description>
+							<files>
+								<file source="SBS - LivingCountyCrossing.esp" destination="SBS - LivingCountyCrossing.esp"/>
+							</files>
+							<typeDescriptor>
+								<dependencyType>
+									<defaultType name="NotUsable"/>
+									<patterns>
+										<pattern>
+											<dependencies operator="And">
+												<fileDependency file="DLCworkshop01.esm" state="Active"/>
+												<fileDependency file="DLCCoast.esm" state="Active"/>
+											</dependencies>
+											<type name="Recommended"/>
+										</pattern>
+									</patterns>
+								</dependencyType>
+							</typeDescriptor>
+						</plugin>
+						<plugin name="Croup Manor">
+							<description>Zed410's lived-in settlement plan for Croup Manor. Needs DLCworkshop01.esm, DLCCoast.esm, DLCworkshop02.esm.</description>
+							<files>
+								<file source="SBS - LivingCroupManor.esp" destination="SBS - LivingCroupManor.esp"/>
+							</files>
+							<typeDescriptor>
+								<dependencyType>
+									<defaultType name="NotUsable"/>
+									<patterns>
+										<pattern>
+											<dependencies operator="And">
+												<fileDependency file="DLCworkshop01.esm" state="Active"/>
+												<fileDependency file="DLCCoast.esm" state="Active"/>
+												<fileDependency file="DLCworkshop02.esm" state="Active"/>
+											</dependencies>
+											<type name="Recommended"/>
+										</pattern>
+									</patterns>
+								</dependencyType>
+							</typeDescriptor>
+						</plugin>
+						<plugin name="Egret Tours Marina">
+							<description>Zed410's lived-in settlement plan for Egret Tours Marina. Needs DLCworkshop01.esm, DLCCoast.esm, DLCworkshop02.esm, DLCworkshop03.esm.</description>
+							<files>
+								<file source="SBS - LivingMarinaEgretTour.esp" destination="SBS - LivingMarinaEgretTour.esp"/>
+							</files>
+							<typeDescriptor>
+								<dependencyType>
+									<defaultType name="NotUsable"/>
+									<patterns>
+										<pattern>
+											<dependencies operator="And">
+												<fileDependency file="DLCworkshop01.esm" state="Active"/>
+												<fileDependency file="DLCCoast.esm" state="Active"/>
+												<fileDependency file="DLCworkshop02.esm" state="Active"/>
+												<fileDependency file="DLCworkshop03.esm" state="Active"/>
+											</dependencies>
+											<type name="Recommended"/>
+										</pattern>
+									</patterns>
+								</dependencyType>
+							</typeDescriptor>
+						</plugin>
+						<plugin name="Finch Farm">
+							<description>Zed410's lived-in settlement plan for Finch Farm. Needs DLCworkshop01.esm, DLCCoast.esm, DLCworkshop02.esm, DLCworkshop03.esm, DLCNukaWorld.esm.</description>
+							<files>
+								<file source="SBS - LivingFinchFarm.esp" destination="SBS - LivingFinchFarm.esp"/>
+							</files>
+							<typeDescriptor>
+								<dependencyType>
+									<defaultType name="NotUsable"/>
+									<patterns>
+										<pattern>
+											<dependencies operator="And">
+												<fileDependency file="DLCworkshop01.esm" state="Active"/>
+												<fileDependency file="DLCCoast.esm" state="Active"/>
+												<fileDependency file="DLCworkshop02.esm" state="Active"/>
+												<fileDependency file="DLCworkshop03.esm" state="Active"/>
+												<fileDependency file="DLCNukaWorld.esm" state="Active"/>
+											</dependencies>
+											<type name="Recommended"/>
+										</pattern>
+									</patterns>
+								</dependencyType>
+							</typeDescriptor>
+						</plugin>
+						<plugin name="Graygarden">
+							<description>Zed410's lived-in settlement plan for Graygarden. Needs DLCworkshop01.esm, DLCCoast.esm, DLCworkshop02.esm.</description>
+							<files>
+								<file source="SBS - LivingGraygarden.esp" destination="SBS - LivingGraygarden.esp"/>
+							</files>
+							<typeDescriptor>
+								<dependencyType>
+									<defaultType name="NotUsable"/>
+									<patterns>
+										<pattern>
+											<dependencies operator="And">
+												<fileDependency file="DLCworkshop01.esm" state="Active"/>
+												<fileDependency file="DLCCoast.esm" state="Active"/>
+												<fileDependency file="DLCworkshop02.esm" state="Active"/>
+											</dependencies>
+											<type name="Recommended"/>
+										</pattern>
+									</patterns>
+								</dependencyType>
+							</typeDescriptor>
+						</plugin>
+						<plugin name="Hangman's Alley">
+							<description>Zed410's lived-in settlement plan for Hangman's Alley. Needs DLCworkshop01.esm, DLCCoast.esm, DLCworkshop03.esm.</description>
+							<files>
+								<file source="SBS - LivingHangmanAlley.esp" destination="SBS - LivingHangmanAlley.esp"/>
+							</files>
+							<typeDescriptor>
+								<dependencyType>
+									<defaultType name="NotUsable"/>
+									<patterns>
+										<pattern>
+											<dependencies operator="And">
+												<fileDependency file="DLCworkshop01.esm" state="Active"/>
+												<fileDependency file="DLCCoast.esm" state="Active"/>
+												<fileDependency file="DLCworkshop03.esm" state="Active"/>
+											</dependencies>
+											<type name="Recommended"/>
+										</pattern>
+									</patterns>
+								</dependencyType>
+							</typeDescriptor>
+						</plugin>
+						<plugin name="Jamaica Plain">
+							<description>Zed410's lived-in settlement plan for Jamaica Plain. Needs DLCworkshop01.esm, DLCCoast.esm.</description>
+							<files>
+								<file source="SBS - LivingJamaicaPlain.esp" destination="SBS - LivingJamaicaPlain.esp"/>
+							</files>
+							<typeDescriptor>
+								<dependencyType>
+									<defaultType name="NotUsable"/>
+									<patterns>
+										<pattern>
+											<dependencies operator="And">
+												<fileDependency file="DLCworkshop01.esm" state="Active"/>
+												<fileDependency file="DLCCoast.esm" state="Active"/>
+											</dependencies>
+											<type name="Recommended"/>
+										</pattern>
+									</patterns>
+								</dependencyType>
+							</typeDescriptor>
+						</plugin>
+						<plugin name="Kingsport Lighthouse">
+							<description>Zed410's lived-in settlement plan for Kingsport Lighthouse. Needs DLCworkshop01.esm, DLCCoast.esm, DLCworkshop02.esm, DLCworkshop03.esm.</description>
+							<files>
+								<file source="SBS - LivingKingsportLighthouse.esp" destination="SBS - LivingKingsportLighthouse.esp"/>
+							</files>
+							<typeDescriptor>
+								<dependencyType>
+									<defaultType name="NotUsable"/>
+									<patterns>
+										<pattern>
+											<dependencies operator="And">
+												<fileDependency file="DLCworkshop01.esm" state="Active"/>
+												<fileDependency file="DLCCoast.esm" state="Active"/>
+												<fileDependency file="DLCworkshop02.esm" state="Active"/>
+												<fileDependency file="DLCworkshop03.esm" state="Active"/>
+											</dependencies>
+											<type name="Recommended"/>
+										</pattern>
+									</patterns>
+								</dependencyType>
+							</typeDescriptor>
+						</plugin>
+						<plugin name="Nordhagen Beach">
+							<description>Zed410's lived-in settlement plan for Nordhagen Beach. Needs DLCworkshop01.esm, DLCCoast.esm, DLCworkshop02.esm, DLCworkshop03.esm.</description>
+							<files>
+								<file source="SBS - LivingNordHagenBeach.esp" destination="SBS - LivingNordHagenBeach.esp"/>
+							</files>
+							<typeDescriptor>
+								<dependencyType>
+									<defaultType name="NotUsable"/>
+									<patterns>
+										<pattern>
+											<dependencies operator="And">
+												<fileDependency file="DLCworkshop01.esm" state="Active"/>
+												<fileDependency file="DLCCoast.esm" state="Active"/>
+												<fileDependency file="DLCworkshop02.esm" state="Active"/>
+												<fileDependency file="DLCworkshop03.esm" state="Active"/>
+											</dependencies>
+											<type name="Recommended"/>
+										</pattern>
+									</patterns>
+								</dependencyType>
+							</typeDescriptor>
+						</plugin>
+						<plugin name="Oberland Station">
+							<description>Zed410's lived-in settlement plan for Oberland Station. Needs DLCworkshop01.esm, DLCCoast.esm, DLCworkshop02.esm, DLCworkshop03.esm.</description>
+							<files>
+								<file source="SBS - LivingOberlandStation.esp" destination="SBS - LivingOberlandStation.esp"/>
+							</files>
+							<typeDescriptor>
+								<dependencyType>
+									<defaultType name="NotUsable"/>
+									<patterns>
+										<pattern>
+											<dependencies operator="And">
+												<fileDependency file="DLCworkshop01.esm" state="Active"/>
+												<fileDependency file="DLCCoast.esm" state="Active"/>
+												<fileDependency file="DLCworkshop02.esm" state="Active"/>
+												<fileDependency file="DLCworkshop03.esm" state="Active"/>
+											</dependencies>
+											<type name="Recommended"/>
+										</pattern>
+									</patterns>
+								</dependencyType>
+							</typeDescriptor>
+						</plugin>
+						<plugin name="Outpost Zimonja">
+							<description>Zed410's lived-in settlement plan for Outpost Zimonja. Needs DLCworkshop01.esm, DLCCoast.esm, DLCworkshop02.esm.</description>
+							<files>
+								<file source="SBS - LivingOutpostZimonja.esp" destination="SBS - LivingOutpostZimonja.esp"/>
+							</files>
+							<typeDescriptor>
+								<dependencyType>
+									<defaultType name="NotUsable"/>
+									<patterns>
+										<pattern>
+											<dependencies operator="And">
+												<fileDependency file="DLCworkshop01.esm" state="Active"/>
+												<fileDependency file="DLCCoast.esm" state="Active"/>
+												<fileDependency file="DLCworkshop02.esm" state="Active"/>
+											</dependencies>
+											<type name="Recommended"/>
+										</pattern>
+									</patterns>
+								</dependencyType>
+							</typeDescriptor>
+						</plugin>
+						<plugin name="Somerville Place">
+							<description>Zed410's lived-in settlement plan for Somerville Place. Needs DLCworkshop01.esm, DLCCoast.esm, DLCworkshop02.esm.</description>
+							<files>
+								<file source="SBS - LivingSomervillePlace.esp" destination="SBS - LivingSomervillePlace.esp"/>
+							</files>
+							<typeDescriptor>
+								<dependencyType>
+									<defaultType name="NotUsable"/>
+									<patterns>
+										<pattern>
+											<dependencies operator="And">
+												<fileDependency file="DLCworkshop01.esm" state="Active"/>
+												<fileDependency file="DLCCoast.esm" state="Active"/>
+												<fileDependency file="DLCworkshop02.esm" state="Active"/>
+											</dependencies>
+											<type name="Recommended"/>
+										</pattern>
+									</patterns>
+								</dependencyType>
+							</typeDescriptor>
+						</plugin>
+						<plugin name="Starlight Drive-In">
+							<description>Zed410's lived-in settlement plan for Starlight Drive-In. Needs DLCworkshop01.esm, DLCCoast.esm, DLCworkshop02.esm, DLCworkshop03.esm.</description>
+							<files>
+								<file source="SBS - LivingStarlightDrive in.esp" destination="SBS - LivingStarlightDrive in.esp"/>
+							</files>
+							<typeDescriptor>
+								<dependencyType>
+									<defaultType name="NotUsable"/>
+									<patterns>
+										<pattern>
+											<dependencies operator="And">
+												<fileDependency file="DLCworkshop01.esm" state="Active"/>
+												<fileDependency file="DLCCoast.esm" state="Active"/>
+												<fileDependency file="DLCworkshop02.esm" state="Active"/>
+												<fileDependency file="DLCworkshop03.esm" state="Active"/>
+											</dependencies>
+											<type name="Recommended"/>
+										</pattern>
+									</patterns>
+								</dependencyType>
+							</typeDescriptor>
+						</plugin>
+						<plugin name="Sunshine Tidings">
+							<description>Zed410's lived-in settlement plan for Sunshine Tidings. Needs DLCworkshop01.esm, DLCCoast.esm, DLCworkshop02.esm, DLCworkshop03.esm, DLCNukaWorld.esm.</description>
+							<files>
+								<file source="SBS - LivingSunshineTindings.esp" destination="SBS - LivingSunshineTindings.esp"/>
+							</files>
+							<typeDescriptor>
+								<dependencyType>
+									<defaultType name="NotUsable"/>
+									<patterns>
+										<pattern>
+											<dependencies operator="And">
+												<fileDependency file="DLCworkshop01.esm" state="Active"/>
+												<fileDependency file="DLCCoast.esm" state="Active"/>
+												<fileDependency file="DLCworkshop02.esm" state="Active"/>
+												<fileDependency file="DLCworkshop03.esm" state="Active"/>
+												<fileDependency file="DLCNukaWorld.esm" state="Active"/>
+											</dependencies>
+											<type name="Recommended"/>
+										</pattern>
+									</patterns>
+								</dependencyType>
+							</typeDescriptor>
+						</plugin>
+						<plugin name="Taffington Boathouse">
+							<description>Zed410's lived-in settlement plan for Taffington Boathouse. Needs DLCworkshop01.esm, DLCCoast.esm, DLCworkshop02.esm.</description>
+							<files>
+								<file source="SBS - LivingTaffington.esp" destination="SBS - LivingTaffington.esp"/>
+							</files>
+							<typeDescriptor>
+								<dependencyType>
+									<defaultType name="NotUsable"/>
+									<patterns>
+										<pattern>
+											<dependencies operator="And">
+												<fileDependency file="DLCworkshop01.esm" state="Active"/>
+												<fileDependency file="DLCCoast.esm" state="Active"/>
+												<fileDependency file="DLCworkshop02.esm" state="Active"/>
+											</dependencies>
+											<type name="Recommended"/>
+										</pattern>
+									</patterns>
+								</dependencyType>
+							</typeDescriptor>
+						</plugin>
+						<plugin name="Tenpines Bluff">
+							<description>Zed410's lived-in settlement plan for Tenpines Bluff. Needs DLCworkshop01.esm, DLCCoast.esm, DLCworkshop02.esm.</description>
+							<files>
+								<file source="SBS - LivingTenpinesBluff.esp" destination="SBS - LivingTenpinesBluff.esp"/>
+							</files>
+							<typeDescriptor>
+								<dependencyType>
+									<defaultType name="NotUsable"/>
+									<patterns>
+										<pattern>
+											<dependencies operator="And">
+												<fileDependency file="DLCworkshop01.esm" state="Active"/>
+												<fileDependency file="DLCCoast.esm" state="Active"/>
+												<fileDependency file="DLCworkshop02.esm" state="Active"/>
+											</dependencies>
+											<type name="Recommended"/>
+										</pattern>
+									</patterns>
+								</dependencyType>
+							</typeDescriptor>
+						</plugin>
+						<plugin name="The Slog">
+							<description>Zed410's lived-in settlement plan for The Slog. Needs DLCworkshop01.esm, DLCCoast.esm, DLCworkshop02.esm, DLCworkshop03.esm, DLCNukaWorld.esm.</description>
+							<files>
+								<file source="SBS - LivingTheSlog.esp" destination="SBS - LivingTheSlog.esp"/>
+							</files>
+							<typeDescriptor>
+								<dependencyType>
+									<defaultType name="NotUsable"/>
+									<patterns>
+										<pattern>
+											<dependencies operator="And">
+												<fileDependency file="DLCworkshop01.esm" state="Active"/>
+												<fileDependency file="DLCCoast.esm" state="Active"/>
+												<fileDependency file="DLCworkshop02.esm" state="Active"/>
+												<fileDependency file="DLCworkshop03.esm" state="Active"/>
+												<fileDependency file="DLCNukaWorld.esm" state="Active"/>
+											</dependencies>
+											<type name="Recommended"/>
+										</pattern>
+									</patterns>
+								</dependencyType>
+							</typeDescriptor>
+						</plugin>
+					</plugins>
+				</group>
+				<group name="Other plans" type="SelectAny">
+					<plugins order="Explicit">
+						<plugin name="PerfektMind's Sanctuary">
+							<description>PerfektMind's settlement plan for Sanctuary Hills. Needs DLCRobot.esm, DLCworkshop01.esm, DLCCoast.esm, DLCworkshop02.esm, DLCworkshop03.esm, DLCNukaWorld.esm.</description>
+							<files>
+								<file source="SBS - PerfektSanctuary.esp" destination="SBS - PerfektSanctuary.esp"/>
+							</files>
+							<typeDescriptor>
+								<dependencyType>
+									<defaultType name="NotUsable"/>
+									<patterns>
+										<pattern>
+											<dependencies operator="And">
+												<fileDependency file="DLCRobot.esm" state="Active"/>
+												<fileDependency file="DLCworkshop01.esm" state="Active"/>
+												<fileDependency file="DLCCoast.esm" state="Active"/>
+												<fileDependency file="DLCworkshop02.esm" state="Active"/>
+												<fileDependency file="DLCworkshop03.esm" state="Active"/>
+												<fileDependency file="DLCNukaWorld.esm" state="Active"/>
+											</dependencies>
+											<type name="Recommended"/>
+										</pattern>
+									</patterns>
+								</dependencyType>
+							</typeDescriptor>
+						</plugin>
+						<plugin name="FalloutTheBeds' Castle">
+							<description>FalloutTheBeds' settlement plan for the Castle. Needs DLCworkshop01.esm, DLCworkshop02.esm.</description>
+							<files>
+								<file source="SBS - FalloutTheBedsCastle.esp" destination="SBS - FalloutTheBedsCastle.esp"/>
+							</files>
+							<typeDescriptor>
+								<dependencyType>
+									<defaultType name="NotUsable"/>
+									<patterns>
+										<pattern>
+											<dependencies operator="And">
+												<fileDependency file="DLCworkshop01.esm" state="Active"/>
+												<fileDependency file="DLCworkshop02.esm" state="Active"/>
+											</dependencies>
+											<type name="Recommended"/>
+										</pattern>
+									</patterns>
+								</dependencyType>
+							</typeDescriptor>
+						</plugin>
+					</plugins>
+				</group>
+			</optionalFileGroups>
+		</installStep>
+	</installSteps>
+</config>
