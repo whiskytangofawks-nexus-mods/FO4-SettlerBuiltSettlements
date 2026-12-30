@@ -24,6 +24,8 @@ WORKBENCH = '091FD4:Fallout4.esm'
 POWER_CONNECTION = '054BA4:Fallout4.esm'
 POWER_VALUES = frozenset({'00032E:Fallout4.esm', '24A03A:Fallout4.esm'})
 VENDOR_INCOME = '10C847:Fallout4.esm'
+# The menu's own Special, and Building Supplies, which only a patch to the main menu shows.
+MENUS = ('11FBD3:Fallout4.esm', f'000F9A:{FRAMEWORK}')
 SCRAP_FILTER = '106D8F:Fallout4.esm'
 RARE = '2074A6:Fallout4.esm'
 CONTAINER = 'cont'
@@ -250,7 +252,7 @@ def _recipe(settings: Settings, counts: Mapping[str, int], cells: Iterable[Cell]
         'Conditions': [
             _condition('GetWorkshopObjectCount', supplies, 0),
             *(_condition('GetInCell', cell.body['FormKey'], 1.0, 'OR') for cell in cells)],
-        'CreatedObject': supplies, 'WorkbenchKeyword': '05A0C8:Fallout4.esm', 'Categories': [f'000F9A:{FRAMEWORK}'],
+        'CreatedObject': supplies, 'WorkbenchKeyword': '05A0C8:Fallout4.esm', 'Categories': [*MENUS],
         'CreatedObjectCounts': [{'Count': 1, 'Priority': 200}]}
 
 
