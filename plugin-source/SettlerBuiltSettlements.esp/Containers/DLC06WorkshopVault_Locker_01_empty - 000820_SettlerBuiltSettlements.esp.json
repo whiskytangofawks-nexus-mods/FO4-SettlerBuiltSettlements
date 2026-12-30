@@ -18,20 +18,6 @@
     "File": "SetDressing\\Vault\\Vault_Locker_01.nif",
     "Data": "0x040000000400000000000000020000000100000026173F656464730085669892FF7B39066464730085669892E192ECE664647300856698920F2C2A00646473001CDB88C583D47EAB6267736DDEA906F7"
   },
-  "Items": [
-    {
-      "Item": {
-        "Item": "05859B:Fallout4.esm",
-        "Count": 1
-      }
-    },
-    {
-      "Item": {
-        "Item": "0585A6:Fallout4.esm",
-        "Count": 1
-      }
-    }
-  ],
   "Flags": [
     "AllowSoundsWhenAnimation",
     "Respawns"

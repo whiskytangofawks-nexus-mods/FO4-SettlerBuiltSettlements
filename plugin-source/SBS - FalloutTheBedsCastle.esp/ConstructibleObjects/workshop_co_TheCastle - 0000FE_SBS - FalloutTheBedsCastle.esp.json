@@ -28,6 +28,14 @@
   "Conditions": [
     {
       "MutagenObjectType": "ConditionFloat",
+      "Data": {
+        "MutagenObjectType": "FunctionConditionData",
+        "Function": "GetWorkshopObjectCount",
+        "ParameterOneRecord": "0000FD:SBS - FalloutTheBedsCastle.esp"
+      }
+    },
+    {
+      "MutagenObjectType": "ConditionFloat",
       "Flags": [
         "OR"
       ],

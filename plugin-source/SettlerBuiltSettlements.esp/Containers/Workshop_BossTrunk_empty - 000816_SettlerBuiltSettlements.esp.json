@@ -14,26 +14,6 @@
     "File": "SetDressing\\SteamerTrunk\\SteamerTrunk.nif",
     "Data": "0x04000000040000000000000002000000010000000BFDDB1564647300188A8F21D291DD7664647300188A8F21CC78089664647300188A8F21CDE992D8646473001CDB88C5DFAA6C6F6267736D74052D82"
   },
-  "Items": [
-    {
-      "Item": {
-        "Item": "0192FA:Fallout4.esm",
-        "Count": 1
-      }
-    },
-    {
-      "Item": {
-        "Item": "05859B:Fallout4.esm",
-        "Count": 1
-      }
-    },
-    {
-      "Item": {
-        "Item": "0585A7:Fallout4.esm",
-        "Count": 1
-      }
-    }
-  ],
   "Flags": [
     "AllowSoundsWhenAnimation"
   ],
