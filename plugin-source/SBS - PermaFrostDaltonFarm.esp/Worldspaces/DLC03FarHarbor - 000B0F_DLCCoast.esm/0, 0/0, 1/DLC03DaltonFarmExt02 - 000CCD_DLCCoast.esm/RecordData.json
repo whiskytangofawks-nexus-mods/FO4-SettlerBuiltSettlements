@@ -1,0 +1,4313 @@
+{
+  "FormKey": "000CCD:DLCCoast.esm",
+  "IsCompressed": true,
+  "MajorRecordFlagsRaw": 262144,
+  "VersionControl": 2760877,
+  "EditorID": "DLC03DaltonFarmExt02",
+  "Version2": 4,
+  "Fallout4MajorRecordFlags": [
+    "Compressed"
+  ],
+  "Flags": [
+    "HasWater"
+  ],
+  "PreVisFilesTimestamp": 8365,
+  "InPreVisFileOf": "000CCC:DLCCoast.esm",
+  "PreCombinedFilesTimestamp": 8365,
+  "Grid": {
+    "Point": "0, 14",
+    "Flags": "-1344236288"
+  },
+  "MaxHeightData": {
+    "Offset": 512.0,
+    "HeightMap": [
+      [
+        1,
+        1,
+        9,
+        9,
+        6,
+        7,
+        4,
+        4,
+        12,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        1,
+        11,
+        10,
+        6,
+        4,
+        8,
+        12,
+        12,
+        9,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        1,
+        1,
+        10,
+        6,
+        10,
+        10,
+        14,
+        9,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        1,
+        8,
+        9,
+        9,
+        1,
+        6,
+        13,
+        8,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        2,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        5,
+        8,
+        7,
+        7,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        2,
+        2,
+        2,
+        2,
+        2,
+        1,
+        1,
+        8,
+        9,
+        7,
+        7,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        1,
+        1,
+        6,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        3,
+        3,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        3,
+        3,
+        3,
+        2,
+        2,
+        2,
+        2,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2,
+        2,
+        2,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        3,
+        3,
+        3,
+        2,
+        2,
+        2,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2,
+        2,
+        2,
+        2,
+        2,
+        3,
+        3,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        1,
+        9,
+        9,
+        1,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        3,
+        3,
+        3,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        3,
+        2,
+        2,
+        2,
+        2,
+        7,
+        10,
+        9,
+        1,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        3,
+        3,
+        3,
+        3,
+        2,
+        2,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        3,
+        2,
+        2,
+        2,
+        2,
+        9,
+        11,
+        7,
+        8,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        2,
+        2,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        3,
+        2,
+        2,
+        2,
+        2,
+        10,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        2,
+        2,
+        2,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        3,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        2,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0
+      ],
+      [
+        3,
+        3,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        2,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        2,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        3,
+        3,
+        3,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        2,
+        2,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        3,
+        3,
+        3,
+        4,
+        4,
+        2,
+        2,
+        2,
+        2,
+        2,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        4,
+        4,
+        3,
+        3,
+        3,
+        4,
+        4,
+        3,
+        3,
+        3,
+        3,
+        3,
+        1,
+        2
+      ],
+      [
+        4,
+        4,
+        4,
+        4,
+        4,
+        3,
+        3,
+        2,
+        2,
+        2,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        5,
+        5,
+        4,
+        3,
+        3,
+        3
+      ],
+      [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        3,
+        4,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        4,
+        3,
+        3,
+        3
+      ],
+      [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        3,
+        3,
+        3,
+        3,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        4,
+        4,
+        3,
+        3
+      ],
+      [
+        4,
+        4,
+        4,
+        4,
+        5,
+        5,
+        5,
+        5,
+        4,
+        4,
+        4,
+        4,
+        4,
+        3,
+        3,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        4,
+        3,
+        3
+      ],
+      [
+        4,
+        4,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        4,
+        4,
+        4,
+        4,
+        4,
+        3,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        5,
+        5,
+        6,
+        6,
+        5,
+        5,
+        5,
+        5,
+        4,
+        3
+      ],
+      [
+        4,
+        4,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        5,
+        5,
+        6,
+        6,
+        6,
+        5,
+        5,
+        5,
+        5,
+        3
+      ],
+      [
+        5,
+        5,
+        5,
+        5,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        5,
+        6,
+        6,
+        6,
+        6,
+        5,
+        5,
+        5,
+        5,
+        5
+      ],
+      [
+        5,
+        5,
+        5,
+        5,
+        4,
+        4,
+        5,
+        5,
+        5,
+        5,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        11,
+        8,
+        4,
+        4,
+        5,
+        6,
+        6,
+        6,
+        6,
+        5,
+        5,
+        5,
+        5,
+        5
+      ],
+      [
+        4,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        4,
+        4,
+        3,
+        4,
+        4,
+        4,
+        4,
+        4,
+        10,
+        8,
+        4,
+        4,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5
+      ],
+      [
+        4,
+        5,
+        5,
+        5,
+        5,
+        5,
+        4,
+        5,
+        5,
+        5,
+        4,
+        4,
+        3,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5
+      ],
+      [
+        4,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        3,
+        3,
+        4,
+        4,
+        4,
+        4,
+        7,
+        8,
+        4,
+        4,
+        4,
+        4,
+        4,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5
+      ],
+      [
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        3,
+        3,
+        3,
+        4,
+        4,
+        4,
+        4,
+        7,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        4
+      ],
+      [
+        4,
+        5,
+        5,
+        5,
+        4,
+        4,
+        5,
+        5,
+        5,
+        5,
+        5,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        6,
+        7,
+        7,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        8,
+        6,
+        5,
+        4,
+        4,
+        4
+      ]
+    ]
+  },
+  "WaterHeight": 3.4028235e+38,
+  "Regions": [
+    "03B3EE:DLCCoast.esm",
+    "04DFE9:DLCCoast.esm",
+    "044170:DLCCoast.esm",
+    "00ADA4:DLCCoast.esm",
+    "2388E1:Fallout4.esm",
+    "053D13:DLCCoast.esm"
+  ],
+  "Location": "038EAE:DLCCoast.esm",
+  "PhysicsReferences": [
+    "02D847:DLCCoast.esm",
+    "03D4B5:DLCCoast.esm",
+    "03D4B2:DLCCoast.esm",
+    "03D4B4:DLCCoast.esm",
+    "03D4B3:DLCCoast.esm",
+    "039CCB:DLCCoast.esm",
+    "03D4B6:DLCCoast.esm"
+  ],
+  "CombinedMeshes": [
+    176306026,
+    316928405,
+    425316049,
+    462555487,
+    524771173,
+    662107564,
+    736777074,
+    850632099,
+    851700405,
+    883756055,
+    942779081,
+    1001525887,
+    1043282813,
+    1250047850,
+    1499057873,
+    1735849388,
+    1810518898,
+    1924373923,
+    2016520905,
+    2305947850,
+    2572799697,
+    2809591212,
+    2999184053,
+    3162491634,
+    3646541521
+  ],
+  "CombinedMeshReferences": [
+    {
+      "Reference": "007DF5:DLCCoast.esm",
+      "CombinedMesh": 1924373923
+    },
+    {
+      "Reference": "003EEE:DLCCoast.esm",
+      "CombinedMesh": 462555487
+    },
+    {
+      "Reference": "003F0E:DLCCoast.esm",
+      "CombinedMesh": 176306026
+    },
+    {
+      "Reference": "039CBF:DLCCoast.esm",
+      "CombinedMesh": 662107564
+    },
+    {
+      "Reference": "039CD4:DLCCoast.esm",
+      "CombinedMesh": 2809591212
+    },
+    {
+      "Reference": "004515:DLCCoast.esm",
+      "CombinedMesh": 662107564
+    },
+    {
+      "Reference": "003EF7:DLCCoast.esm",
+      "CombinedMesh": 2016520905
+    },
+    {
+      "Reference": "003EFC:DLCCoast.esm",
+      "CombinedMesh": 1250047850
+    },
+    {
+      "Reference": "007DEC:DLCCoast.esm",
+      "CombinedMesh": 1499057873
+    },
+    {
+      "Reference": "03D490:DLCCoast.esm",
+      "CombinedMesh": 3646541521
+    },
+    {
+      "Reference": "003EF9:DLCCoast.esm",
+      "CombinedMesh": 942779081
+    },
+    {
+      "Reference": "007E03:DLCCoast.esm",
+      "CombinedMesh": 1735849388
+    },
+    {
+      "Reference": "00451B:DLCCoast.esm",
+      "CombinedMesh": 524771173
+    },
+    {
+      "Reference": "006453:DLCCoast.esm",
+      "CombinedMesh": 524771173
+    },
+    {
+      "Reference": "007DE9:DLCCoast.esm",
+      "CombinedMesh": 425316049
+    },
+    {
+      "Reference": "003F19:DLCCoast.esm",
+      "CombinedMesh": 1924373923
+    },
+    {
+      "Reference": "007DFB:DLCCoast.esm",
+      "CombinedMesh": 1499057873
+    },
+    {
+      "Reference": "03D48C:DLCCoast.esm",
+      "CombinedMesh": 425316049
+    },
+    {
+      "Reference": "039CDA:DLCCoast.esm",
+      "CombinedMesh": 1499057873
+    },
+    {
+      "Reference": "006452:DLCCoast.esm",
+      "CombinedMesh": 524771173
+    },
+    {
+      "Reference": "003EF8:DLCCoast.esm",
+      "CombinedMesh": 942779081
+    },
+    {
+      "Reference": "003EF3:DLCCoast.esm",
+      "CombinedMesh": 2016520905
+    },
+    {
+      "Reference": "007E02:DLCCoast.esm",
+      "CombinedMesh": 662107564
+    },
+    {
+      "Reference": "003F13:DLCCoast.esm",
+      "CombinedMesh": 662107564
+    },
+    {
+      "Reference": "003F18:DLCCoast.esm",
+      "CombinedMesh": 850632099
+    },
+    {
+      "Reference": "039CC9:DLCCoast.esm",
+      "CombinedMesh": 425316049
+    },
+    {
+      "Reference": "026A29:DLCCoast.esm",
+      "CombinedMesh": 425316049
+    },
+    {
+      "Reference": "026A67:DLCCoast.esm",
+      "CombinedMesh": 1924373923
+    },
+    {
+      "Reference": "03D48D:DLCCoast.esm",
+      "CombinedMesh": 425316049
+    },
+    {
+      "Reference": "003EEF:DLCCoast.esm",
+      "CombinedMesh": 316928405
+    },
+    {
+      "Reference": "026A2C:DLCCoast.esm",
+      "CombinedMesh": 176306026
+    },
+    {
+      "Reference": "007DF4:DLCCoast.esm",
+      "CombinedMesh": 1810518898
+    },
+    {
+      "Reference": "039CD5:DLCCoast.esm",
+      "CombinedMesh": 2809591212
+    },
+    {
+      "Reference": "03D488:DLCCoast.esm",
+      "CombinedMesh": 425316049
+    },
+    {
+      "Reference": "007DED:DLCCoast.esm",
+      "CombinedMesh": 1499057873
+    },
+    {
+      "Reference": "004514:DLCCoast.esm",
+      "CombinedMesh": 2016520905
+    },
+    {
+      "Reference": "003EFD:DLCCoast.esm",
+      "CombinedMesh": 1924373923
+    },
+    {
+      "Reference": "05705F:DLCCoast.esm",
+      "CombinedMesh": 3162491634
+    },
+    {
+      "Reference": "03D491:DLCCoast.esm",
+      "CombinedMesh": 425316049
+    },
+    {
+      "Reference": "026A10:DLCCoast.esm",
+      "CombinedMesh": 2016520905
+    },
+    {
+      "Reference": "026A70:DLCCoast.esm",
+      "CombinedMesh": 1499057873
+    },
+    {
+      "Reference": "003F07:DLCCoast.esm",
+      "CombinedMesh": 736777074
+    },
+    {
+      "Reference": "03D48B:DLCCoast.esm",
+      "CombinedMesh": 425316049
+    },
+    {
+      "Reference": "039CD6:DLCCoast.esm",
+      "CombinedMesh": 2809591212
+    },
+    {
+      "Reference": "026A2F:DLCCoast.esm",
+      "CombinedMesh": 425316049
+    },
+    {
+      "Reference": "007DF7:DLCCoast.esm",
+      "CombinedMesh": 1499057873
+    },
+    {
+      "Reference": "03D492:DLCCoast.esm",
+      "CombinedMesh": 425316049
+    },
+    {
+      "Reference": "057057:DLCCoast.esm",
+      "CombinedMesh": 425316049
+    },
+    {
+      "Reference": "003EF5:DLCCoast.esm",
+      "CombinedMesh": 942779081
+    },
+    {
+      "Reference": "00451C:DLCCoast.esm",
+      "CombinedMesh": 2016520905
+    },
+    {
+      "Reference": "004517:DLCCoast.esm",
+      "CombinedMesh": 1924373923
+    },
+    {
+      "Reference": "006454:DLCCoast.esm",
+      "CombinedMesh": 942779081
+    },
+    {
+      "Reference": "039CC1:DLCCoast.esm",
+      "CombinedMesh": 662107564
+    },
+    {
+      "Reference": "039CCA:DLCCoast.esm",
+      "CombinedMesh": 425316049
+    },
+    {
+      "Reference": "03D497:DLCCoast.esm",
+      "CombinedMesh": 1043282813
+    },
+    {
+      "Reference": "003F1B:DLCCoast.esm",
+      "CombinedMesh": 2305947850
+    },
+    {
+      "Reference": "004519:DLCCoast.esm",
+      "CombinedMesh": 662107564
+    },
+    {
+      "Reference": "007E01:DLCCoast.esm",
+      "CombinedMesh": 1735849388
+    },
+    {
+      "Reference": "003EFB:DLCCoast.esm",
+      "CombinedMesh": 883756055
+    },
+    {
+      "Reference": "003EF0:DLCCoast.esm",
+      "CombinedMesh": 176306026
+    },
+    {
+      "Reference": "00645A:DLCCoast.esm",
+      "CombinedMesh": 942779081
+    },
+    {
+      "Reference": "006451:DLCCoast.esm",
+      "CombinedMesh": 524771173
+    },
+    {
+      "Reference": "03D48E:DLCCoast.esm",
+      "CombinedMesh": 425316049
+    },
+    {
+      "Reference": "03D54B:DLCCoast.esm",
+      "CombinedMesh": 2016520905
+    },
+    {
+      "Reference": "039CD8:DLCCoast.esm",
+      "CombinedMesh": 425316049
+    },
+    {
+      "Reference": "026A2A:DLCCoast.esm",
+      "CombinedMesh": 1924373923
+    },
+    {
+      "Reference": "007DF2:DLCCoast.esm",
+      "CombinedMesh": 1499057873
+    },
+    {
+      "Reference": "00450B:DLCCoast.esm",
+      "CombinedMesh": 2016520905
+    },
+    {
+      "Reference": "003F11:DLCCoast.esm",
+      "CombinedMesh": 1001525887
+    },
+    {
+      "Reference": "039CC0:DLCCoast.esm",
+      "CombinedMesh": 662107564
+    },
+    {
+      "Reference": "004518:DLCCoast.esm",
+      "CombinedMesh": 850632099
+    },
+    {
+      "Reference": "003EF1:DLCCoast.esm",
+      "CombinedMesh": 462555487
+    },
+    {
+      "Reference": "003EFA:DLCCoast.esm",
+      "CombinedMesh": 176306026
+    },
+    {
+      "Reference": "026A0E:DLCCoast.esm",
+      "CombinedMesh": 2016520905
+    },
+    {
+      "Reference": "039CD9:DLCCoast.esm",
+      "CombinedMesh": 1810518898
+    },
+    {
+      "Reference": "03D48F:DLCCoast.esm",
+      "CombinedMesh": 2572799697
+    },
+    {
+      "Reference": "038EE5:DLCCoast.esm",
+      "CombinedMesh": 942779081
+    },
+    {
+      "Reference": "03D54A:DLCCoast.esm",
+      "CombinedMesh": 942779081
+    },
+    {
+      "Reference": "007DF3:DLCCoast.esm",
+      "CombinedMesh": 1499057873
+    },
+    {
+      "Reference": "007DF8:DLCCoast.esm",
+      "CombinedMesh": 1735849388
+    },
+    {
+      "Reference": "026A40:DLCCoast.esm",
+      "CombinedMesh": 425316049
+    },
+    {
+      "Reference": "039CD7:DLCCoast.esm",
+      "CombinedMesh": 662107564
+    },
+    {
+      "Reference": "003F0D:DLCCoast.esm",
+      "CombinedMesh": 176306026
+    },
+    {
+      "Reference": "007DEB:DLCCoast.esm",
+      "CombinedMesh": 1499057873
+    },
+    {
+      "Reference": "026A21:DLCCoast.esm",
+      "CombinedMesh": 942779081
+    },
+    {
+      "Reference": "026A24:DLCCoast.esm",
+      "CombinedMesh": 850632099
+    },
+    {
+      "Reference": "007DF6:DLCCoast.esm",
+      "CombinedMesh": 425316049
+    },
+    {
+      "Reference": "007DFD:DLCCoast.esm",
+      "CombinedMesh": 1735849388
+    },
+    {
+      "Reference": "057058:DLCCoast.esm",
+      "CombinedMesh": 851700405
+    },
+    {
+      "Reference": "03D489:DLCCoast.esm",
+      "CombinedMesh": 425316049
+    },
+    {
+      "Reference": "03D48A:DLCCoast.esm",
+      "CombinedMesh": 1499057873
+    },
+    {
+      "Reference": "03D493:DLCCoast.esm",
+      "CombinedMesh": 425316049
+    },
+    {
+      "Reference": "039CCE:DLCCoast.esm",
+      "CombinedMesh": 425316049
+    },
+    {
+      "Reference": "026A25:DLCCoast.esm",
+      "CombinedMesh": 425316049
+    },
+    {
+      "Reference": "026A26:DLCCoast.esm",
+      "CombinedMesh": 1043282813
+    },
+    {
+      "Reference": "026A27:DLCCoast.esm",
+      "CombinedMesh": 736777074
+    },
+    {
+      "Reference": "026A28:DLCCoast.esm",
+      "CombinedMesh": 736777074
+    },
+    {
+      "Reference": "026A2B:DLCCoast.esm",
+      "CombinedMesh": 1924373923
+    },
+    {
+      "Reference": "006455:DLCCoast.esm",
+      "CombinedMesh": 942779081
+    },
+    {
+      "Reference": "007DEF:DLCCoast.esm",
+      "CombinedMesh": 1499057873
+    },
+    {
+      "Reference": "003EF4:DLCCoast.esm",
+      "CombinedMesh": 2016520905
+    },
+    {
+      "Reference": "05705A:DLCCoast.esm",
+      "CombinedMesh": 425316049
+    },
+    {
+      "Reference": "05705C:DLCCoast.esm",
+      "CombinedMesh": 2999184053
+    },
+    {
+      "Reference": "05705E:DLCCoast.esm",
+      "CombinedMesh": 2572799697
+    }
+  ],
+  "MajorFlags": [
+    "0x40000"
+  ],
+  "Temporary": [
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "00082C:SBS - PermaFrostDaltonFarm.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "22C663:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostDaltonFarm.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "038EA8:DLCCoast.esm"
+        }
+      ],
+      "Position": "3113.1064, 58117.11, 1060.5592",
+      "Rotation": "0, 0, 4.3973207"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "00082D:SBS - PermaFrostDaltonFarm.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "000A99:DLCworkshop01.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostDaltonFarm.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "038EA8:DLCCoast.esm"
+        }
+      ],
+      "Position": "3192.4363, 57873.715, 1060.5592",
+      "Rotation": "0, 0, -3.4566703"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "00082E:SBS - PermaFrostDaltonFarm.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "000A99:DLCworkshop01.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostDaltonFarm.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "038EA8:DLCCoast.esm"
+        }
+      ],
+      "Position": "3511.8179, 57655.684, 1061.7463",
+      "Rotation": "0, 0, -4.247625"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "00082F:SBS - PermaFrostDaltonFarm.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "22C663:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostDaltonFarm.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "038EA8:DLCCoast.esm"
+        }
+      ],
+      "Position": "3282.975, 57770.426, 1061.7463",
+      "Rotation": "0, 0, 2.0355604"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000830:SBS - PermaFrostDaltonFarm.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "22C663:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostDaltonFarm.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "038EA8:DLCCoast.esm"
+        }
+      ],
+      "Position": "3650.7327, 57646.54, 1060.6003",
+      "Rotation": "0, 0, 1.2444389"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000831:SBS - PermaFrostDaltonFarm.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "0E0BB2:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostDaltonFarm.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "038EA8:DLCCoast.esm"
+        }
+      ],
+      "Position": "3190.4465, 58209.633, 947.26495",
+      "Rotation": "0, 0, 5.968128"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000832:SBS - PermaFrostDaltonFarm.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "0E0BB2:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostDaltonFarm.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "038EA8:DLCCoast.esm"
+        }
+      ],
+      "Position": "3271.5723, 57890.477, 948.4521",
+      "Rotation": "0, 0, 5.177164"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000833:SBS - PermaFrostDaltonFarm.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "0E0BB2:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostDaltonFarm.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "038EA8:DLCCoast.esm"
+        }
+      ],
+      "Position": "3557.3447, 57722.832, 947.3061",
+      "Rotation": "0, 0, 4.3860373"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000834:SBS - PermaFrostDaltonFarm.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "0E0B85:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostDaltonFarm.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "038EA8:DLCCoast.esm"
+        }
+      ],
+      "Position": "3154.123, 58197.79, 1060.5592",
+      "Rotation": "0, 0, 2.8265357"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000835:SBS - PermaFrostDaltonFarm.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "0E0B84:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostDaltonFarm.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "038EA8:DLCCoast.esm"
+        }
+      ],
+      "Position": "3032.4246, 58158.125, 1060.5592",
+      "Rotation": "0, 0, 2.8265216"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000836:SBS - PermaFrostDaltonFarm.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "21060C:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostDaltonFarm.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "038EA8:DLCCoast.esm"
+        }
+      ],
+      "Position": "3131.587, 57853.883, 1060.5592",
+      "Rotation": "0, 0, 1.2557257"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000837:SBS - PermaFrostDaltonFarm.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "21060C:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostDaltonFarm.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "038EA8:DLCCoast.esm"
+        }
+      ],
+      "Position": "3483.1328, 57598.47, 1061.7463",
+      "Rotation": "0, 0, 0.46477458"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000838:SBS - PermaFrostDaltonFarm.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "0E0B87:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostDaltonFarm.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "038EA8:DLCCoast.esm"
+        }
+      ],
+      "Position": "3731.8723, 57606.434, 1060.6003",
+      "Rotation": "0, 0, 4.3860307"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000839:SBS - PermaFrostDaltonFarm.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "0E0B86:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostDaltonFarm.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "038EA8:DLCCoast.esm"
+        }
+      ],
+      "Position": "3690.8362, 57727.676, 1060.6003",
+      "Rotation": "0, 0, 4.3860307"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "00083A:SBS - PermaFrostDaltonFarm.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "1A90C4:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostDaltonFarm.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "038EA8:DLCCoast.esm"
+        }
+      ],
+      "Position": "3035.2341, 58095.24, 1088.0935",
+      "Rotation": "0, 0, 1.2739465"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "00085A:SBS - PermaFrostDaltonFarm.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "1A90C4:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostDaltonFarm.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "038EA8:DLCCoast.esm"
+        }
+      ],
+      "Position": "3242.3123, 57697.312, 1089.2806",
+      "Rotation": "0, 0, 0.43959832"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000860:SBS - PermaFrostDaltonFarm.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "1A90C4:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostDaltonFarm.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "038EA8:DLCCoast.esm"
+        }
+      ],
+      "Position": "3676.4136, 57569.89, 1088.1346",
+      "Rotation": "0, 0, 5.9268465"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000861:SBS - PermaFrostDaltonFarm.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "054574:DLCCoast.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostDaltonFarm.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "038EA8:DLCCoast.esm"
+        }
+      ],
+      "Position": "3439.5203, 61259.434, 1091.3293",
+      "Rotation": "0, 0, 0.650515"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000862:SBS - PermaFrostDaltonFarm.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "VirtualMachineAdapter": {
+        "Scripts": [
+          {
+            "Name": "DefaultDisableHavokOnLoad"
+          }
+        ]
+      },
+      "Base": "000918:DLCworkshop01.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostDaltonFarm.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "038EA8:DLCCoast.esm"
+        }
+      ],
+      "Position": "3517.4153, 61425.16, 1042.8816",
+      "Rotation": "0, 0, 5.3912044"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000863:SBS - PermaFrostDaltonFarm.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "09762E:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostDaltonFarm.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "038EA8:DLCCoast.esm"
+        }
+      ],
+      "Position": "3398.9639, 61274.5, 1297.8713",
+      "Rotation": "0, 0, -0.1924758"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000864:SBS - PermaFrostDaltonFarm.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "0E0B99:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostDaltonFarm.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "038EA8:DLCCoast.esm"
+        }
+      ],
+      "Position": "3294.1152, 61290.277, 1282.5747",
+      "Rotation": "0, 0, 3.8659232"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000865:SBS - PermaFrostDaltonFarm.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "143AD1:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostDaltonFarm.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "038EA8:DLCCoast.esm"
+        }
+      ],
+      "Position": "3245.73, 61348.86, 1107.3293",
+      "Rotation": "0, 0, 6.4126015"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000866:SBS - PermaFrostDaltonFarm.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "0E0B99:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostDaltonFarm.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "038EA8:DLCCoast.esm"
+        }
+      ],
+      "Position": "3378.0286, 61388.74, 1105.2567",
+      "Rotation": "0, 0, 6.8914285"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000867:SBS - PermaFrostDaltonFarm.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "VirtualMachineAdapter": {
+        "Scripts": [
+          {
+            "Name": "DefaultDisableHavokOnLoad"
+          }
+        ]
+      },
+      "Base": "000918:DLCworkshop01.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostDaltonFarm.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "038EA8:DLCCoast.esm"
+        }
+      ],
+      "Position": "2891.9077, 60862.984, 1107.3055",
+      "Rotation": "0, 0, 5.3338"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000868:SBS - PermaFrostDaltonFarm.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "00088A:DLCworkshop02.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostDaltonFarm.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "038EA8:DLCCoast.esm"
+        }
+      ],
+      "Position": "3339.289, 61267.28, 1117.3293",
+      "Rotation": "0, 0, -5.938111"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000869:SBS - PermaFrostDaltonFarm.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "00088A:DLCworkshop02.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostDaltonFarm.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "038EA8:DLCCoast.esm"
+        }
+      ],
+      "Position": "3322.876, 61273.984, 1118.3293",
+      "Rotation": "0, 0, 0.65052605"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "00086A:SBS - PermaFrostDaltonFarm.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "VirtualMachineAdapter": {
+        "Scripts": [
+          {
+            "Name": "DefaultDisableHavokOnLoad"
+          }
+        ]
+      },
+      "Base": "000806:SettlerBuiltSettlements.esp",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostDaltonFarm.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "038EA8:DLCCoast.esm"
+        }
+      ],
+      "Position": "3678.114, 60923.22, 1107.3293",
+      "Rotation": "0, 0, 0.7107284"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "00086B:SBS - PermaFrostDaltonFarm.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "00161F:DLCCoast.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostDaltonFarm.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "038EA8:DLCCoast.esm"
+        }
+      ],
+      "Position": "3866.6196, 60698.336, 1291.4185",
+      "Rotation": "0, 0, -4.0704675"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "00086C:SBS - PermaFrostDaltonFarm.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "00088A:DLCworkshop02.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostDaltonFarm.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "038EA8:DLCCoast.esm"
+        }
+      ],
+      "Position": "3472.5815, 61301.8, 1121.3293",
+      "Rotation": "0, 0, -3.9222536"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "00086D:SBS - PermaFrostDaltonFarm.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "097609:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostDaltonFarm.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "038EA8:DLCCoast.esm"
+        }
+      ],
+      "Position": "2972.2256, 60741.6, 1202.6923",
+      "Rotation": "0, 0, 3.7564862"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "00086E:SBS - PermaFrostDaltonFarm.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "00091A:DLCworkshop01.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostDaltonFarm.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "038EA8:DLCCoast.esm"
+        }
+      ],
+      "Position": "3392.0037, 61312.32, 1110.9182",
+      "Rotation": "0, 0, 5.0680375"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "00086F:SBS - PermaFrostDaltonFarm.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "VirtualMachineAdapter": {
+        "Scripts": [
+          {
+            "Name": "DefaultDisableHavokOnLoad"
+          }
+        ]
+      },
+      "Base": "000806:SettlerBuiltSettlements.esp",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostDaltonFarm.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "038EA8:DLCCoast.esm"
+        }
+      ],
+      "Position": "3052.9395, 60776.496, 1107.3685",
+      "Rotation": "0, 0, 3.9823523"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000870:SBS - PermaFrostDaltonFarm.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "VirtualMachineAdapter": {
+        "Scripts": [
+          {
+            "Name": "DefaultDisableHavokOnLoad"
+          }
+        ]
+      },
+      "Base": "000806:SettlerBuiltSettlements.esp",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostDaltonFarm.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "038EA8:DLCCoast.esm"
+        }
+      ],
+      "Position": "3738.5132, 60532.445, 1107.3685",
+      "Rotation": "0, 0, 2.7671216"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000871:SBS - PermaFrostDaltonFarm.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "VirtualMachineAdapter": {
+        "Scripts": [
+          {
+            "Name": "DefaultDisableHavokOnLoad"
+          }
+        ]
+      },
+      "Base": "000918:DLCworkshop01.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostDaltonFarm.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "038EA8:DLCCoast.esm"
+        }
+      ],
+      "Position": "3670.9575, 60411.164, 1107.3685",
+      "Rotation": "0, 0, 5.4822326"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000872:SBS - PermaFrostDaltonFarm.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "VirtualMachineAdapter": {
+        "Scripts": [
+          {
+            "Name": "DefaultDisableHavokOnLoad"
+          }
+        ]
+      },
+      "Base": "000816:SettlerBuiltSettlements.esp",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostDaltonFarm.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "038EA8:DLCCoast.esm"
+        }
+      ],
+      "Position": "3733.3926, 60682.707, 1107.3293",
+      "Rotation": "0, 0, 0.6754574"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000873:SBS - PermaFrostDaltonFarm.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "0E0B99:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostDaltonFarm.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "038EA8:DLCCoast.esm"
+        }
+      ],
+      "Position": "3367.9163, 61396.19, 1071.7146",
+      "Rotation": "0, 0, -0.8783404"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000874:SBS - PermaFrostDaltonFarm.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "0025E1:DLCCoast.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostDaltonFarm.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "038EA8:DLCCoast.esm"
+        }
+      ],
+      "Position": "2819.9392, 60471.266, 1052.8092",
+      "Rotation": "0, 0, 6.486616"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000875:SBS - PermaFrostDaltonFarm.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "001514:DLCCoast.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostDaltonFarm.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "038EA8:DLCCoast.esm"
+        }
+      ],
+      "Position": "3094.1946, 60806.17, 1310.1045",
+      "Rotation": "0, 0, 0.6554522"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000876:SBS - PermaFrostDaltonFarm.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "00161D:DLCCoast.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostDaltonFarm.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "038EA8:DLCCoast.esm"
+        }
+      ],
+      "Position": "3824.7385, 60570.42, 1248.8396",
+      "Rotation": "0, 0, 0.77268136"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000877:SBS - PermaFrostDaltonFarm.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "VirtualMachineAdapter": {
+        "Scripts": [
+          {
+            "Name": "DefaultDisableHavokOnLoad"
+          }
+        ]
+      },
+      "Base": "00080C:SettlerBuiltSettlements.esp",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostDaltonFarm.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "038EA8:DLCCoast.esm"
+        }
+      ],
+      "Position": "3318.5447, 61401.543, 1107.3293",
+      "Rotation": "0, 0, 0.6256952"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000878:SBS - PermaFrostDaltonFarm.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "VirtualMachineAdapter": {
+        "Scripts": [
+          {
+            "Name": "DefaultDisableHavokOnLoad"
+          }
+        ]
+      },
+      "Base": "000809:SettlerBuiltSettlements.esp",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostDaltonFarm.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "038EA8:DLCCoast.esm"
+        }
+      ],
+      "Position": "2934.105, 60918.184, 1107.3685",
+      "Rotation": "0, 0, 3.7786677"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000879:SBS - PermaFrostDaltonFarm.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "0E0B99:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostDaltonFarm.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "038EA8:DLCCoast.esm"
+        }
+      ],
+      "Position": "3467.045, 61324.973, 1232.0753",
+      "Rotation": "0, 0, 2.143409"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "00087A:SBS - PermaFrostDaltonFarm.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "00088A:DLCworkshop02.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostDaltonFarm.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "038EA8:DLCCoast.esm"
+        }
+      ],
+      "Position": "3457.2642, 61291.234, 1121.3292",
+      "Rotation": "0, 0, -0.58235437"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "00087B:SBS - PermaFrostDaltonFarm.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "002B79:DLCCoast.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostDaltonFarm.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "038EA8:DLCCoast.esm"
+        }
+      ],
+      "Position": "3649.4739, 60952.54, 1107.3293",
+      "Rotation": "0, 0, 0.68319994"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "00087C:SBS - PermaFrostDaltonFarm.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "000C6E:DLCworkshop01.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostDaltonFarm.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "038EA8:DLCCoast.esm"
+        }
+      ],
+      "Position": "3391.385, 61289.59, 1114.3293",
+      "Rotation": "0, 0, 2.2024276"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "00087D:SBS - PermaFrostDaltonFarm.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "VirtualMachineAdapter": {
+        "Scripts": [
+          {
+            "Name": "DefaultDisableHavokOnLoad"
+          }
+        ]
+      },
+      "Base": "000805:SettlerBuiltSettlements.esp",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostDaltonFarm.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "038EA8:DLCCoast.esm"
+        }
+      ],
+      "Position": "2923.8098, 60822.273, 1107.4302",
+      "Rotation": "0, 0, 2.90206"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "00087E:SBS - PermaFrostDaltonFarm.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "000919:DLCworkshop01.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostDaltonFarm.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "038EA8:DLCCoast.esm"
+        }
+      ],
+      "Position": "3176.3274, 60772.727, 1147.8951",
+      "Rotation": "0, 0, 6.053149"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "00087F:SBS - PermaFrostDaltonFarm.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "000E81:DLCworkshop01.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostDaltonFarm.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "038EA8:DLCCoast.esm"
+        }
+      ],
+      "Position": "3400.609, 61268.582, 1115.2722",
+      "Rotation": "0, 0, 4.5109677"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000880:SBS - PermaFrostDaltonFarm.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "VirtualMachineAdapter": {
+        "Scripts": [
+          {
+            "Name": "DefaultDisableHavokOnLoad"
+          }
+        ]
+      },
+      "Base": "000812:SettlerBuiltSettlements.esp",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostDaltonFarm.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "038EA8:DLCCoast.esm"
+        }
+      ],
+      "Position": "3297.3806, 61435.32, 1107.3293",
+      "Rotation": "0, 0, 0.66203356"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000881:SBS - PermaFrostDaltonFarm.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "VirtualMachineAdapter": {
+        "Scripts": [
+          {
+            "Name": "DefaultDisableHavokOnLoad"
+          }
+        ]
+      },
+      "Base": "00080F:SettlerBuiltSettlements.esp",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostDaltonFarm.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "038EA8:DLCCoast.esm"
+        }
+      ],
+      "Position": "3519.3435, 61220.207, 1107.3293",
+      "Rotation": "0, 0, 2.350069"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000882:SBS - PermaFrostDaltonFarm.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "000919:DLCworkshop01.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostDaltonFarm.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "038EA8:DLCCoast.esm"
+        }
+      ],
+      "Position": "3743.5764, 60670.613, 1161.9938",
+      "Rotation": "0, 0, 4.634062"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000883:SBS - PermaFrostDaltonFarm.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "001609:DLCCoast.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostDaltonFarm.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "038EA8:DLCCoast.esm"
+        }
+      ],
+      "Position": "3643.4595, 60431.516, 1312.9548",
+      "Rotation": "0, 0, 2.2586458"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000884:SBS - PermaFrostDaltonFarm.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "VirtualMachineAdapter": {
+        "Scripts": [
+          {
+            "Name": "DefaultDisableHavokOnLoad"
+          }
+        ]
+      },
+      "Base": "000825:SettlerBuiltSettlements.esp",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostDaltonFarm.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "038EA8:DLCCoast.esm"
+        }
+      ],
+      "Position": "3492.8262, 60500.066, 1259.033",
+      "Rotation": "0, 0, 3.7920964"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000885:SBS - PermaFrostDaltonFarm.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "00190A:DLCCoast.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostDaltonFarm.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "038EA8:DLCCoast.esm"
+        }
+      ],
+      "Position": "3857.2468, 60969.906, 1035.8091",
+      "Rotation": "0, 0, 1.9993678"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000886:SBS - PermaFrostDaltonFarm.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "001515:DLCCoast.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostDaltonFarm.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "038EA8:DLCCoast.esm"
+        }
+      ],
+      "Position": "3921.41, 60761.844, 1244.8524",
+      "Rotation": "0, 0, 2.2284753"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000887:SBS - PermaFrostDaltonFarm.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "VirtualMachineAdapter": {
+        "Scripts": [
+          {
+            "Name": "DefaultDisableHavokOnLoad"
+          }
+        ]
+      },
+      "Base": "000809:SettlerBuiltSettlements.esp",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostDaltonFarm.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "038EA8:DLCCoast.esm"
+        }
+      ],
+      "Position": "3144.701, 61139.863, 1107.3685",
+      "Rotation": "0, 0, 4.459509"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000888:SBS - PermaFrostDaltonFarm.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "001514:DLCCoast.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostDaltonFarm.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "038EA8:DLCCoast.esm"
+        }
+      ],
+      "Position": "3504.4106, 60482.76, 1300.0264",
+      "Rotation": "0, 0, -2.504513"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000889:SBS - PermaFrostDaltonFarm.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "VirtualMachineAdapter": {
+        "Scripts": [
+          {
+            "Name": "DefaultDisableHavokOnLoad"
+          }
+        ]
+      },
+      "Base": "000918:DLCworkshop01.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostDaltonFarm.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "038EA8:DLCCoast.esm"
+        }
+      ],
+      "Position": "3345.2397, 57626.43, 1061.7465",
+      "Rotation": "0, 0, 7.180921"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "00088A:SBS - PermaFrostDaltonFarm.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "VirtualMachineAdapter": {
+        "Scripts": [
+          {
+            "Name": "DefaultDisableHavokOnLoad"
+          }
+        ]
+      },
+      "Base": "000918:DLCworkshop01.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostDaltonFarm.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "038EA8:DLCCoast.esm"
+        }
+      ],
+      "Position": "3054.63, 57970.562, 1060.5593",
+      "Rotation": "0, 0, 8.067603"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "00088B:SBS - PermaFrostDaltonFarm.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "002B7A:DLCCoast.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostDaltonFarm.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "038EA8:DLCCoast.esm"
+        }
+      ],
+      "Position": "3493.9463, 61226.926, 1107.3293",
+      "Rotation": "0, 0, 0.08943903"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "00088C:SBS - PermaFrostDaltonFarm.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "097634:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostDaltonFarm.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "038EA8:DLCCoast.esm"
+        }
+      ],
+      "Position": "3777.2786, 60958.39, 1233.1683",
+      "Rotation": "0, 0, 0.62440664"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "00088D:SBS - PermaFrostDaltonFarm.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "00161E:DLCCoast.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostDaltonFarm.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "038EA8:DLCCoast.esm"
+        }
+      ],
+      "Position": "3503.4314, 61342.184, 1275.4564",
+      "Rotation": "0, 0, 0.6156574"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "00088E:SBS - PermaFrostDaltonFarm.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "VirtualMachineAdapter": {
+        "Scripts": [
+          {
+            "Name": "DefaultDisableHavokOnLoad"
+          }
+        ]
+      },
+      "Base": "000806:SettlerBuiltSettlements.esp",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostDaltonFarm.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "038EA8:DLCCoast.esm"
+        }
+      ],
+      "Position": "3033.5242, 61001.613, 1107.3685",
+      "Rotation": "0, 0, 5.2371664"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "00088F:SBS - PermaFrostDaltonFarm.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "VirtualMachineAdapter": {
+        "Scripts": [
+          {
+            "Name": "DefaultDisableHavokOnLoad"
+          }
+        ]
+      },
+      "Base": "000807:SettlerBuiltSettlements.esp",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostDaltonFarm.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "038EA8:DLCCoast.esm"
+        }
+      ],
+      "Position": "3167.3147, 60756.33, 1107.3685",
+      "Rotation": "0, 0, 5.312966"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000890:SBS - PermaFrostDaltonFarm.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "VirtualMachineAdapter": {
+        "Scripts": [
+          {
+            "Name": "DefaultDisableHavokOnLoad"
+          }
+        ]
+      },
+      "Base": "000806:SettlerBuiltSettlements.esp",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostDaltonFarm.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "038EA8:DLCCoast.esm"
+        }
+      ],
+      "Position": "3184.245, 61204.223, 1107.3685",
+      "Rotation": "0, 0, 5.668633"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000891:SBS - PermaFrostDaltonFarm.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "00160A:DLCCoast.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostDaltonFarm.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "038EA8:DLCCoast.esm"
+        }
+      ],
+      "Position": "3561.3005, 61149.758, 1306.6852",
+      "Rotation": "0, 0, 3.4243958"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000892:SBS - PermaFrostDaltonFarm.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "VirtualMachineAdapter": {
+        "Scripts": [
+          {
+            "Name": "DefaultDisableHavokOnLoad"
+          }
+        ]
+      },
+      "Base": "000809:SettlerBuiltSettlements.esp",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostDaltonFarm.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "038EA8:DLCCoast.esm"
+        }
+      ],
+      "Position": "3591.7983, 60469.52, 1107.3293",
+      "Rotation": "0, 0, 5.456913"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000893:SBS - PermaFrostDaltonFarm.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "VirtualMachineAdapter": {
+        "Scripts": [
+          {
+            "Name": "DefaultDisableHavokOnLoad"
+          }
+        ]
+      },
+      "Base": "000806:SettlerBuiltSettlements.esp",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostDaltonFarm.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "038EA8:DLCCoast.esm"
+        }
+      ],
+      "Position": "3548.9966, 60529.516, 1107.3293",
+      "Rotation": "0, 0, 3.635991"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000894:SBS - PermaFrostDaltonFarm.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "000C38:DLCworkshop02.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostDaltonFarm.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "038EA8:DLCCoast.esm"
+        }
+      ],
+      "Position": "3541.3787, 61181.918, 979.32935",
+      "Rotation": "0, 0, 2.2213206"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000895:SBS - PermaFrostDaltonFarm.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "0E0B99:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostDaltonFarm.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "038EA8:DLCCoast.esm"
+        }
+      ],
+      "Position": "3511.4075, 61141.87, 1120.2567",
+      "Rotation": "0, 0, 3.7679074"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000896:SBS - PermaFrostDaltonFarm.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "0E0BB7:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostDaltonFarm.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "038EA8:DLCCoast.esm"
+        }
+      ],
+      "Position": "3526.9612, 60951.605, 1107.3293",
+      "Rotation": "0, 0, -2.4910676"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000897:SBS - PermaFrostDaltonFarm.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "000C38:DLCworkshop02.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostDaltonFarm.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "038EA8:DLCCoast.esm"
+        }
+      ],
+      "Position": "3447.1997, 60529.76, 979.32935",
+      "Rotation": "0, 0, -2.4910905"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000898:SBS - PermaFrostDaltonFarm.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "000C38:DLCworkshop02.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostDaltonFarm.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "038EA8:DLCCoast.esm"
+        }
+      ],
+      "Position": "3805.9495, 60578.45, 979.32935",
+      "Rotation": "0, 0, 0.65049"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000899:SBS - PermaFrostDaltonFarm.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "000C38:DLCworkshop02.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostDaltonFarm.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "038EA8:DLCCoast.esm"
+        }
+      ],
+      "Position": "3818.1218, 60488.76, 979.32935",
+      "Rotation": "0, 0, 2.2213078"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "00089A:SBS - PermaFrostDaltonFarm.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "000C38:DLCworkshop02.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostDaltonFarm.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "038EA8:DLCCoast.esm"
+        }
+      ],
+      "Position": "3740.607, 60386.902, 979.32935",
+      "Rotation": "0, 0, -4.0618834"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "00089B:SBS - PermaFrostDaltonFarm.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "000C38:DLCworkshop02.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostDaltonFarm.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "038EA8:DLCCoast.esm"
+        }
+      ],
+      "Position": "3859.1223, 60859.684, 979.32935",
+      "Rotation": "0, 0, 0.6504965"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "00089C:SBS - PermaFrostDaltonFarm.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "000C38:DLCworkshop02.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostDaltonFarm.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "038EA8:DLCCoast.esm"
+        }
+      ],
+      "Position": "3529.2075, 61271.605, 979.32935",
+      "Rotation": "0, 0, 0.6505072"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "00089D:SBS - PermaFrostDaltonFarm.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "000C38:DLCworkshop02.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostDaltonFarm.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "038EA8:DLCCoast.esm"
+        }
+      ],
+      "Position": "3621.4077, 61075.707, 979.32935",
+      "Rotation": "0, 0, 0.6505187"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "00089E:SBS - PermaFrostDaltonFarm.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "0E0B98:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostDaltonFarm.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "038EA8:DLCCoast.esm"
+        }
+      ],
+      "Position": "3755.0225, 60617.207, 1107.3293",
+      "Rotation": "0, 0, 5.362923"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "00089F:SBS - PermaFrostDaltonFarm.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "0E0B83:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostDaltonFarm.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "038EA8:DLCCoast.esm"
+        }
+      ],
+      "Position": "3491.4014, 61215.98, 1321.1342",
+      "Rotation": "0, 0, 0.61681825"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0008A0:SBS - PermaFrostDaltonFarm.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "000C38:DLCworkshop02.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostDaltonFarm.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "038EA8:DLCCoast.esm"
+        }
+      ],
+      "Position": "3854.7812, 60702.137, 979.32935",
+      "Rotation": "0, 0, 2.221291"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0008A1:SBS - PermaFrostDaltonFarm.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "000C38:DLCworkshop02.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostDaltonFarm.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "038EA8:DLCCoast.esm"
+        }
+      ],
+      "Position": "3549.059, 60452.246, 979.32935",
+      "Rotation": "0, 0, -2.4910762"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0008A2:SBS - PermaFrostDaltonFarm.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "110001:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostDaltonFarm.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "038EA8:DLCCoast.esm"
+        }
+      ],
+      "Position": "3168.2112, 60902.926, 1107.3293",
+      "Rotation": "0, 0, 5.362901"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0008A3:SBS - PermaFrostDaltonFarm.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "22C663:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostDaltonFarm.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "038EA8:DLCCoast.esm"
+        }
+      ],
+      "Position": "3371.9282, 60747.895, 1107.3293",
+      "Rotation": "0, 0, 5.3629117"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0008A4:SBS - PermaFrostDaltonFarm.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "000859:DLCworkshop02.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostDaltonFarm.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "038EA8:DLCCoast.esm"
+        }
+      ],
+      "Position": "3575.6453, 60592.863, 1091.3293",
+      "Rotation": "0, 0, -4.061877"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0008A5:SBS - PermaFrostDaltonFarm.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "110001:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostDaltonFarm.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "038EA8:DLCCoast.esm"
+        }
+      ],
+      "Position": "3323.2446, 61106.645, 1107.3293",
+      "Rotation": "0, 0, 5.362913"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0008A6:SBS - PermaFrostDaltonFarm.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "0E0B96:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostDaltonFarm.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "038EA8:DLCCoast.esm"
+        }
+      ],
+      "Position": "3575.6453, 60592.863, 1107.3293",
+      "Rotation": "0, 0, 0.65051013"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0008A7:SBS - PermaFrostDaltonFarm.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "000859:DLCworkshop02.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostDaltonFarm.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "038EA8:DLCCoast.esm"
+        }
+      ],
+      "Position": "3730.677, 60796.582, 1091.3293",
+      "Rotation": "0, 0, -0.920288"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0008A8:SBS - PermaFrostDaltonFarm.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "000859:DLCworkshop02.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostDaltonFarm.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "038EA8:DLCCoast.esm"
+        }
+      ],
+      "Position": "3526.9602, 60951.61, 1091.3293",
+      "Rotation": "0, 0, 5.362924"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0008A9:SBS - PermaFrostDaltonFarm.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "0E0B8E:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostDaltonFarm.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "038EA8:DLCCoast.esm"
+        }
+      ],
+      "Position": "3575.644, 60592.863, 1107.3293",
+      "Rotation": "0, 0, 0.65049934"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0008AA:SBS - PermaFrostDaltonFarm.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "0E0B8F:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostDaltonFarm.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "038EA8:DLCCoast.esm"
+        }
+      ],
+      "Position": "3526.9617, 60951.613, 1107.3293",
+      "Rotation": "0, 0, -4.0618753"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0008AB:SBS - PermaFrostDaltonFarm.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "0E0B8F:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostDaltonFarm.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "038EA8:DLCCoast.esm"
+        }
+      ],
+      "Position": "3730.6802, 60796.582, 1107.3293",
+      "Rotation": "0, 0, -7.203476"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0008AC:SBS - PermaFrostDaltonFarm.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "000C38:DLCworkshop02.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostDaltonFarm.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "038EA8:DLCCoast.esm"
+        }
+      ],
+      "Position": "3039.7656, 60839.824, 979.32935",
+      "Rotation": "0, 0, -2.4910686"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0008AD:SBS - PermaFrostDaltonFarm.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "00088A:DLCworkshop02.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostDaltonFarm.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "038EA8:DLCCoast.esm"
+        }
+      ],
+      "Position": "2925.7358, 61007.027, 851.32935",
+      "Rotation": "0, 0, -0.9202738"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0008AE:SBS - PermaFrostDaltonFarm.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "000C38:DLCworkshop02.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostDaltonFarm.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "038EA8:DLCCoast.esm"
+        }
+      ],
+      "Position": "3158.2908, 61312.605, 723.3293",
+      "Rotation": "0, 0, -0.9202799"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0008AF:SBS - PermaFrostDaltonFarm.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "00088A:DLCworkshop02.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostDaltonFarm.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "038EA8:DLCCoast.esm"
+        }
+      ],
+      "Position": "3003.2534, 61108.887, 851.32935",
+      "Rotation": "0, 0, -0.9202556"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0008B0:SBS - PermaFrostDaltonFarm.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "00088A:DLCworkshop02.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostDaltonFarm.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "038EA8:DLCCoast.esm"
+        }
+      ],
+      "Position": "3080.7725, 61210.746, 851.3294",
+      "Rotation": "0, 0, -0.9202451"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0008B1:SBS - PermaFrostDaltonFarm.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "00088A:DLCworkshop02.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostDaltonFarm.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "038EA8:DLCCoast.esm"
+        }
+      ],
+      "Position": "3158.2905, 61312.605, 851.3293",
+      "Rotation": "0, 0, -0.9202685"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0008B2:SBS - PermaFrostDaltonFarm.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "000C38:DLCworkshop02.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostDaltonFarm.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "038EA8:DLCCoast.esm"
+        }
+      ],
+      "Position": "2860.389, 60815.48, 979.32935",
+      "Rotation": "0, 0, -2.4910746"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0008B3:SBS - PermaFrostDaltonFarm.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "000C38:DLCworkshop02.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostDaltonFarm.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "038EA8:DLCCoast.esm"
+        }
+      ],
+      "Position": "2848.2192, 60905.168, 979.32935",
+      "Rotation": "0, 0, -7.203464"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0008B4:SBS - PermaFrostDaltonFarm.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "000C38:DLCworkshop02.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostDaltonFarm.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "038EA8:DLCCoast.esm"
+        }
+      ],
+      "Position": "3427.3494, 61349.12, 979.32935",
+      "Rotation": "0, 0, 0.6505108"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0008B5:SBS - PermaFrostDaltonFarm.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "000C38:DLCworkshop02.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostDaltonFarm.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "038EA8:DLCCoast.esm"
+        }
+      ],
+      "Position": "3337.662, 61336.95, 979.32935",
+      "Rotation": "0, 0, 5.362901"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0008B6:SBS - PermaFrostDaltonFarm.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "0E0B9D:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostDaltonFarm.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "038EA8:DLCCoast.esm"
+        }
+      ],
+      "Position": "3221.3865, 61184.16, 1107.3293",
+      "Rotation": "0, 0, 2.2213182"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0008B7:SBS - PermaFrostDaltonFarm.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "0E0B9D:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostDaltonFarm.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "038EA8:DLCCoast.esm"
+        }
+      ],
+      "Position": "3066.3528, 60980.44, 1107.3293",
+      "Rotation": "0, 0, 2.2213128"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0008B8:SBS - PermaFrostDaltonFarm.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "0E0BAD:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostDaltonFarm.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "038EA8:DLCCoast.esm"
+        }
+      ],
+      "Position": "2988.836, 60878.582, 1107.3293",
+      "Rotation": "0, 0, 2.2213233"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0008B9:SBS - PermaFrostDaltonFarm.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "0E0BA7:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostDaltonFarm.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "038EA8:DLCCoast.esm"
+        }
+      ],
+      "Position": "3298.9038, 61286.02, 1107.3293",
+      "Rotation": "0, 0, -2.4910786"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0008BA:SBS - PermaFrostDaltonFarm.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "0E0BA2:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostDaltonFarm.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "038EA8:DLCCoast.esm"
+        }
+      ],
+      "Position": "3090.695, 60801.066, 1107.3293",
+      "Rotation": "0, 0, -5.6326632"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0008BB:SBS - PermaFrostDaltonFarm.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "000E81:DLCworkshop01.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostDaltonFarm.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "038EA8:DLCCoast.esm"
+        }
+      ],
+      "Position": "2845.1235, 60905.387, 1097.3057",
+      "Rotation": "0, 0, 0.67190194"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0008BC:SBS - PermaFrostDaltonFarm.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "0E0BB2:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostDaltonFarm.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "038EA8:DLCCoast.esm"
+        }
+      ],
+      "Position": "3605.7852, 61055.18, 994.0351",
+      "Rotation": "0, 0, 5.3629203"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0008BD:SBS - PermaFrostDaltonFarm.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "0E0BB2:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostDaltonFarm.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "038EA8:DLCCoast.esm"
+        }
+      ],
+      "Position": "3834.253, 60717.758, 994.03516",
+      "Rotation": "0, 0, -5.6326933"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0008BE:SBS - PermaFrostDaltonFarm.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "000C38:DLCworkshop02.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostDaltonFarm.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "038EA8:DLCCoast.esm"
+        }
+      ],
+      "Position": "3650.9197, 60374.73, 979.32935",
+      "Rotation": "0, 0, -2.491097"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0008BF:SBS - PermaFrostDaltonFarm.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "0E0B9D:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostDaltonFarm.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "038EA8:DLCCoast.esm"
+        }
+      ],
+      "Position": "3677.5046, 60515.348, 1107.3293",
+      "Rotation": "0, 0, 5.3629117"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0008C0:SBS - PermaFrostDaltonFarm.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "0E0BA4:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostDaltonFarm.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "038EA8:DLCCoast.esm"
+        }
+      ],
+      "Position": "3730.681, 60796.582, 1107.3293",
+      "Rotation": "0, 0, -2.4910946"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0008C1:SBS - PermaFrostDaltonFarm.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "0E0BA6:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostDaltonFarm.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "038EA8:DLCCoast.esm"
+        }
+      ],
+      "Position": "3400.7607, 61208.504, 1107.3293",
+      "Rotation": "0, 0, 3.792119"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0008C2:SBS - PermaFrostDaltonFarm.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "0E0BB7:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostDaltonFarm.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "038EA8:DLCCoast.esm"
+        }
+      ],
+      "Position": "3730.6763, 60796.582, 1107.3293",
+      "Rotation": "0, 0, -7.2034802"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0008C3:SBS - PermaFrostDaltonFarm.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "0E0B99:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostDaltonFarm.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "038EA8:DLCCoast.esm"
+        }
+      ],
+      "Position": "3599.987, 60413.49, 1107.3293",
+      "Rotation": "0, 0, -0.92027736"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0008C4:SBS - PermaFrostDaltonFarm.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "000C38:DLCworkshop02.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostDaltonFarm.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "038EA8:DLCCoast.esm"
+        }
+      ],
+      "Position": "3757.2627, 60937.2, 979.32935",
+      "Rotation": "0, 0, 0.650516"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0008C5:SBS - PermaFrostDaltonFarm.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "23C9C4:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostDaltonFarm.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "038EA8:DLCCoast.esm"
+        }
+      ],
+      "Position": "3030.8042, 60762.133, 1107.3685",
+      "Rotation": "0, 0, 2.2332935"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0008C6:SBS - PermaFrostDaltonFarm.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "23C9C4:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostDaltonFarm.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "038EA8:DLCCoast.esm"
+        }
+      ],
+      "Position": "3738.1572, 60504.78, 1107.3685",
+      "Rotation": "0, 0, 0.67163223"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0008C7:SBS - PermaFrostDaltonFarm.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "18C56F:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostDaltonFarm.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "038EA8:DLCCoast.esm"
+        }
+      ],
+      "Position": "3017.9185, 61019.523, 1107.3685",
+      "Rotation": "0, 0, 3.7837944"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0008C8:SBS - PermaFrostDaltonFarm.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "18C56F:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostDaltonFarm.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "038EA8:DLCCoast.esm"
+        }
+      ],
+      "Position": "3743.258, 60882.84, 1107.3293",
+      "Rotation": "0, 0, 2.1948686"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0008C9:SBS - PermaFrostDaltonFarm.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "23C9C4:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostDaltonFarm.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "038EA8:DLCCoast.esm"
+        }
+      ],
+      "Position": "3513.9624, 60527.54, 1107.3293",
+      "Rotation": "0, 0, 2.2380357"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0008CA:SBS - PermaFrostDaltonFarm.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "18C56F:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostDaltonFarm.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "038EA8:DLCCoast.esm"
+        }
+      ],
+      "Position": "3160.7517, 61202.03, 1107.3685",
+      "Rotation": "0, 0, 6.96299"
+    }
+  ]
+}

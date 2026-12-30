@@ -467,6 +467,27 @@
 								</dependencyType>
 							</typeDescriptor>
 						</plugin>
+						<plugin name="Perma Frost's Dalton Farm">
+							<description>Perma Frost's settlement plan for Dalton Farm, in Far Harbor. Needs DLCworkshop01.esm, DLCCoast.esm, DLCworkshop02.esm.</description>
+							<files>
+								<file source="SBS - PermaFrostDaltonFarm.esp" destination="SBS - PermaFrostDaltonFarm.esp"/>
+							</files>
+							<typeDescriptor>
+								<dependencyType>
+									<defaultType name="NotUsable"/>
+									<patterns>
+										<pattern>
+											<dependencies operator="And">
+												<fileDependency file="DLCworkshop01.esm" state="Active"/>
+												<fileDependency file="DLCCoast.esm" state="Active"/>
+												<fileDependency file="DLCworkshop02.esm" state="Active"/>
+											</dependencies>
+											<type name="Recommended"/>
+										</pattern>
+									</patterns>
+								</dependencyType>
+							</typeDescriptor>
+						</plugin>
 					</plugins>
 				</group>
 			</optionalFileGroups>

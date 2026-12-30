@@ -1,0 +1,35 @@
+{
+  "FormKey": "000801:SBS - PermaFrostDaltonFarm.esp",
+  "MajorRecordFlagsRaw": 2048,
+  "Fallout4MajorRecordFlags": [
+    "InitiallyDisabled"
+  ],
+  "EditorID": "PermaFrostDaltonFarm_SettlementSupplies",
+  "VirtualMachineAdapter": {
+    "Scripts": [
+      {
+        "Name": "SettlementAutoBuildSupplies",
+        "Properties": [
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "EnableParentRef",
+            "Object": "000800:SBS - PermaFrostDaltonFarm.esp"
+          }
+        ]
+      }
+    ]
+  },
+  "ObjectBounds": {
+    "First": "-96, -122, 0",
+    "Second": "103, 112, 128"
+  },
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Settlement Building Supplies"
+  },
+  "Model": {
+    "File": "DLC03\\SetDressing\\FishNets\\FishNetFallenCrates01.nif"
+  },
+  "MarkerColor": "#00CC4C33",
+  "Flags": []
+}
