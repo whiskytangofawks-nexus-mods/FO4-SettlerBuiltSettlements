@@ -4630,7 +4630,7 @@
       "Position": "6158.649, 45417.766, 501.79883",
       "Rotation": "0, -0, 0.8",
       "EnableParent": {
-        "Reference": "000800:SBS - LivingTaffington.esp",
+        "Reference": "0001B0:SBS - LivingTaffington.esp",
         "Flags": [
           "SetEnableStateToOppositeOfParent"
         ],
@@ -4645,7 +4645,7 @@
       "Base": "189160:Fallout4.esm",
       "Position": "6229.0596, 45427.926, 501.80692",
       "EnableParent": {
-        "Reference": "000800:SBS - LivingTaffington.esp",
+        "Reference": "0001B0:SBS - LivingTaffington.esp",
         "Flags": [
           "SetEnableStateToOppositeOfParent"
         ],
@@ -4660,7 +4660,7 @@
       "Base": "0AC8CC:Fallout4.esm",
       "Position": "6484.6396, 45526.93, 531.62823",
       "EnableParent": {
-        "Reference": "000800:SBS - LivingTaffington.esp",
+        "Reference": "0001B0:SBS - LivingTaffington.esp",
         "Flags": [
           "SetEnableStateToOppositeOfParent"
         ],
@@ -4677,7 +4677,7 @@
       "Position": "6487.676, 45553.316, 507.83917",
       "Rotation": "0, -0, 1.5400001",
       "EnableParent": {
-        "Reference": "000800:SBS - LivingTaffington.esp",
+        "Reference": "0001B0:SBS - LivingTaffington.esp",
         "Flags": [
           "SetEnableStateToOppositeOfParent"
         ],
@@ -4693,7 +4693,7 @@
       "Base": "0211C4:Fallout4.esm",
       "Position": "6469.239, 45534.098, 531.62823",
       "EnableParent": {
-        "Reference": "000800:SBS - LivingTaffington.esp",
+        "Reference": "0001B0:SBS - LivingTaffington.esp",
         "Flags": [
           "SetEnableStateToOppositeOfParent"
         ],
@@ -4716,7 +4716,7 @@
       "Position": "6469.379, 46234.91, 752.14215",
       "Rotation": "0, -0, 1.5899991",
       "EnableParent": {
-        "Reference": "000800:SBS - LivingTaffington.esp",
+        "Reference": "0001B0:SBS - LivingTaffington.esp",
         "Flags": [
           "SetEnableStateToOppositeOfParent"
         ],
@@ -4733,7 +4733,7 @@
       "Position": "6227.958, 45764.625, 507.55484",
       "Rotation": "-1.5707965, -0.020001214, 6.880511E-08",
       "EnableParent": {
-        "Reference": "000800:SBS - LivingTaffington.esp",
+        "Reference": "0001B0:SBS - LivingTaffington.esp",
         "Flags": [
           "SetEnableStateToOppositeOfParent"
         ],
@@ -4750,7 +4750,7 @@
       "Position": "6284.215, 45760.164, 507.55484",
       "Rotation": "-1.5707964, -0.2600005, 3.3305244E-07",
       "EnableParent": {
-        "Reference": "000800:SBS - LivingTaffington.esp",
+        "Reference": "0001B0:SBS - LivingTaffington.esp",
         "Flags": [
           "SetEnableStateToOppositeOfParent"
         ],
@@ -4767,7 +4767,7 @@
       "Position": "6884.4526, 47012.344, 503.62827",
       "Rotation": "0, -0, 0.1409343",
       "EnableParent": {
-        "Reference": "000800:SBS - LivingTaffington.esp",
+        "Reference": "0001B0:SBS - LivingTaffington.esp",
         "Flags": [
           "SetEnableStateToOppositeOfParent"
         ],
@@ -4784,7 +4784,7 @@
       "Position": "6435.5034, 46265.65, 540.25323",
       "Rotation": "0, -0, 4.833188",
       "EnableParent": {
-        "Reference": "000800:SBS - LivingTaffington.esp",
+        "Reference": "0001B0:SBS - LivingTaffington.esp",
         "Flags": [
           "SetEnableStateToOppositeOfParent"
         ],
@@ -4807,7 +4807,7 @@
       "Position": "5246.453, 46083.23, 471.46323",
       "Rotation": "0, -0, 0.69",
       "EnableParent": {
-        "Reference": "000800:SBS - LivingTaffington.esp",
+        "Reference": "0001B0:SBS - LivingTaffington.esp",
         "Flags": [
           "SetEnableStateToOppositeOfParent"
         ],
@@ -4830,7 +4830,7 @@
       "Position": "5393.874, 46005.062, 471.33755",
       "Rotation": "0, -0, 3.7431822",
       "EnableParent": {
-        "Reference": "000800:SBS - LivingTaffington.esp",
+        "Reference": "0001B0:SBS - LivingTaffington.esp",
         "Flags": [
           "SetEnableStateToOppositeOfParent"
         ],
@@ -4853,7 +4853,7 @@
       "Position": "5242.777, 45689.523, 469.20844",
       "Rotation": "0, -0, 3.7431822",
       "EnableParent": {
-        "Reference": "000800:SBS - LivingTaffington.esp",
+        "Reference": "0001B0:SBS - LivingTaffington.esp",
         "Flags": [
           "SetEnableStateToOppositeOfParent"
         ],
@@ -4876,7 +4876,7 @@
       "Position": "5478.2573, 46260.57, 471.71704",
       "Rotation": "0, -0, 3.7431822",
       "EnableParent": {
-        "Reference": "000800:SBS - LivingTaffington.esp",
+        "Reference": "0001B0:SBS - LivingTaffington.esp",
         "Flags": [
           "SetEnableStateToOppositeOfParent"
         ],
@@ -4899,7 +4899,7 @@
       "Position": "5442.6265, 45687.266, 473.46967",
       "Rotation": "0, -0, 3.7431822",
       "EnableParent": {
-        "Reference": "000800:SBS - LivingTaffington.esp",
+        "Reference": "0001B0:SBS - LivingTaffington.esp",
         "Flags": [
           "SetEnableStateToOppositeOfParent"
         ],
@@ -4922,7 +4922,7 @@
       "Position": "6757.0776, 45561.74, 495.15988",
       "Rotation": "0, -0, 3.1899977",
       "EnableParent": {
-        "Reference": "000800:SBS - LivingTaffington.esp",
+        "Reference": "0001B0:SBS - LivingTaffington.esp",
         "Flags": [
           "SetEnableStateToOppositeOfParent"
         ],
@@ -4937,7 +4937,7 @@
       "Base": "189163:Fallout4.esm",
       "Position": "6164.21, 45423.367, 574.6369",
       "EnableParent": {
-        "Reference": "000800:SBS - LivingTaffington.esp",
+        "Reference": "0001B0:SBS - LivingTaffington.esp",
         "Flags": [
           "SetEnableStateToOppositeOfParent"
         ],
@@ -4953,7 +4953,7 @@
       "Position": "5866.705, 45356.902, 506.4552",
       "Rotation": "-1.5717041, 1.170403, 3.1295953",
       "EnableParent": {
-        "Reference": "000800:SBS - LivingTaffington.esp",
+        "Reference": "0001B0:SBS - LivingTaffington.esp",
         "Flags": [
           "SetEnableStateToOppositeOfParent"
         ],
