@@ -3240,6 +3240,286 @@
         ],
         "Unknown": "0x000000"
       }
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "03A786:Fallout4.esm",
+      "MajorRecordFlagsRaw": 1024,
+      "VersionControl": 9510610,
+      "Version2": 5,
+      "Fallout4MajorRecordFlags": [
+        "0x400"
+      ],
+      "Base": "049DA0:Fallout4.esm",
+      "Position": "-70101.76, 79242.016, 7357.1226",
+      "Rotation": "0, -0, 3.93555",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostRedRocket.esp",
+        "Flags": [
+          "SetEnableStateToOppositeOfParent"
+        ],
+        "Unknown": "0x000000"
+      }
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "152DB2:Fallout4.esm",
+      "VersionControl": 9510610,
+      "FormVersion": 129,
+      "Version2": 2,
+      "Base": "03A9EB:Fallout4.esm",
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "1C5EDD:Fallout4.esm",
+          "Reference": "03A786:Fallout4.esm"
+        }
+      ],
+      "Position": "-70068.27, 79219.43, 7421.06",
+      "Rotation": "0, -0, 0.76000005",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostRedRocket.esp",
+        "Flags": [
+          "SetEnableStateToOppositeOfParent"
+        ],
+        "Unknown": "0x000000"
+      }
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "152DB3:Fallout4.esm",
+      "VersionControl": 9510610,
+      "FormVersion": 129,
+      "Version2": 2,
+      "Base": "03A9EC:Fallout4.esm",
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "1C5EDD:Fallout4.esm",
+          "Reference": "03A786:Fallout4.esm"
+        }
+      ],
+      "Position": "-70080.92, 79222.25, 7490.2295",
+      "Rotation": "0, -0, 5.243184",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostRedRocket.esp",
+        "Flags": [
+          "SetEnableStateToOppositeOfParent"
+        ],
+        "Unknown": "0x000000"
+      }
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "03A7D1:Fallout4.esm",
+      "VersionControl": 9510610,
+      "FormVersion": 129,
+      "Version2": 2,
+      "Base": "01F90A:Fallout4.esm",
+      "Position": "-70076.586, 79203.805, 7456.3926",
+      "Rotation": "0.0066587846, 0.006454397, 3.070301E-05",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostRedRocket.esp",
+        "Flags": [
+          "SetEnableStateToOppositeOfParent"
+        ],
+        "Unknown": "0x000000"
+      }
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "03A794:Fallout4.esm",
+      "VersionControl": 9510610,
+      "FormVersion": 129,
+      "Version2": 5,
+      "Base": "0211F6:Fallout4.esm",
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "1C5EDD:Fallout4.esm",
+          "Reference": "03A786:Fallout4.esm"
+        }
+      ],
+      "Position": "-70081.97, 79226.75, 7528.4365",
+      "Rotation": "0, -0, 5.283188",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostRedRocket.esp",
+        "Flags": [
+          "SetEnableStateToOppositeOfParent"
+        ],
+        "Unknown": "0x000000"
+      }
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "03A7B7:Fallout4.esm",
+      "VersionControl": 9510610,
+      "FormVersion": 129,
+      "Version2": 3,
+      "Base": "1A5947:Fallout4.esm",
+      "Position": "-70119.086, 79256.75, 7458.0767",
+      "Rotation": "0, -0, 0.20000213",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostRedRocket.esp",
+        "Flags": [
+          "SetEnableStateToOppositeOfParent"
+        ],
+        "Unknown": "0x000000"
+      }
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "03A793:Fallout4.esm",
+      "MajorRecordFlagsRaw": 1024,
+      "VersionControl": 9510610,
+      "Version2": 6,
+      "Fallout4MajorRecordFlags": [
+        "0x400"
+      ],
+      "Base": "0211F5:Fallout4.esm",
+      "Position": "-70151.445, 79324.625, 7358.8447",
+      "Rotation": "0, -0, 5.8831863",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostRedRocket.esp",
+        "Flags": [
+          "SetEnableStateToOppositeOfParent"
+        ],
+        "Unknown": "0x000000"
+      }
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "03A7B9:Fallout4.esm",
+      "MajorRecordFlagsRaw": 1024,
+      "VersionControl": 9510610,
+      "Version2": 6,
+      "Fallout4MajorRecordFlags": [
+        "0x400"
+      ],
+      "Base": "0211F6:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostRedRocket.esp",
+        "Flags": [
+          "SetEnableStateToOppositeOfParent"
+        ],
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "1C5EDD:Fallout4.esm",
+          "Reference": "03A793:Fallout4.esm"
+        }
+      ],
+      "Position": "-70159.15, 79320.35, 7408.9336",
+      "Rotation": "0, -0, 0.6000051"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "1C75F0:Fallout4.esm",
+      "VersionControl": 9510610,
+      "FormVersion": 129,
+      "Version2": 1,
+      "Base": "0211F6:Fallout4.esm",
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "1C5EDD:Fallout4.esm",
+          "Reference": "03A7B9:Fallout4.esm"
+        }
+      ],
+      "Position": "-70155.51, 79321.07, 7447.769",
+      "Rotation": "0, -0, 1.0000051",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostRedRocket.esp",
+        "Flags": [
+          "SetEnableStateToOppositeOfParent"
+        ],
+        "Unknown": "0x000000"
+      }
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "048500:Fallout4.esm",
+      "VersionControl": 9510610,
+      "FormVersion": 129,
+      "Version2": 3,
+      "Base": "03A640:Fallout4.esm",
+      "Position": "-70159.9, 79315.4, 7512.7",
+      "Rotation": "0.00025373825, -8.468821E-05, 5.3711677",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostRedRocket.esp",
+        "Flags": [
+          "SetEnableStateToOppositeOfParent"
+        ],
+        "Unknown": "0x000000"
+      }
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "048501:Fallout4.esm",
+      "VersionControl": 9510610,
+      "FormVersion": 129,
+      "Version2": 3,
+      "Base": "03A640:Fallout4.esm",
+      "Position": "-70162.62, 79312.61, 7495.2954",
+      "Rotation": "0.0001587456, 2.060904E-05, 2.0591207",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostRedRocket.esp",
+        "Flags": [
+          "SetEnableStateToOppositeOfParent"
+        ],
+        "Unknown": "0x000000"
+      }
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "048503:Fallout4.esm",
+      "VersionControl": 9510610,
+      "FormVersion": 129,
+      "Version2": 3,
+      "Base": "03A640:Fallout4.esm",
+      "Position": "-70158.984, 79311.664, 7530.594",
+      "Rotation": "0.007298752, -0.0017605638, 5.367517",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostRedRocket.esp",
+        "Flags": [
+          "SetEnableStateToOppositeOfParent"
+        ],
+        "Unknown": "0x000000"
+      }
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0484E5:Fallout4.esm",
+      "MajorRecordFlagsRaw": 1024,
+      "VersionControl": 9510610,
+      "Version2": 3,
+      "Fallout4MajorRecordFlags": [
+        "0x400"
+      ],
+      "Base": "049621:Fallout4.esm",
+      "Position": "-69857.88, 78996.78, 7358.943",
+      "Rotation": "0, -0, 3.8228261",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostRedRocket.esp",
+        "Flags": [
+          "SetEnableStateToOppositeOfParent"
+        ],
+        "Unknown": "0x000000"
+      }
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0484E7:Fallout4.esm",
+      "VersionControl": 9510610,
+      "FormVersion": 129,
+      "Version2": 4,
+      "Base": "049620:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostRedRocket.esp",
+        "Flags": [
+          "SetEnableStateToOppositeOfParent"
+        ],
+        "Unknown": "0x000000"
+      },
+      "Position": "-69863.69, 78992.016, 7464.943",
+      "Rotation": "0, -0, 3.4831908"
     }
   ]
 }
