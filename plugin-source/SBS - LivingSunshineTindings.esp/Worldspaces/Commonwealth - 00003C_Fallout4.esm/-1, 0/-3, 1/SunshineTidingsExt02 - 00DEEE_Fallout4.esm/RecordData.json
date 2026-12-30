@@ -1108,6 +1108,7 @@
       "MutagenObjectType": "PlacedObject",
       "FormKey": "22CB94:Fallout4.esm",
       "Base": "052576:Fallout4.esm",
+      "Lock": {},
       "Position": "-87542.445, 40605.56, 6823.329"
     },
     {

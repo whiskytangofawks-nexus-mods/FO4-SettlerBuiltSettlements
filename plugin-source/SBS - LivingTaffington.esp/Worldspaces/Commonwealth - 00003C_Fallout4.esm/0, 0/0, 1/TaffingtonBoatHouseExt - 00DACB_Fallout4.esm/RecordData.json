@@ -1517,6 +1517,7 @@
       "MutagenObjectType": "PlacedObject",
       "FormKey": "056CE5:Fallout4.esm",
       "Base": "084D7A:Fallout4.esm",
+      "Lock": {},
       "EnableParent": {
         "Reference": "0001B0:SBS - LivingTaffington.esp",
         "Flags": [
@@ -1638,22 +1639,6 @@
     },
     {
       "MutagenObjectType": "PlacedObject",
-      "FormKey": "181815:Fallout4.esm",
-      "FormVersion": 126,
-      "Base": "1125CF:Fallout4.esm",
-      "ReferenceGroup": "181813:Fallout4.esm",
-      "EnableParent": {
-        "Reference": "0001B0:SBS - LivingTaffington.esp",
-        "Flags": [
-          "SetEnableStateToOppositeOfParent"
-        ],
-        "Unknown": "0x000000"
-      },
-      "Position": "6925.6016, 46813.297, 680.8682",
-      "Rotation": "0.00066322513, 1.0308473, 4.712958"
-    },
-    {
-      "MutagenObjectType": "PlacedObject",
       "FormKey": "19E6B2:Fallout4.esm",
       "FormVersion": 126,
       "Base": "18C56F:Fallout4.esm",
@@ -1712,367 +1697,6 @@
     },
     {
       "MutagenObjectType": "PlacedObject",
-      "FormKey": "0000D8:SBS - LivingTaffington.esp",
-      "FormVersion": 126,
-      "Base": "0211C4:Fallout4.esm",
-      "EnableParent": {
-        "Reference": "0001B0:SBS - LivingTaffington.esp",
-        "Flags": [
-          "SetEnableStateToOppositeOfParent"
-        ],
-        "Unknown": "0x000000"
-      },
-      "Position": "6469.239, 45534.098, 531.62823"
-    },
-    {
-      "MutagenObjectType": "PlacedObject",
-      "FormKey": "0000D9:SBS - LivingTaffington.esp",
-      "FormVersion": 126,
-      "Base": "059B15:Fallout4.esm",
-      "EnableParent": {
-        "Reference": "0001B0:SBS - LivingTaffington.esp",
-        "Flags": [
-          "SetEnableStateToOppositeOfParent"
-        ],
-        "Unknown": "0x000000"
-      },
-      "Position": "6487.676, 45553.316, 507.83917",
-      "Rotation": "0, 0, 1.54"
-    },
-    {
-      "MutagenObjectType": "PlacedObject",
-      "FormKey": "0000DA:SBS - LivingTaffington.esp",
-      "Base": "084D7A:Fallout4.esm",
-      "Lock": {
-        "Level": "Novice1"
-      },
-      "EnableParent": {
-        "Reference": "0001B0:SBS - LivingTaffington.esp",
-        "Flags": [
-          "SetEnableStateToOppositeOfParent"
-        ],
-        "Unknown": "0x000000"
-      },
-      "Position": "6797.6606, 46551.676, 499.62827"
-    },
-    {
-      "MutagenObjectType": "PlacedObject",
-      "FormKey": "0000DB:SBS - LivingTaffington.esp",
-      "FormVersion": 126,
-      "Base": "001DFD:Fallout4.esm",
-      "EnableParent": {
-        "Reference": "0001B0:SBS - LivingTaffington.esp",
-        "Flags": [
-          "SetEnableStateToOppositeOfParent"
-        ],
-        "Unknown": "0x000000"
-      },
-      "Position": "6227.958, 45764.625, 507.55484",
-      "Rotation": "4.712389, 6.263184, 0"
-    },
-    {
-      "MutagenObjectType": "PlacedObject",
-      "FormKey": "0000DC:SBS - LivingTaffington.esp",
-      "FormVersion": 126,
-      "Base": "001DFE:Fallout4.esm",
-      "EnableParent": {
-        "Reference": "0001B0:SBS - LivingTaffington.esp",
-        "Flags": [
-          "SetEnableStateToOppositeOfParent"
-        ],
-        "Unknown": "0x000000"
-      },
-      "Position": "6194.2344, 45716.406, 507.55484",
-      "Rotation": "4.712389, 5.6431837, 0"
-    },
-    {
-      "MutagenObjectType": "PlacedObject",
-      "FormKey": "0000DD:SBS - LivingTaffington.esp",
-      "FormVersion": 126,
-      "Base": "001DFF:Fallout4.esm",
-      "EnableParent": {
-        "Reference": "0001B0:SBS - LivingTaffington.esp",
-        "Flags": [
-          "SetEnableStateToOppositeOfParent"
-        ],
-        "Unknown": "0x000000"
-      },
-      "Position": "6217.7075, 45675.27, 507.55484",
-      "Rotation": "4.712389, 1.0931904, 0"
-    },
-    {
-      "MutagenObjectType": "PlacedObject",
-      "FormKey": "0000DE:SBS - LivingTaffington.esp",
-      "FormVersion": 126,
-      "Base": "001DFF:Fallout4.esm",
-      "EnableParent": {
-        "Reference": "0001B0:SBS - LivingTaffington.esp",
-        "Flags": [
-          "SetEnableStateToOppositeOfParent"
-        ],
-        "Unknown": "0x000000"
-      },
-      "Position": "6284.215, 45760.164, 507.55484",
-      "Rotation": "4.712389, 6.0231853, 0"
-    },
-    {
-      "MutagenObjectType": "PlacedObject",
-      "FormKey": "0000DF:SBS - LivingTaffington.esp",
-      "FormVersion": 126,
-      "Base": "01F449:Fallout4.esm",
-      "EnableParent": {
-        "Reference": "0001B0:SBS - LivingTaffington.esp",
-        "Flags": [
-          "SetEnableStateToOppositeOfParent"
-        ],
-        "Unknown": "0x000000"
-      },
-      "Position": "6515.065, 45553.86, 499.62823",
-      "Rotation": "0, 0, 4.072951"
-    },
-    {
-      "MutagenObjectType": "PlacedObject",
-      "FormKey": "0000E1:SBS - LivingTaffington.esp",
-      "Base": "020C71:Fallout4.esm",
-      "RagdollData": [
-        {
-          "Unused": "0xE8AF02",
-          "Rotation": "0.306217, 0.34104955, 0.21902382"
-        },
-        {
-          "BoneId": 1,
-          "Unused": "0x010000",
-          "Position": "62.115234, 1.8164062, 2.6992188",
-          "Rotation": "-0.13619123, 0.042285793, -0.48650008"
-        },
-        {
-          "BoneId": 2,
-          "Unused": "0x000000",
-          "Position": "57.22754, -7.09375, -17.63086",
-          "Rotation": "0.041606344, -0.031448714, -0.7495335"
-        },
-        {
-          "BoneId": 3,
-          "Unused": "0x000000",
-          "Position": "45.509766, 5.6757812, -1.5615234",
-          "Rotation": "-1.5663645, -0.75213814, -0.29674318"
-        },
-        {
-          "BoneId": 2,
-          "Unused": "0x000000",
-          "Position": "29.90039, 24.804688, -16.995605",
-          "Rotation": "1.811058, -1.3595221, 2.9456286"
-        },
-        {
-          "BoneId": 2,
-          "Unused": "0x000000",
-          "Position": "30.060547, 23.496094, 11.083984",
-          "Rotation": "-2.7499382, -0.02751925, 1.7680062"
-        },
-        {
-          "BoneId": 2,
-          "Unused": "0x000000",
-          "Position": "54.097168, -6.7382812, 10.175781",
-          "Rotation": "3.0918171, 0.36124894, 0.048829738"
-        },
-        {
-          "BoneId": 3,
-          "Unused": "0x000000",
-          "Position": "48.27881, -6.2421875, -1.5712891",
-          "Rotation": "0.4983673, 0.471618, 0.87530386"
-        },
-        {
-          "BoneId": 1,
-          "Unused": "0x000000",
-          "Position": "-4.419922, -16.566406, -0.06738281",
-          "Rotation": "0.4012825, 0.11112316, -1.9537606"
-        },
-        {
-          "BoneId": 2,
-          "Unused": "0x000000",
-          "Position": "29.964844, -0.033203125, 0.001953125",
-          "Rotation": "-0.015963567, 0.55611944, -0.04743511"
-        },
-        {
-          "BoneId": 1,
-          "Unused": "0x81073E",
-          "Position": "12.130859, 27.792969, -8.578125",
-          "Rotation": "-0.08951211, 0.006092489, -1.4659232"
-        },
-        {
-          "BoneId": 1,
-          "Unused": "0x000B00",
-          "Position": "37.46875, 26.175781, -0.041992188",
-          "Rotation": "0.27270845, -0.007379353, -1.5453405"
-        },
-        {
-          "BoneId": 1,
-          "Unused": "0x004843",
-          "Position": "12.125, 27.761719, 9.494141",
-          "Rotation": "-3.0728905, -0.28350723, 2.1374254"
-        }
-      ],
-      "EnableParent": {
-        "Reference": "0001B0:SBS - LivingTaffington.esp",
-        "Flags": [
-          "SetEnableStateToOppositeOfParent"
-        ],
-        "Unknown": "0x000000"
-      },
-      "Position": "4795.7573, 45297.645, 498.68274",
-      "Rotation": "6.05971, 6.0865846, 0.6541651"
-    },
-    {
-      "MutagenObjectType": "PlacedObject",
-      "FormKey": "0000E2:SBS - LivingTaffington.esp",
-      "FormVersion": 126,
-      "Base": "0211F6:Fallout4.esm",
-      "EnableParent": {
-        "Reference": "0001B0:SBS - LivingTaffington.esp",
-        "Flags": [
-          "SetEnableStateToOppositeOfParent"
-        ],
-        "Unknown": "0x000000"
-      },
-      "Position": "6884.4526, 47012.344, 503.62827",
-      "Rotation": "0, 0, 0.14093359"
-    },
-    {
-      "MutagenObjectType": "PlacedObject",
-      "FormKey": "0000E3:SBS - LivingTaffington.esp",
-      "FormVersion": 126,
-      "Base": "05238F:Fallout4.esm",
-      "EnableParent": {
-        "Reference": "0001B0:SBS - LivingTaffington.esp",
-        "Flags": [
-          "SetEnableStateToOppositeOfParent"
-        ],
-        "Unknown": "0x000000"
-      },
-      "Position": "6435.5034, 46265.65, 540.25323",
-      "Rotation": "0, 0, 4.8331885"
-    },
-    {
-      "MutagenObjectType": "PlacedObject",
-      "FormKey": "0000E4:SBS - LivingTaffington.esp",
-      "FormVersion": 126,
-      "Base": "075F4B:Fallout4.esm",
-      "EnableParent": {
-        "Reference": "0001B0:SBS - LivingTaffington.esp",
-        "Flags": [
-          "SetEnableStateToOppositeOfParent"
-        ],
-        "Unknown": "0x000000"
-      },
-      "Position": "6660.2305, 45564.64, 755.6282"
-    },
-    {
-      "MutagenObjectType": "PlacedObject",
-      "FormKey": "0000E5:SBS - LivingTaffington.esp",
-      "FormVersion": 126,
-      "Base": "0EF24A:Fallout4.esm",
-      "EnableParent": {
-        "Reference": "0001B0:SBS - LivingTaffington.esp",
-        "Flags": [
-          "SetEnableStateToOppositeOfParent"
-        ],
-        "Unknown": "0x000000"
-      },
-      "LinkedReferences": [
-        {
-          "KeywordOrReference": "054BA6:Fallout4.esm",
-          "Reference": "135A90:Fallout4.esm"
-        }
-      ],
-      "Position": "5246.453, 46083.23, 471.46323",
-      "Rotation": "0, 0, 0.69000024"
-    },
-    {
-      "MutagenObjectType": "PlacedObject",
-      "FormKey": "0000E6:SBS - LivingTaffington.esp",
-      "FormVersion": 126,
-      "Base": "0EF24A:Fallout4.esm",
-      "EnableParent": {
-        "Reference": "0001B0:SBS - LivingTaffington.esp",
-        "Flags": [
-          "SetEnableStateToOppositeOfParent"
-        ],
-        "Unknown": "0x000000"
-      },
-      "LinkedReferences": [
-        {
-          "KeywordOrReference": "054BA6:Fallout4.esm",
-          "Reference": "135A90:Fallout4.esm"
-        }
-      ],
-      "Position": "5393.874, 46005.062, 471.33755",
-      "Rotation": "0, 0, 3.7431815"
-    },
-    {
-      "MutagenObjectType": "PlacedObject",
-      "FormKey": "0000E7:SBS - LivingTaffington.esp",
-      "FormVersion": 126,
-      "Base": "0EF24A:Fallout4.esm",
-      "EnableParent": {
-        "Reference": "0001B0:SBS - LivingTaffington.esp",
-        "Flags": [
-          "SetEnableStateToOppositeOfParent"
-        ],
-        "Unknown": "0x000000"
-      },
-      "LinkedReferences": [
-        {
-          "KeywordOrReference": "054BA6:Fallout4.esm",
-          "Reference": "135A90:Fallout4.esm"
-        }
-      ],
-      "Position": "5242.777, 45689.523, 469.20844",
-      "Rotation": "0, 0, 3.7431815"
-    },
-    {
-      "MutagenObjectType": "PlacedObject",
-      "FormKey": "0000E8:SBS - LivingTaffington.esp",
-      "FormVersion": 126,
-      "Base": "0EF24A:Fallout4.esm",
-      "EnableParent": {
-        "Reference": "0001B0:SBS - LivingTaffington.esp",
-        "Flags": [
-          "SetEnableStateToOppositeOfParent"
-        ],
-        "Unknown": "0x000000"
-      },
-      "LinkedReferences": [
-        {
-          "KeywordOrReference": "054BA6:Fallout4.esm",
-          "Reference": "135A90:Fallout4.esm"
-        }
-      ],
-      "Position": "5478.2573, 46260.57, 471.71704",
-      "Rotation": "0, 0, 3.7431815"
-    },
-    {
-      "MutagenObjectType": "PlacedObject",
-      "FormKey": "0000E9:SBS - LivingTaffington.esp",
-      "FormVersion": 126,
-      "Base": "0EF24A:Fallout4.esm",
-      "EnableParent": {
-        "Reference": "0001B0:SBS - LivingTaffington.esp",
-        "Flags": [
-          "SetEnableStateToOppositeOfParent"
-        ],
-        "Unknown": "0x000000"
-      },
-      "LinkedReferences": [
-        {
-          "KeywordOrReference": "054BA6:Fallout4.esm",
-          "Reference": "135A90:Fallout4.esm"
-        }
-      ],
-      "Position": "5442.6265, 45687.266, 473.46967",
-      "Rotation": "0, 0, 3.7431815"
-    },
-    {
-      "MutagenObjectType": "PlacedObject",
       "FormKey": "0000EA:SBS - LivingTaffington.esp",
       "MajorRecordFlagsRaw": 2048,
       "Fallout4MajorRecordFlags": [
@@ -2087,305 +1711,6 @@
       ],
       "Position": "6314.7764, 45670.117, 499.62823",
       "Rotation": "0, 0, 5.4231815"
-    },
-    {
-      "MutagenObjectType": "PlacedObject",
-      "FormKey": "0000EB:SBS - LivingTaffington.esp",
-      "FormVersion": 126,
-      "Base": "1125CF:Fallout4.esm",
-      "ReferenceGroup": "1817FC:Fallout4.esm",
-      "ActivateParents": {
-        "Parents": [
-          {
-            "Reference": "181800:Fallout4.esm"
-          }
-        ]
-      },
-      "EnableParent": {
-        "Reference": "0001B0:SBS - LivingTaffington.esp",
-        "Flags": [
-          "SetEnableStateToOppositeOfParent"
-        ],
-        "Unknown": "0x000000"
-      },
-      "LinkedReferences": [
-        {
-          "Reference": "1817FF:Fallout4.esm"
-        }
-      ],
-      "Position": "6322.097, 45917.746, 745.0428",
-      "Rotation": "3.2644744, 5.6545353, 4.4994516"
-    },
-    {
-      "MutagenObjectType": "PlacedObject",
-      "FormKey": "0000EC:SBS - LivingTaffington.esp",
-      "Base": "139F82:Fallout4.esm",
-      "ReferenceGroup": "1817FC:Fallout4.esm",
-      "LeveledItemBaseObject": "140F3D:Fallout4.esm",
-      "EnableParent": {
-        "Reference": "0001B0:SBS - LivingTaffington.esp",
-        "Flags": [
-          "SetEnableStateToOppositeOfParent"
-        ],
-        "Unknown": "0x000000"
-      },
-      "Position": "6335.372, 45919.75, 721.72894",
-      "Rotation": "3.2644744, 5.6545353, 4.488657"
-    },
-    {
-      "MutagenObjectType": "PlacedTrap",
-      "FormKey": "0000ED:SBS - LivingTaffington.esp",
-      "MajorRecordFlagsRaw": 2048,
-      "FormVersion": 128,
-      "Fallout4MajorRecordFlags": [
-        "InitiallyDisabled"
-      ],
-      "EnableParent": {
-        "Reference": "2196DA:Fallout4.esm",
-        "Unknown": "0x000000"
-      },
-      "Position": "4775.3833, 46965.965, 548.52875",
-      "MajorFlags": [
-        "InitiallyDisabled"
-      ],
-      "Projectile": "0E56C3:Fallout4.esm"
-    },
-    {
-      "MutagenObjectType": "PlacedObject",
-      "FormKey": "0000EE:SBS - LivingTaffington.esp",
-      "Base": "10BE8C:Fallout4.esm",
-      "EnableParent": {
-        "Reference": "0001B0:SBS - LivingTaffington.esp",
-        "Flags": [
-          "SetEnableStateToOppositeOfParent"
-        ],
-        "Unknown": "0x000000"
-      },
-      "Position": "6753.4087, 46861.86, 499.62827"
-    },
-    {
-      "MutagenObjectType": "PlacedObject",
-      "FormKey": "0000EF:SBS - LivingTaffington.esp",
-      "Base": "10BE8C:Fallout4.esm",
-      "EnableParent": {
-        "Reference": "0001B0:SBS - LivingTaffington.esp",
-        "Flags": [
-          "SetEnableStateToOppositeOfParent"
-        ],
-        "Unknown": "0x000000"
-      },
-      "Position": "6881.537, 46860.973, 499.62827"
-    },
-    {
-      "MutagenObjectType": "PlacedObject",
-      "FormKey": "0000F0:SBS - LivingTaffington.esp",
-      "FormVersion": 126,
-      "Base": "001DFD:Fallout4.esm",
-      "EnableParent": {
-        "Reference": "0001B0:SBS - LivingTaffington.esp",
-        "Flags": [
-          "SetEnableStateToOppositeOfParent"
-        ],
-        "Unknown": "0x000000"
-      },
-      "Scale": 0.65,
-      "Position": "6220.7734, 46784.605, 513.1851",
-      "Rotation": "3.729596, 4.7128778, 5.6393332"
-    },
-    {
-      "MutagenObjectType": "PlacedObject",
-      "FormKey": "0000F1:SBS - LivingTaffington.esp",
-      "Base": "139F84:Fallout4.esm",
-      "ReferenceGroup": "18180B:Fallout4.esm",
-      "LeveledItemBaseObject": "140F4F:Fallout4.esm",
-      "EnableParent": {
-        "Reference": "0001B0:SBS - LivingTaffington.esp",
-        "Flags": [
-          "SetEnableStateToOppositeOfParent"
-        ],
-        "Unknown": "0x000000"
-      },
-      "Position": "6196.3525, 46784.637, 530.9542",
-      "Rotation": "6.281721, 0, 1.5600015"
-    },
-    {
-      "MutagenObjectType": "PlacedObject",
-      "FormKey": "0000F2:SBS - LivingTaffington.esp",
-      "FormVersion": 126,
-      "Base": "1125CF:Fallout4.esm",
-      "ReferenceGroup": "181813:Fallout4.esm",
-      "ActivateParents": {
-        "Parents": [
-          {
-            "Reference": "181817:Fallout4.esm"
-          }
-        ]
-      },
-      "EnableParent": {
-        "Reference": "0001B0:SBS - LivingTaffington.esp",
-        "Flags": [
-          "SetEnableStateToOppositeOfParent"
-        ],
-        "Unknown": "0x000000"
-      },
-      "LinkedReferences": [
-        {
-          "Reference": "181816:Fallout4.esm"
-        }
-      ],
-      "Position": "6925.6016, 46813.297, 680.8682",
-      "Rotation": "0.00066322513, 1.0308473, 4.712958"
-    },
-    {
-      "MutagenObjectType": "PlacedObject",
-      "FormKey": "0000F3:SBS - LivingTaffington.esp",
-      "Base": "139F82:Fallout4.esm",
-      "ReferenceGroup": "181813:Fallout4.esm",
-      "LeveledItemBaseObject": "140F3D:Fallout4.esm",
-      "EnableParent": {
-        "Reference": "0001B0:SBS - LivingTaffington.esp",
-        "Flags": [
-          "SetEnableStateToOppositeOfParent"
-        ],
-        "Unknown": "0x000000"
-      },
-      "Position": "6901.13, 46809.13, 691.2358",
-      "Rotation": "0.00066322513, 1.0308473, 4.7180214"
-    },
-    {
-      "MutagenObjectType": "PlacedObject",
-      "FormKey": "0000F4:SBS - LivingTaffington.esp",
-      "FormVersion": 126,
-      "Base": "118F57:Fallout4.esm",
-      "EnableParent": {
-        "Reference": "0001B0:SBS - LivingTaffington.esp",
-        "Flags": [
-          "SetEnableStateToOppositeOfParent"
-        ],
-        "Unknown": "0x000000"
-      },
-      "LinkedReferences": [
-        {
-          "KeywordOrReference": "054BA6:Fallout4.esm",
-          "Reference": "135A90:Fallout4.esm"
-        }
-      ],
-      "Position": "6469.379, 46234.91, 752.14215",
-      "Rotation": "0, 0, 1.5899985"
-    },
-    {
-      "MutagenObjectType": "PlacedObject",
-      "FormKey": "0000F5:SBS - LivingTaffington.esp",
-      "FormVersion": 126,
-      "Base": "18C56F:Fallout4.esm",
-      "EnableParent": {
-        "Reference": "0001B0:SBS - LivingTaffington.esp",
-        "Flags": [
-          "SetEnableStateToOppositeOfParent"
-        ],
-        "Unknown": "0x000000"
-      },
-      "LinkedReferences": [
-        {
-          "KeywordOrReference": "054BA6:Fallout4.esm",
-          "Reference": "135A90:Fallout4.esm"
-        }
-      ],
-      "Position": "6127.6025, 45605.312, 755.08105",
-      "Rotation": "0, 0, 4.7262816"
-    },
-    {
-      "MutagenObjectType": "PlacedObject",
-      "FormKey": "0000F6:SBS - LivingTaffington.esp",
-      "FormVersion": 126,
-      "Base": "118F57:Fallout4.esm",
-      "EnableParent": {
-        "Reference": "0001B0:SBS - LivingTaffington.esp",
-        "Flags": [
-          "SetEnableStateToOppositeOfParent"
-        ],
-        "Unknown": "0x000000"
-      },
-      "LinkedReferences": [
-        {
-          "KeywordOrReference": "054BA6:Fallout4.esm",
-          "Reference": "135A90:Fallout4.esm"
-        }
-      ],
-      "Position": "6757.0776, 45561.74, 495.15988",
-      "Rotation": "0, 0, 3.1899977"
-    },
-    {
-      "MutagenObjectType": "PlacedObject",
-      "FormKey": "0000F7:SBS - LivingTaffington.esp",
-      "FormVersion": 129,
-      "Base": "0AC8CC:Fallout4.esm",
-      "EnableParent": {
-        "Reference": "0001B0:SBS - LivingTaffington.esp",
-        "Flags": [
-          "SetEnableStateToOppositeOfParent"
-        ],
-        "Unknown": "0x000000"
-      },
-      "Position": "6484.6396, 45526.93, 531.62823"
-    },
-    {
-      "MutagenObjectType": "PlacedObject",
-      "FormKey": "0000F8:SBS - LivingTaffington.esp",
-      "FormVersion": 129,
-      "Base": "189160:Fallout4.esm",
-      "EnableParent": {
-        "Reference": "0001B0:SBS - LivingTaffington.esp",
-        "Flags": [
-          "SetEnableStateToOppositeOfParent"
-        ],
-        "Unknown": "0x000000"
-      },
-      "Position": "6229.0596, 45427.926, 501.80692"
-    },
-    {
-      "MutagenObjectType": "PlacedObject",
-      "FormKey": "0000F9:SBS - LivingTaffington.esp",
-      "FormVersion": 129,
-      "Base": "189160:Fallout4.esm",
-      "EnableParent": {
-        "Reference": "0001B0:SBS - LivingTaffington.esp",
-        "Flags": [
-          "SetEnableStateToOppositeOfParent"
-        ],
-        "Unknown": "0x000000"
-      },
-      "Position": "6158.649, 45417.766, 501.79883",
-      "Rotation": "0, 0, 0.7999996"
-    },
-    {
-      "MutagenObjectType": "PlacedObject",
-      "FormKey": "0000FA:SBS - LivingTaffington.esp",
-      "FormVersion": 129,
-      "Base": "189163:Fallout4.esm",
-      "EnableParent": {
-        "Reference": "0001B0:SBS - LivingTaffington.esp",
-        "Flags": [
-          "SetEnableStateToOppositeOfParent"
-        ],
-        "Unknown": "0x000000"
-      },
-      "Position": "6164.21, 45423.367, 574.6369"
-    },
-    {
-      "MutagenObjectType": "PlacedObject",
-      "FormKey": "0000FB:SBS - LivingTaffington.esp",
-      "FormVersion": 129,
-      "Base": "01A4B6:Fallout4.esm",
-      "EnableParent": {
-        "Reference": "0001B0:SBS - LivingTaffington.esp",
-        "Flags": [
-          "SetEnableStateToOppositeOfParent"
-        ],
-        "Unknown": "0x000000"
-      },
-      "Position": "5866.705, 45356.902, 506.4552",
-      "Rotation": "4.7114816, 1.1704038, 3.1295953"
     },
     {
       "MutagenObjectType": "PlacedObject",
@@ -5295,6 +4620,345 @@
       ],
       "Position": "6030.208, 46092.453, 643.8436",
       "Rotation": "0, 0, 4.712391"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "23A314:Fallout4.esm",
+      "VersionControl": 6495959,
+      "FormVersion": 129,
+      "Base": "189160:Fallout4.esm",
+      "Position": "6158.649, 45417.766, 501.79883",
+      "Rotation": "0, -0, 0.8",
+      "EnableParent": {
+        "Reference": "000800:SBS - LivingTaffington.esp",
+        "Flags": [
+          "SetEnableStateToOppositeOfParent"
+        ],
+        "Unknown": "0x000000"
+      }
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "23A313:Fallout4.esm",
+      "VersionControl": 6495959,
+      "FormVersion": 129,
+      "Base": "189160:Fallout4.esm",
+      "Position": "6229.0596, 45427.926, 501.80692",
+      "EnableParent": {
+        "Reference": "000800:SBS - LivingTaffington.esp",
+        "Flags": [
+          "SetEnableStateToOppositeOfParent"
+        ],
+        "Unknown": "0x000000"
+      }
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "23A311:Fallout4.esm",
+      "VersionControl": 6495959,
+      "FormVersion": 129,
+      "Base": "0AC8CC:Fallout4.esm",
+      "Position": "6484.6396, 45526.93, 531.62823",
+      "EnableParent": {
+        "Reference": "000800:SBS - LivingTaffington.esp",
+        "Flags": [
+          "SetEnableStateToOppositeOfParent"
+        ],
+        "Unknown": "0x000000"
+      }
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "03E4FC:Fallout4.esm",
+      "VersionControl": 5578083,
+      "FormVersion": 126,
+      "Version2": 1,
+      "Base": "059B15:Fallout4.esm",
+      "Position": "6487.676, 45553.316, 507.83917",
+      "Rotation": "0, -0, 1.5400001",
+      "EnableParent": {
+        "Reference": "000800:SBS - LivingTaffington.esp",
+        "Flags": [
+          "SetEnableStateToOppositeOfParent"
+        ],
+        "Unknown": "0x000000"
+      }
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "03E4F7:Fallout4.esm",
+      "VersionControl": 5578083,
+      "FormVersion": 126,
+      "Version2": 1,
+      "Base": "0211C4:Fallout4.esm",
+      "Position": "6469.239, 45534.098, 531.62823",
+      "EnableParent": {
+        "Reference": "000800:SBS - LivingTaffington.esp",
+        "Flags": [
+          "SetEnableStateToOppositeOfParent"
+        ],
+        "Unknown": "0x000000"
+      }
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "19901A:Fallout4.esm",
+      "VersionControl": 8396142,
+      "FormVersion": 126,
+      "Version2": 3,
+      "Base": "118F57:Fallout4.esm",
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "135A90:Fallout4.esm"
+        }
+      ],
+      "Position": "6469.379, 46234.91, 752.14215",
+      "Rotation": "0, -0, 1.5899991",
+      "EnableParent": {
+        "Reference": "000800:SBS - LivingTaffington.esp",
+        "Flags": [
+          "SetEnableStateToOppositeOfParent"
+        ],
+        "Unknown": "0x000000"
+      }
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "05A571:Fallout4.esm",
+      "VersionControl": 5577973,
+      "FormVersion": 126,
+      "Version2": 5,
+      "Base": "001DFD:Fallout4.esm",
+      "Position": "6227.958, 45764.625, 507.55484",
+      "Rotation": "-1.5707965, -0.020001214, 6.880511E-08",
+      "EnableParent": {
+        "Reference": "000800:SBS - LivingTaffington.esp",
+        "Flags": [
+          "SetEnableStateToOppositeOfParent"
+        ],
+        "Unknown": "0x000000"
+      }
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "05A575:Fallout4.esm",
+      "VersionControl": 5577973,
+      "FormVersion": 126,
+      "Version2": 3,
+      "Base": "001DFF:Fallout4.esm",
+      "Position": "6284.215, 45760.164, 507.55484",
+      "Rotation": "-1.5707964, -0.2600005, 3.3305244E-07",
+      "EnableParent": {
+        "Reference": "000800:SBS - LivingTaffington.esp",
+        "Flags": [
+          "SetEnableStateToOppositeOfParent"
+        ],
+        "Unknown": "0x000000"
+      }
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "07E254:Fallout4.esm",
+      "VersionControl": 5577833,
+      "FormVersion": 126,
+      "Version2": 2,
+      "Base": "0211F6:Fallout4.esm",
+      "Position": "6884.4526, 47012.344, 503.62827",
+      "Rotation": "0, -0, 0.1409343",
+      "EnableParent": {
+        "Reference": "000800:SBS - LivingTaffington.esp",
+        "Flags": [
+          "SetEnableStateToOppositeOfParent"
+        ],
+        "Unknown": "0x000000"
+      }
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "087A93:Fallout4.esm",
+      "VersionControl": 4659990,
+      "FormVersion": 126,
+      "Version2": 1,
+      "Base": "05238F:Fallout4.esm",
+      "Position": "6435.5034, 46265.65, 540.25323",
+      "Rotation": "0, -0, 4.833188",
+      "EnableParent": {
+        "Reference": "000800:SBS - LivingTaffington.esp",
+        "Flags": [
+          "SetEnableStateToOppositeOfParent"
+        ],
+        "Unknown": "0x000000"
+      }
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0FBA43:Fallout4.esm",
+      "VersionControl": 6495889,
+      "FormVersion": 126,
+      "Version2": 6,
+      "Base": "0EF24A:Fallout4.esm",
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "135A90:Fallout4.esm"
+        }
+      ],
+      "Position": "5246.453, 46083.23, 471.46323",
+      "Rotation": "0, -0, 0.69",
+      "EnableParent": {
+        "Reference": "000800:SBS - LivingTaffington.esp",
+        "Flags": [
+          "SetEnableStateToOppositeOfParent"
+        ],
+        "Unknown": "0x000000"
+      }
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0FBA44:Fallout4.esm",
+      "VersionControl": 6495889,
+      "FormVersion": 126,
+      "Version2": 5,
+      "Base": "0EF24A:Fallout4.esm",
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "135A90:Fallout4.esm"
+        }
+      ],
+      "Position": "5393.874, 46005.062, 471.33755",
+      "Rotation": "0, -0, 3.7431822",
+      "EnableParent": {
+        "Reference": "000800:SBS - LivingTaffington.esp",
+        "Flags": [
+          "SetEnableStateToOppositeOfParent"
+        ],
+        "Unknown": "0x000000"
+      }
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0FBA45:Fallout4.esm",
+      "VersionControl": 6495889,
+      "FormVersion": 126,
+      "Version2": 5,
+      "Base": "0EF24A:Fallout4.esm",
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "135A90:Fallout4.esm"
+        }
+      ],
+      "Position": "5242.777, 45689.523, 469.20844",
+      "Rotation": "0, -0, 3.7431822",
+      "EnableParent": {
+        "Reference": "000800:SBS - LivingTaffington.esp",
+        "Flags": [
+          "SetEnableStateToOppositeOfParent"
+        ],
+        "Unknown": "0x000000"
+      }
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0FBA46:Fallout4.esm",
+      "VersionControl": 6495889,
+      "FormVersion": 126,
+      "Version2": 4,
+      "Base": "0EF24A:Fallout4.esm",
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "135A90:Fallout4.esm"
+        }
+      ],
+      "Position": "5478.2573, 46260.57, 471.71704",
+      "Rotation": "0, -0, 3.7431822",
+      "EnableParent": {
+        "Reference": "000800:SBS - LivingTaffington.esp",
+        "Flags": [
+          "SetEnableStateToOppositeOfParent"
+        ],
+        "Unknown": "0x000000"
+      }
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0FBA47:Fallout4.esm",
+      "VersionControl": 6495889,
+      "FormVersion": 126,
+      "Version2": 5,
+      "Base": "0EF24A:Fallout4.esm",
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "135A90:Fallout4.esm"
+        }
+      ],
+      "Position": "5442.6265, 45687.266, 473.46967",
+      "Rotation": "0, -0, 3.7431822",
+      "EnableParent": {
+        "Reference": "000800:SBS - LivingTaffington.esp",
+        "Flags": [
+          "SetEnableStateToOppositeOfParent"
+        ],
+        "Unknown": "0x000000"
+      }
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "1A6954:Fallout4.esm",
+      "VersionControl": 8396142,
+      "FormVersion": 126,
+      "Version2": 2,
+      "Base": "118F57:Fallout4.esm",
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "135A90:Fallout4.esm"
+        }
+      ],
+      "Position": "6757.0776, 45561.74, 495.15988",
+      "Rotation": "0, -0, 3.1899977",
+      "EnableParent": {
+        "Reference": "000800:SBS - LivingTaffington.esp",
+        "Flags": [
+          "SetEnableStateToOppositeOfParent"
+        ],
+        "Unknown": "0x000000"
+      }
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "23A315:Fallout4.esm",
+      "VersionControl": 6495959,
+      "FormVersion": 129,
+      "Base": "189163:Fallout4.esm",
+      "Position": "6164.21, 45423.367, 574.6369",
+      "EnableParent": {
+        "Reference": "000800:SBS - LivingTaffington.esp",
+        "Flags": [
+          "SetEnableStateToOppositeOfParent"
+        ],
+        "Unknown": "0x000000"
+      }
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "23A316:Fallout4.esm",
+      "VersionControl": 6495959,
+      "FormVersion": 129,
+      "Base": "01A4B6:Fallout4.esm",
+      "Position": "5866.705, 45356.902, 506.4552",
+      "Rotation": "-1.5717041, 1.170403, 3.1295953",
+      "EnableParent": {
+        "Reference": "000800:SBS - LivingTaffington.esp",
+        "Flags": [
+          "SetEnableStateToOppositeOfParent"
+        ],
+        "Unknown": "0x000000"
+      }
     }
   ],
   "MajorFlags": [

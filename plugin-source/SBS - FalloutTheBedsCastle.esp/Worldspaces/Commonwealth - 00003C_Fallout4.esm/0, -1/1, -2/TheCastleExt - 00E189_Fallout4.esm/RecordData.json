@@ -976,28 +976,6 @@
     },
     {
       "MutagenObjectType": "PlacedObject",
-      "FormKey": "00003E:SBS - FalloutTheBedsCastle.esp",
-      "MajorRecordFlagsRaw": 2048,
-      "Fallout4MajorRecordFlags": [
-        "InitiallyDisabled"
-      ],
-      "Base": "1A90C4:Fallout4.esm",
-      "Layer": "000001:SBS - FalloutTheBedsCastle.esp",
-      "EnableParent": {
-        "Reference": "0000FC:SBS - FalloutTheBedsCastle.esp",
-        "Unknown": "0x000000"
-      },
-      "LinkedReferences": [
-        {
-          "KeywordOrReference": "054BA6:Fallout4.esm",
-          "Reference": "066EB6:Fallout4.esm"
-        }
-      ],
-      "Position": "48310.88, -48823.07, 1322.2429",
-      "Rotation": "0, 0, 0.016186183"
-    },
-    {
-      "MutagenObjectType": "PlacedObject",
       "FormKey": "000042:SBS - FalloutTheBedsCastle.esp",
       "MajorRecordFlagsRaw": 2048,
       "Fallout4MajorRecordFlags": [
