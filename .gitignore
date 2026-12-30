@@ -13,3 +13,9 @@
 !/.github/**
 !/fomod/
 !/fomod/**
+!/converter/
+!/converter/*.py
+!/blueprints/
+!/blueprints/**
+!/.claude/
+!/.claude/**

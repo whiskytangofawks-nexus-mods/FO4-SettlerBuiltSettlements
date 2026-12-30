@@ -1,0 +1,5237 @@
+{
+  "FormKey": "000B42:DLCCoast.esm",
+  "IsCompressed": true,
+  "MajorRecordFlagsRaw": 262144,
+  "VersionControl": 2760877,
+  "EditorID": "LongfellowsCabinExt",
+  "Version2": 5,
+  "Fallout4MajorRecordFlags": [
+    "Compressed"
+  ],
+  "Flags": [
+    "HasWater"
+  ],
+  "PreVisFilesTimestamp": 8365,
+  "InPreVisFileOf": "000BEB:DLCCoast.esm",
+  "PreCombinedFilesTimestamp": 8365,
+  "Grid": {
+    "Point": "13, 10",
+    "Flags": "-1344236288"
+  },
+  "MaxHeightData": {
+    "Offset": 512.0,
+    "HeightMap": [
+      [
+        2,
+        2,
+        2,
+        2,
+        3,
+        3,
+        3,
+        6,
+        6,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        4,
+        4,
+        3,
+        3,
+        2,
+        2,
+        2,
+        2,
+        4
+      ],
+      [
+        2,
+        2,
+        3,
+        3,
+        6,
+        7,
+        3,
+        6,
+        6,
+        4,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        4,
+        5,
+        7,
+        7,
+        5,
+        7,
+        6,
+        2,
+        2,
+        2,
+        2
+      ],
+      [
+        3,
+        3,
+        3,
+        3,
+        6,
+        6,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        7,
+        8,
+        3,
+        6,
+        7,
+        7,
+        2,
+        2,
+        2,
+        2
+      ],
+      [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        7,
+        3,
+        3,
+        3,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      [
+        3,
+        3,
+        3,
+        3,
+        4,
+        4,
+        4,
+        5,
+        5,
+        4,
+        4,
+        6,
+        4,
+        4,
+        4,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      [
+        3,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        5,
+        5,
+        4,
+        5,
+        6,
+        4,
+        4,
+        4,
+        4,
+        3,
+        3,
+        4,
+        4,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      [
+        3,
+        4,
+        4,
+        4,
+        4,
+        5,
+        5,
+        5,
+        4,
+        4,
+        5,
+        5,
+        5,
+        4,
+        4,
+        4,
+        3,
+        4,
+        4,
+        4,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      [
+        4,
+        4,
+        4,
+        4,
+        5,
+        5,
+        5,
+        5,
+        4,
+        7,
+        7,
+        7,
+        7,
+        6,
+        4,
+        4,
+        3,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        3,
+        3,
+        3,
+        3,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      [
+        4,
+        4,
+        4,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        7,
+        7,
+        7,
+        7,
+        6,
+        4,
+        4,
+        3,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        3,
+        3,
+        3,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      [
+        6,
+        4,
+        5,
+        5,
+        6,
+        5,
+        5,
+        5,
+        5,
+        7,
+        7,
+        7,
+        7,
+        6,
+        4,
+        4,
+        3,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        3,
+        3,
+        3,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      [
+        5,
+        4,
+        5,
+        6,
+        6,
+        5,
+        5,
+        5,
+        6,
+        7,
+        7,
+        7,
+        7,
+        6,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        3,
+        3,
+        3,
+        3,
+        2,
+        2,
+        2,
+        2
+      ],
+      [
+        5,
+        5,
+        5,
+        6,
+        6,
+        5,
+        5,
+        5,
+        6,
+        7,
+        7,
+        7,
+        7,
+        7,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        3,
+        3,
+        3,
+        3,
+        2,
+        2,
+        2,
+        2
+      ],
+      [
+        5,
+        5,
+        5,
+        8,
+        9,
+        5,
+        5,
+        5,
+        4,
+        7,
+        7,
+        8,
+        7,
+        7,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        3,
+        3,
+        3,
+        3,
+        3,
+        2,
+        2,
+        2
+      ],
+      [
+        5,
+        5,
+        5,
+        7,
+        5,
+        5,
+        5,
+        5,
+        4,
+        7,
+        7,
+        8,
+        7,
+        7,
+        4,
+        4,
+        4,
+        4,
+        11,
+        4,
+        4,
+        4,
+        4,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        2,
+        2,
+        2
+      ],
+      [
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        4,
+        4,
+        11,
+        12,
+        13,
+        12,
+        4,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        2,
+        2,
+        2
+      ],
+      [
+        6,
+        6,
+        6,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        4,
+        4,
+        10,
+        10,
+        4,
+        4,
+        3,
+        4,
+        4,
+        3,
+        3,
+        3,
+        3,
+        3,
+        2,
+        2
+      ],
+      [
+        6,
+        6,
+        6,
+        6,
+        6,
+        5,
+        5,
+        5,
+        5,
+        7,
+        5,
+        5,
+        6,
+        5,
+        5,
+        5,
+        5,
+        4,
+        10,
+        10,
+        9,
+        4,
+        4,
+        3,
+        3,
+        4,
+        4,
+        4,
+        3,
+        3,
+        2,
+        2
+      ],
+      [
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        5,
+        5,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        5,
+        11,
+        12,
+        10,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        3,
+        3,
+        3,
+        3
+      ],
+      [
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        5,
+        5,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        5,
+        8,
+        11,
+        11,
+        4,
+        3,
+        4,
+        4,
+        4,
+        4,
+        9,
+        4,
+        7,
+        3,
+        3,
+        3
+      ],
+      [
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        5,
+        5,
+        9,
+        4,
+        4,
+        3,
+        4,
+        4,
+        4,
+        10,
+        11,
+        12,
+        9,
+        9,
+        3,
+        3
+      ],
+      [
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        5,
+        5,
+        5,
+        5,
+        5,
+        4,
+        4,
+        4,
+        4,
+        4,
+        3,
+        4,
+        4,
+        12,
+        13,
+        13,
+        10,
+        10,
+        4,
+        6
+      ],
+      [
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        5,
+        5,
+        5,
+        5,
+        4,
+        4,
+        4,
+        4,
+        3,
+        3,
+        4,
+        4,
+        11,
+        4,
+        9,
+        10,
+        10,
+        3
+      ],
+      [
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        13,
+        6,
+        6,
+        6,
+        6,
+        6,
+        5,
+        5,
+        5,
+        4,
+        4,
+        4,
+        4,
+        3,
+        3,
+        4,
+        4,
+        4,
+        11,
+        12,
+        8,
+        3
+      ],
+      [
+        6,
+        6,
+        6,
+        7,
+        7,
+        7,
+        7,
+        6,
+        6,
+        6,
+        14,
+        14,
+        11,
+        6,
+        6,
+        6,
+        6,
+        5,
+        5,
+        4,
+        4,
+        4,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        4
+      ],
+      [
+        6,
+        6,
+        7,
+        7,
+        7,
+        7,
+        7,
+        6,
+        6,
+        6,
+        14,
+        12,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        5,
+        4,
+        4,
+        4,
+        4,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        4,
+        4,
+        4
+      ],
+      [
+        6,
+        6,
+        6,
+        7,
+        7,
+        7,
+        7,
+        7,
+        6,
+        11,
+        15,
+        15,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        5,
+        4,
+        4,
+        4,
+        4,
+        3,
+        3,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      [
+        6,
+        6,
+        6,
+        7,
+        7,
+        7,
+        6,
+        6,
+        6,
+        12,
+        14,
+        13,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        5,
+        5,
+        5,
+        4,
+        4,
+        3,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      [
+        6,
+        6,
+        6,
+        6,
+        7,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        5,
+        5,
+        4,
+        4,
+        4,
+        4,
+        5,
+        5,
+        4,
+        5,
+        4,
+        4,
+        3
+      ],
+      [
+        6,
+        6,
+        6,
+        6,
+        7,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        5,
+        5,
+        6,
+        5,
+        5,
+        5,
+        4,
+        4,
+        4,
+        4,
+        5,
+        5,
+        5,
+        3,
+        2,
+        2
+      ],
+      [
+        13,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        5,
+        5,
+        5,
+        5,
+        4,
+        4,
+        5,
+        4,
+        4,
+        5,
+        5,
+        5,
+        3,
+        2,
+        1,
+        1
+      ],
+      [
+        15,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        5,
+        5,
+        5,
+        5,
+        4,
+        5,
+        4,
+        4,
+        5,
+        5,
+        5,
+        4,
+        4,
+        2,
+        1,
+        0,
+        0
+      ],
+      [
+        13,
+        14,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        7,
+        7,
+        6,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        4,
+        3,
+        3,
+        2,
+        1,
+        0,
+        0,
+        0
+      ]
+    ]
+  },
+  "WaterHeight": 3.4028235e+38,
+  "Regions": [
+    "03B3EE:DLCCoast.esm",
+    "044170:DLCCoast.esm",
+    "2388E1:Fallout4.esm",
+    "00ADA4:DLCCoast.esm",
+    "02B254:DLCCoast.esm",
+    "053D13:DLCCoast.esm"
+  ],
+  "Location": "020649:DLCCoast.esm",
+  "PhysicsReferences": [
+    "02D3DA:DLCCoast.esm",
+    "04E955:DLCCoast.esm",
+    "02F327:DLCCoast.esm",
+    "048BAD:DLCCoast.esm"
+  ],
+  "CombinedMeshes": [
+    28861806,
+    158464202,
+    176306026,
+    425316049,
+    462555487,
+    524771173,
+    563641934,
+    662107564,
+    773568110,
+    850632099,
+    851700405,
+    942779081,
+    973764369,
+    1001525887,
+    1043282813,
+    1499057873,
+    1556408275,
+    1735849388,
+    2016520905,
+    2075267711,
+    2809591212,
+    2998115747,
+    3090262729,
+    3149009535,
+    3190766461
+  ],
+  "CombinedMeshReferences": [
+    {
+      "Reference": "012802:DLCCoast.esm",
+      "CombinedMesh": 3090262729
+    },
+    {
+      "Reference": "012847:DLCCoast.esm",
+      "CombinedMesh": 662107564
+    },
+    {
+      "Reference": "011CDF:DLCCoast.esm",
+      "CombinedMesh": 28861806
+    },
+    {
+      "Reference": "01281B:DLCCoast.esm",
+      "CombinedMesh": 942779081
+    },
+    {
+      "Reference": "013E81:DLCCoast.esm",
+      "CombinedMesh": 850632099
+    },
+    {
+      "Reference": "0127D5:DLCCoast.esm",
+      "CombinedMesh": 1499057873
+    },
+    {
+      "Reference": "01281E:DLCCoast.esm",
+      "CombinedMesh": 942779081
+    },
+    {
+      "Reference": "011CED:DLCCoast.esm",
+      "CombinedMesh": 462555487
+    },
+    {
+      "Reference": "0127D0:DLCCoast.esm",
+      "CombinedMesh": 1499057873
+    },
+    {
+      "Reference": "0127E7:DLCCoast.esm",
+      "CombinedMesh": 942779081
+    },
+    {
+      "Reference": "04E947:DLCCoast.esm",
+      "CombinedMesh": 158464202
+    },
+    {
+      "Reference": "0127A2:DLCCoast.esm",
+      "CombinedMesh": 28861806
+    },
+    {
+      "Reference": "011CDA:DLCCoast.esm",
+      "CombinedMesh": 851700405
+    },
+    {
+      "Reference": "011CE7:DLCCoast.esm",
+      "CombinedMesh": 425316049
+    },
+    {
+      "Reference": "013E4E:DLCCoast.esm",
+      "CombinedMesh": 1043282813
+    },
+    {
+      "Reference": "02F383:DLCCoast.esm",
+      "CombinedMesh": 662107564
+    },
+    {
+      "Reference": "01283A:DLCCoast.esm",
+      "CombinedMesh": 942779081
+    },
+    {
+      "Reference": "015E80:DLCCoast.esm",
+      "CombinedMesh": 942779081
+    },
+    {
+      "Reference": "0127ED:DLCCoast.esm",
+      "CombinedMesh": 2809591212
+    },
+    {
+      "Reference": "012848:DLCCoast.esm",
+      "CombinedMesh": 1001525887
+    },
+    {
+      "Reference": "0127E8:DLCCoast.esm",
+      "CombinedMesh": 942779081
+    },
+    {
+      "Reference": "0127AD:DLCCoast.esm",
+      "CombinedMesh": 850632099
+    },
+    {
+      "Reference": "01284D:DLCCoast.esm",
+      "CombinedMesh": 662107564
+    },
+    {
+      "Reference": "011CE2:DLCCoast.esm",
+      "CombinedMesh": 425316049
+    },
+    {
+      "Reference": "02F3A8:DLCCoast.esm",
+      "CombinedMesh": 176306026
+    },
+    {
+      "Reference": "04E951:DLCCoast.esm",
+      "CombinedMesh": 2075267711
+    },
+    {
+      "Reference": "012845:DLCCoast.esm",
+      "CombinedMesh": 425316049
+    },
+    {
+      "Reference": "011CDD:DLCCoast.esm",
+      "CombinedMesh": 773568110
+    },
+    {
+      "Reference": "012800:DLCCoast.esm",
+      "CombinedMesh": 3090262729
+    },
+    {
+      "Reference": "0127D7:DLCCoast.esm",
+      "CombinedMesh": 1499057873
+    },
+    {
+      "Reference": "012837:DLCCoast.esm",
+      "CombinedMesh": 942779081
+    },
+    {
+      "Reference": "012819:DLCCoast.esm",
+      "CombinedMesh": 942779081
+    },
+    {
+      "Reference": "0127D2:DLCCoast.esm",
+      "CombinedMesh": 1499057873
+    },
+    {
+      "Reference": "01281C:DLCCoast.esm",
+      "CombinedMesh": 942779081
+    },
+    {
+      "Reference": "04E945:DLCCoast.esm",
+      "CombinedMesh": 158464202
+    },
+    {
+      "Reference": "0127E5:DLCCoast.esm",
+      "CombinedMesh": 942779081
+    },
+    {
+      "Reference": "013E5F:DLCCoast.esm",
+      "CombinedMesh": 942779081
+    },
+    {
+      "Reference": "012805:DLCCoast.esm",
+      "CombinedMesh": 3090262729
+    },
+    {
+      "Reference": "012838:DLCCoast.esm",
+      "CombinedMesh": 942779081
+    },
+    {
+      "Reference": "02F381:DLCCoast.esm",
+      "CombinedMesh": 1735849388
+    },
+    {
+      "Reference": "0127D8:DLCCoast.esm",
+      "CombinedMesh": 1499057873
+    },
+    {
+      "Reference": "011CE5:DLCCoast.esm",
+      "CombinedMesh": 425316049
+    },
+    {
+      "Reference": "01284A:DLCCoast.esm",
+      "CombinedMesh": 662107564
+    },
+    {
+      "Reference": "01284F:DLCCoast.esm",
+      "CombinedMesh": 662107564
+    },
+    {
+      "Reference": "012861:DLCCoast.esm",
+      "CombinedMesh": 942779081
+    },
+    {
+      "Reference": "0127EA:DLCCoast.esm",
+      "CombinedMesh": 2809591212
+    },
+    {
+      "Reference": "015E87:DLCCoast.esm",
+      "CombinedMesh": 2016520905
+    },
+    {
+      "Reference": "02F384:DLCCoast.esm",
+      "CombinedMesh": 662107564
+    },
+    {
+      "Reference": "011D0B:DLCCoast.esm",
+      "CombinedMesh": 1001525887
+    },
+    {
+      "Reference": "0127DD:DLCCoast.esm",
+      "CombinedMesh": 425316049
+    },
+    {
+      "Reference": "0127F3:DLCCoast.esm",
+      "CombinedMesh": 3149009535
+    },
+    {
+      "Reference": "02F3AA:DLCCoast.esm",
+      "CombinedMesh": 942779081
+    },
+    {
+      "Reference": "02064A:DLCCoast.esm",
+      "CombinedMesh": 524771173
+    },
+    {
+      "Reference": "01284C:DLCCoast.esm",
+      "CombinedMesh": 662107564
+    },
+    {
+      "Reference": "02F3A9:DLCCoast.esm",
+      "CombinedMesh": 942779081
+    },
+    {
+      "Reference": "02F369:DLCCoast.esm",
+      "CombinedMesh": 1499057873
+    },
+    {
+      "Reference": "011CE3:DLCCoast.esm",
+      "CombinedMesh": 425316049
+    },
+    {
+      "Reference": "0127DE:DLCCoast.esm",
+      "CombinedMesh": 425316049
+    },
+    {
+      "Reference": "012855:DLCCoast.esm",
+      "CombinedMesh": 773568110
+    },
+    {
+      "Reference": "013E4F:DLCCoast.esm",
+      "CombinedMesh": 1043282813
+    },
+    {
+      "Reference": "011CE6:DLCCoast.esm",
+      "CombinedMesh": 425316049
+    },
+    {
+      "Reference": "012850:DLCCoast.esm",
+      "CombinedMesh": 662107564
+    },
+    {
+      "Reference": "01283B:DLCCoast.esm",
+      "CombinedMesh": 942779081
+    },
+    {
+      "Reference": "0127EC:DLCCoast.esm",
+      "CombinedMesh": 2809591212
+    },
+    {
+      "Reference": "012849:DLCCoast.esm",
+      "CombinedMesh": 1001525887
+    },
+    {
+      "Reference": "011CEC:DLCCoast.esm",
+      "CombinedMesh": 462555487
+    },
+    {
+      "Reference": "01281F:DLCCoast.esm",
+      "CombinedMesh": 942779081
+    },
+    {
+      "Reference": "0127D1:DLCCoast.esm",
+      "CombinedMesh": 1499057873
+    },
+    {
+      "Reference": "012806:DLCCoast.esm",
+      "CombinedMesh": 3090262729
+    },
+    {
+      "Reference": "0127E6:DLCCoast.esm",
+      "CombinedMesh": 942779081
+    },
+    {
+      "Reference": "02F37F:DLCCoast.esm",
+      "CombinedMesh": 662107564
+    },
+    {
+      "Reference": "0127A3:DLCCoast.esm",
+      "CombinedMesh": 2998115747
+    },
+    {
+      "Reference": "011CDB:DLCCoast.esm",
+      "CombinedMesh": 563641934
+    },
+    {
+      "Reference": "04E946:DLCCoast.esm",
+      "CombinedMesh": 158464202
+    },
+    {
+      "Reference": "012803:DLCCoast.esm",
+      "CombinedMesh": 3090262729
+    },
+    {
+      "Reference": "0127E3:DLCCoast.esm",
+      "CombinedMesh": 942779081
+    },
+    {
+      "Reference": "02F37A:DLCCoast.esm",
+      "CombinedMesh": 1735849388
+    },
+    {
+      "Reference": "012846:DLCCoast.esm",
+      "CombinedMesh": 662107564
+    },
+    {
+      "Reference": "01281A:DLCCoast.esm",
+      "CombinedMesh": 942779081
+    },
+    {
+      "Reference": "0127D4:DLCCoast.esm",
+      "CombinedMesh": 1499057873
+    },
+    {
+      "Reference": "00959F:DLCCoast.esm",
+      "CombinedMesh": 563641934
+    },
+    {
+      "Reference": "01284E:DLCCoast.esm",
+      "CombinedMesh": 662107564
+    },
+    {
+      "Reference": "0127EB:DLCCoast.esm",
+      "CombinedMesh": 2809591212
+    },
+    {
+      "Reference": "0127DC:DLCCoast.esm",
+      "CombinedMesh": 462555487
+    },
+    {
+      "Reference": "04E952:DLCCoast.esm",
+      "CombinedMesh": 462555487
+    },
+    {
+      "Reference": "01283C:DLCCoast.esm",
+      "CombinedMesh": 942779081
+    },
+    {
+      "Reference": "02F3AB:DLCCoast.esm",
+      "CombinedMesh": 662107564
+    },
+    {
+      "Reference": "011CE1:DLCCoast.esm",
+      "CombinedMesh": 425316049
+    },
+    {
+      "Reference": "005122:DLCCoast.esm",
+      "CombinedMesh": 462555487
+    },
+    {
+      "Reference": "02F380:DLCCoast.esm",
+      "CombinedMesh": 425316049
+    },
+    {
+      "Reference": "011CE4:DLCCoast.esm",
+      "CombinedMesh": 425316049
+    },
+    {
+      "Reference": "01284B:DLCCoast.esm",
+      "CombinedMesh": 662107564
+    },
+    {
+      "Reference": "0127D3:DLCCoast.esm",
+      "CombinedMesh": 1499057873
+    },
+    {
+      "Reference": "02F364:DLCCoast.esm",
+      "CombinedMesh": 1499057873
+    },
+    {
+      "Reference": "01281D:DLCCoast.esm",
+      "CombinedMesh": 942779081
+    },
+    {
+      "Reference": "04E944:DLCCoast.esm",
+      "CombinedMesh": 973764369
+    },
+    {
+      "Reference": "012804:DLCCoast.esm",
+      "CombinedMesh": 3090262729
+    },
+    {
+      "Reference": "0127F2:DLCCoast.esm",
+      "CombinedMesh": 3149009535
+    },
+    {
+      "Reference": "0127F4:DLCCoast.esm",
+      "CombinedMesh": 3149009535
+    },
+    {
+      "Reference": "0127E4:DLCCoast.esm",
+      "CombinedMesh": 942779081
+    },
+    {
+      "Reference": "0127F5:DLCCoast.esm",
+      "CombinedMesh": 3149009535
+    },
+    {
+      "Reference": "0127F6:DLCCoast.esm",
+      "CombinedMesh": 662107564
+    },
+    {
+      "Reference": "04E94D:DLCCoast.esm",
+      "CombinedMesh": 462555487
+    },
+    {
+      "Reference": "0127CF:DLCCoast.esm",
+      "CombinedMesh": 1499057873
+    },
+    {
+      "Reference": "011CDC:DLCCoast.esm",
+      "CombinedMesh": 425316049
+    },
+    {
+      "Reference": "0127F7:DLCCoast.esm",
+      "CombinedMesh": 3190766461
+    },
+    {
+      "Reference": "012839:DLCCoast.esm",
+      "CombinedMesh": 942779081
+    },
+    {
+      "Reference": "012844:DLCCoast.esm",
+      "CombinedMesh": 1043282813
+    },
+    {
+      "Reference": "0127D6:DLCCoast.esm",
+      "CombinedMesh": 1499057873
+    },
+    {
+      "Reference": "015E88:DLCCoast.esm",
+      "CombinedMesh": 2016520905
+    },
+    {
+      "Reference": "02F382:DLCCoast.esm",
+      "CombinedMesh": 1001525887
+    },
+    {
+      "Reference": "0366AB:DLCCoast.esm",
+      "CombinedMesh": 1735849388
+    },
+    {
+      "Reference": "012801:DLCCoast.esm",
+      "CombinedMesh": 3090262729
+    },
+    {
+      "Reference": "048BA8:DLCCoast.esm",
+      "CombinedMesh": 1499057873
+    },
+    {
+      "Reference": "04E941:DLCCoast.esm",
+      "CombinedMesh": 973764369
+    },
+    {
+      "Reference": "048BA9:DLCCoast.esm",
+      "CombinedMesh": 1499057873
+    },
+    {
+      "Reference": "048BAA:DLCCoast.esm",
+      "CombinedMesh": 1499057873
+    },
+    {
+      "Reference": "04E94A:DLCCoast.esm",
+      "CombinedMesh": 1001525887
+    },
+    {
+      "Reference": "04E93F:DLCCoast.esm",
+      "CombinedMesh": 662107564
+    },
+    {
+      "Reference": "04E940:DLCCoast.esm",
+      "CombinedMesh": 662107564
+    },
+    {
+      "Reference": "012836:DLCCoast.esm",
+      "CombinedMesh": 942779081
+    },
+    {
+      "Reference": "04E942:DLCCoast.esm",
+      "CombinedMesh": 1735849388
+    },
+    {
+      "Reference": "04E943:DLCCoast.esm",
+      "CombinedMesh": 1001525887
+    },
+    {
+      "Reference": "04E948:DLCCoast.esm",
+      "CombinedMesh": 158464202
+    },
+    {
+      "Reference": "04E949:DLCCoast.esm",
+      "CombinedMesh": 1556408275
+    },
+    {
+      "Reference": "048BAB:DLCCoast.esm",
+      "CombinedMesh": 1499057873
+    },
+    {
+      "Reference": "04E94B:DLCCoast.esm",
+      "CombinedMesh": 2075267711
+    },
+    {
+      "Reference": "04E94C:DLCCoast.esm",
+      "CombinedMesh": 1556408275
+    },
+    {
+      "Reference": "0127F8:DLCCoast.esm",
+      "CombinedMesh": 3190766461
+    },
+    {
+      "Reference": "04E94E:DLCCoast.esm",
+      "CombinedMesh": 158464202
+    },
+    {
+      "Reference": "04E94F:DLCCoast.esm",
+      "CombinedMesh": 1735849388
+    },
+    {
+      "Reference": "04E950:DLCCoast.esm",
+      "CombinedMesh": 1001525887
+    },
+    {
+      "Reference": "04E953:DLCCoast.esm",
+      "CombinedMesh": 158464202
+    },
+    {
+      "Reference": "04E954:DLCCoast.esm",
+      "CombinedMesh": 158464202
+    }
+  ],
+  "MajorFlags": [
+    "0x40000"
+  ],
+  "Temporary": [
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000800:SBS - PermaFrostLongfellowsCabin.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "00003B:Fallout4.esm",
+      "Position": "55640.21, 42610.598, 1061.8207"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000820:SBS - PermaFrostLongfellowsCabin.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "0E0063:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostLongfellowsCabin.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "02064C:DLCCoast.esm"
+        }
+      ],
+      "Position": "54763.477, 41341.016, 1029.474",
+      "Rotation": "0, 0, 4.085003"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000821:SBS - PermaFrostLongfellowsCabin.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "0E0063:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostLongfellowsCabin.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "02064C:DLCCoast.esm"
+        }
+      ],
+      "Position": "54773.527, 41455.094, 1063.0066",
+      "Rotation": "0, 0, 3.4424858"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000822:SBS - PermaFrostLongfellowsCabin.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "0E004B:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostLongfellowsCabin.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "02064C:DLCCoast.esm"
+        }
+      ],
+      "Position": "54628.535, 41356.457, 1033.6174",
+      "Rotation": "0, 0, 1.9179031"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000828:SBS - PermaFrostLongfellowsCabin.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "0E0063:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostLongfellowsCabin.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "02064C:DLCCoast.esm"
+        }
+      ],
+      "Position": "54435.05, 41505.258, 1045",
+      "Rotation": "0, 0, 2.9595623"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000829:SBS - PermaFrostLongfellowsCabin.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "0E004B:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostLongfellowsCabin.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "02064C:DLCCoast.esm"
+        }
+      ],
+      "Position": "54464.293, 41395.848, 1017.0847",
+      "Rotation": "0, 0, 2.7403646"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "00082B:SBS - PermaFrostLongfellowsCabin.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "0E004B:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostLongfellowsCabin.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "02064C:DLCCoast.esm"
+        }
+      ],
+      "Position": "54548.78, 41365.453, 1031.8136",
+      "Rotation": "0, 0, 6.0475087"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "00082C:SBS - PermaFrostLongfellowsCabin.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "054570:DLCCoast.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostLongfellowsCabin.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "02064C:DLCCoast.esm"
+        }
+      ],
+      "Position": "55634.453, 42591.387, 1399.6934",
+      "Rotation": "0, 0, -3.147548"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "00082D:SBS - PermaFrostLongfellowsCabin.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "054564:DLCCoast.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostLongfellowsCabin.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "02064C:DLCCoast.esm"
+        }
+      ],
+      "Position": "55798.215, 42981.48, 1295.971",
+      "Rotation": "0, 0, 3.128126"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "00082E:SBS - PermaFrostLongfellowsCabin.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "01AC44:DLCCoast.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostLongfellowsCabin.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "02064C:DLCCoast.esm"
+        }
+      ],
+      "Position": "54268.004, 42177.367, 1072.1545",
+      "Rotation": "0, 0, 3.9590678"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "00082F:SBS - PermaFrostLongfellowsCabin.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "0E0B92:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostLongfellowsCabin.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "02064C:DLCCoast.esm"
+        }
+      ],
+      "Position": "54619.176, 43787.297, 920.49805",
+      "Rotation": "0, 0, 1.1878898"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000830:SBS - PermaFrostLongfellowsCabin.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "VirtualMachineAdapter": {
+        "Scripts": [
+          {
+            "Name": "DefaultDisableHavokOnLoad"
+          }
+        ]
+      },
+      "Base": "040DF0:DLCCoast.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostLongfellowsCabin.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "02064C:DLCCoast.esm"
+        }
+      ],
+      "Position": "55402.19, 42207.156, 1063.7754",
+      "Rotation": "-0.0045983475, -0.07350178, -0.20083302"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000831:SBS - PermaFrostLongfellowsCabin.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "054586:DLCCoast.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostLongfellowsCabin.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "02064C:DLCCoast.esm"
+        }
+      ],
+      "Position": "55531.715, 42332.69, 1402.7067",
+      "Rotation": "0, 0, 1.5794119"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000832:SBS - PermaFrostLongfellowsCabin.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "054570:DLCCoast.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostLongfellowsCabin.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "02064C:DLCCoast.esm"
+        }
+      ],
+      "Position": "55813.734, 41829.586, 1407.971",
+      "Rotation": "0, 0, 4.698937"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000833:SBS - PermaFrostLongfellowsCabin.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "054568:DLCCoast.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostLongfellowsCabin.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "02064C:DLCCoast.esm"
+        }
+      ],
+      "Position": "55801.66, 42725.504, 1295.971",
+      "Rotation": "0, 0, 4.6989245"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000834:SBS - PermaFrostLongfellowsCabin.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "VirtualMachineAdapter": {
+        "Scripts": [
+          {
+            "Name": "DefaultDisableHavokOnLoad"
+          }
+        ]
+      },
+      "Base": "000918:DLCworkshop01.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostLongfellowsCabin.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "02064C:DLCCoast.esm"
+        }
+      ],
+      "Position": "54367.945, 43884.543, 920.5435",
+      "Rotation": "0, 0, 5.1536727"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000835:SBS - PermaFrostLongfellowsCabin.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "21060C:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostLongfellowsCabin.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "02064C:DLCCoast.esm"
+        }
+      ],
+      "Position": "55877.73, 41830.445, 1423.971",
+      "Rotation": "0, 0, -1.5842458"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000836:SBS - PermaFrostLongfellowsCabin.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "VirtualMachineAdapter": {
+        "Scripts": [
+          {
+            "Name": "DefaultDisableHavokOnLoad"
+          }
+        ]
+      },
+      "Base": "0140F9:DLCCoast.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostLongfellowsCabin.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "02064C:DLCCoast.esm"
+        }
+      ],
+      "Position": "54708.78, 43660.723, 984.4503",
+      "Rotation": "-0.043538477, -0.032716904, 2.4827175"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000837:SBS - PermaFrostLongfellowsCabin.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "05458F:DLCCoast.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostLongfellowsCabin.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "02064C:DLCCoast.esm"
+        }
+      ],
+      "Position": "55556.9, 41890.137, 1167.971",
+      "Rotation": "0, 0, -6.2966423"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000838:SBS - PermaFrostLongfellowsCabin.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "21060C:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostLongfellowsCabin.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "02064C:DLCCoast.esm"
+        }
+      ],
+      "Position": "55874.285, 42086.426, 1423.971",
+      "Rotation": "0, 0, -1.5842452"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000839:SBS - PermaFrostLongfellowsCabin.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "054573:DLCCoast.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostLongfellowsCabin.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "02064C:DLCCoast.esm"
+        }
+      ],
+      "Position": "54292.48, 42522.473, 1056.1545",
+      "Rotation": "0, 0, 3.1399114"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "00083A:SBS - PermaFrostLongfellowsCabin.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "0E0B92:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostLongfellowsCabin.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "02064C:DLCCoast.esm"
+        }
+      ],
+      "Position": "54952.285, 43645.492, 920.49805",
+      "Rotation": "0, 0, -1.9537467"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "00083B:SBS - PermaFrostLongfellowsCabin.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "054599:DLCCoast.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostLongfellowsCabin.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "02064C:DLCCoast.esm"
+        }
+      ],
+      "Position": "55808.566, 42213.547, 1167.971",
+      "Rotation": "0, 0, 6.2697115"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "00083C:SBS - PermaFrostLongfellowsCabin.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "000889:DLCworkshop02.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostLongfellowsCabin.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "02064C:DLCCoast.esm"
+        }
+      ],
+      "Position": "54759.723, 43651.184, 968.49805",
+      "Rotation": "0, 0, 4.3381357"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "00083D:SBS - PermaFrostLongfellowsCabin.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "0E0B84:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostLongfellowsCabin.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "02064C:DLCCoast.esm"
+        }
+      ],
+      "Position": "55570.07, 42655.004, 1415.6934",
+      "Rotation": "0, 0, 3.1356432"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "00083E:SBS - PermaFrostLongfellowsCabin.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "1A90C4:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostLongfellowsCabin.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "02064C:DLCCoast.esm"
+        }
+      ],
+      "Position": "54153.67, 44240.367, 948.03235",
+      "Rotation": "0, 0, 2.7404702"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "00083F:SBS - PermaFrostLongfellowsCabin.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "000E81:DLCworkshop01.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostLongfellowsCabin.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "02064C:DLCCoast.esm"
+        }
+      ],
+      "Position": "54733.668, 43712.164, 924.9981",
+      "Rotation": "0, 0, -5.086642"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000840:SBS - PermaFrostLongfellowsCabin.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "1A90C4:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostLongfellowsCabin.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "02064C:DLCCoast.esm"
+        }
+      ],
+      "Position": "55717.176, 41727.56, 1427.5051",
+      "Rotation": "0, 0, 0.79889554"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000841:SBS - PermaFrostLongfellowsCabin.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "000B01:DLCworkshop01.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostLongfellowsCabin.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "02064C:DLCCoast.esm"
+        }
+      ],
+      "Position": "54576.625, 43237.566, 1053.5339",
+      "Rotation": "0, 0, 3.6629643"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000842:SBS - PermaFrostLongfellowsCabin.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "0E0BA4:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostLongfellowsCabin.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "02064C:DLCCoast.esm"
+        }
+      ],
+      "Position": "54856.637, 43882.945, 920.4981",
+      "Rotation": "0, 0, -3.524493"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000843:SBS - PermaFrostLongfellowsCabin.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "020198:DLCCoast.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostLongfellowsCabin.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "02064C:DLCCoast.esm"
+        }
+      ],
+      "Position": "54289, 42575.81, 1072.1545",
+      "Rotation": "0, 0, -3.0792408"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000844:SBS - PermaFrostLongfellowsCabin.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "VirtualMachineAdapter": {
+        "Scripts": [
+          {
+            "Name": "DefaultDisableHavokOnLoad"
+          }
+        ]
+      },
+      "Base": "0366C3:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostLongfellowsCabin.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "02064C:DLCCoast.esm"
+        }
+      ],
+      "Position": "54888.348, 42503.34, 1128.0042",
+      "Rotation": "0, 0, 2.109694"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000845:SBS - PermaFrostLongfellowsCabin.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "054576:DLCCoast.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostLongfellowsCabin.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "02064C:DLCCoast.esm"
+        }
+      ],
+      "Position": "55686.605, 41763.87, 1167.971",
+      "Rotation": "0, 0, -1.5842545"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000846:SBS - PermaFrostLongfellowsCabin.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "0E0B88:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostLongfellowsCabin.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "02064C:DLCCoast.esm"
+        }
+      ],
+      "Position": "54856.637, 43882.945, 920.49805",
+      "Rotation": "0, 0, 2.7586687"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000847:SBS - PermaFrostLongfellowsCabin.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "000B01:DLCworkshop01.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostLongfellowsCabin.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "02064C:DLCCoast.esm"
+        }
+      ],
+      "Position": "55316.812, 43886.668, 1052.211",
+      "Rotation": "0, 0, 4.336177"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000848:SBS - PermaFrostLongfellowsCabin.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "0E0B84:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostLongfellowsCabin.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "02064C:DLCCoast.esm"
+        }
+      ],
+      "Position": "55747.156, 42020.707, 1423.971",
+      "Rotation": "0, 0, 1.5573286"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000849:SBS - PermaFrostLongfellowsCabin.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "VirtualMachineAdapter": {
+        "Scripts": [
+          {
+            "Name": "DefaultDisableHavokOnLoad"
+          }
+        ]
+      },
+      "Base": "04E773:DLCCoast.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostLongfellowsCabin.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "02064C:DLCCoast.esm"
+        }
+      ],
+      "Position": "54873.918, 42463.49, 1128.004",
+      "Rotation": "0, 0, -0.12966025"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "00084A:SBS - PermaFrostLongfellowsCabin.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "0E0B9B:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostLongfellowsCabin.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "02064C:DLCCoast.esm"
+        }
+      ],
+      "Position": "55000.113, 43526.75, 920.49805",
+      "Rotation": "0, 0, -6.6660953"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "00084B:SBS - PermaFrostLongfellowsCabin.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "00091A:DLCworkshop01.esm",
+      "Scale": 0.5,
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostLongfellowsCabin.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "02064C:DLCCoast.esm"
+        }
+      ],
+      "Position": "54209.074, 42524.703, 1132.7833",
+      "Rotation": "0, 0, 7.1095347"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "00084C:SBS - PermaFrostLongfellowsCabin.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "0DB83B:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostLongfellowsCabin.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "02064C:DLCCoast.esm"
+        }
+      ],
+      "Position": "54474.684, 41590.773, 1057",
+      "Rotation": "0, 0, 2.9785473"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "00084D:SBS - PermaFrostLongfellowsCabin.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "VirtualMachineAdapter": {
+        "Scripts": [
+          {
+            "Name": "DefaultDisableHavokOnLoad"
+          }
+        ]
+      },
+      "Base": "000918:DLCworkshop01.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostLongfellowsCabin.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "02064C:DLCCoast.esm"
+        }
+      ],
+      "Position": "55546.938, 42462.66, 1418.7067",
+      "Rotation": "0, 0, 5.459716"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "00084E:SBS - PermaFrostLongfellowsCabin.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "054582:DLCCoast.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostLongfellowsCabin.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "02064C:DLCCoast.esm"
+        }
+      ],
+      "Position": "55803.39, 42597.51, 1417.971",
+      "Rotation": "0, 0, 4.698916"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "00084F:SBS - PermaFrostLongfellowsCabin.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "054570:DLCCoast.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostLongfellowsCabin.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "02064C:DLCCoast.esm"
+        }
+      ],
+      "Position": "55635.977, 42335.395, 1399.6934",
+      "Rotation": "0, 0, 3.1356483"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000850:SBS - PermaFrostLongfellowsCabin.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "18C56F:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostLongfellowsCabin.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "02064C:DLCCoast.esm"
+        }
+      ],
+      "Position": "54950.227, 43858.527, 920.4981",
+      "Rotation": "0, 0, -0.4147624"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000851:SBS - PermaFrostLongfellowsCabin.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "00091B:DLCworkshop01.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostLongfellowsCabin.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "02064C:DLCCoast.esm"
+        }
+      ],
+      "Position": "54588.27, 42168.03, 1124.0839",
+      "Rotation": "0, 0, 3.8039029"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000852:SBS - PermaFrostLongfellowsCabin.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "05D70B:DLCCoast.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostLongfellowsCabin.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "02064C:DLCCoast.esm"
+        }
+      ],
+      "Position": "54294.918, 42643.664, 1125.1135",
+      "Rotation": "0, 0, 6.2678866"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000853:SBS - PermaFrostLongfellowsCabin.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "21060C:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostLongfellowsCabin.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "02064C:DLCCoast.esm"
+        }
+      ],
+      "Position": "54292.37, 42586.47, 1072.1545",
+      "Rotation": "0, 0, 3.1399224"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000854:SBS - PermaFrostLongfellowsCabin.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "0E0B88:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostLongfellowsCabin.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "02064C:DLCCoast.esm"
+        }
+      ],
+      "Position": "54714.83, 43549.832, 920.49805",
+      "Rotation": "0, 0, -3.5245247"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000855:SBS - PermaFrostLongfellowsCabin.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "VirtualMachineAdapter": {
+        "Scripts": [
+          {
+            "Name": "DefaultDisableHavokOnLoad"
+          }
+        ]
+      },
+      "Base": "040DF0:DLCCoast.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostLongfellowsCabin.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "02064C:DLCCoast.esm"
+        }
+      ],
+      "Position": "55456.664, 42136.34, 1062.4113",
+      "Rotation": "0.009429041, 0.0021127919, -1.594354"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000856:SBS - PermaFrostLongfellowsCabin.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "0E0BB9:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostLongfellowsCabin.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "02064C:DLCCoast.esm"
+        }
+      ],
+      "Position": "55094.098, 43978.594, 920.49805",
+      "Rotation": "0, 0, 4.329474"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000857:SBS - PermaFrostLongfellowsCabin.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "05459B:DLCCoast.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostLongfellowsCabin.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "02064C:DLCCoast.esm"
+        }
+      ],
+      "Position": "55927.926, 42855.215, 1039.971",
+      "Rotation": "0, 0, 4.69894"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000858:SBS - PermaFrostLongfellowsCabin.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "0E0B99:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostLongfellowsCabin.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "02064C:DLCCoast.esm"
+        }
+      ],
+      "Position": "54548.273, 43620.74, 920.49805",
+      "Rotation": "0, 0, -5.0953293"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000859:SBS - PermaFrostLongfellowsCabin.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "VirtualMachineAdapter": {
+        "Scripts": [
+          {
+            "Name": "DefaultDisableHavokOnLoad"
+          }
+        ]
+      },
+      "Base": "000918:DLCworkshop01.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostLongfellowsCabin.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "02064C:DLCCoast.esm"
+        }
+      ],
+      "Position": "54214.227, 42186.703, 1072.1545",
+      "Rotation": "0, 0, 4.302663"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "00085A:SBS - PermaFrostLongfellowsCabin.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "000E81:DLCworkshop01.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostLongfellowsCabin.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "02064C:DLCCoast.esm"
+        }
+      ],
+      "Position": "54820.33, 43674.375, 924.9981",
+      "Rotation": "0, 0, -3.5158367"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "00085B:SBS - PermaFrostLongfellowsCabin.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "054573:DLCCoast.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostLongfellowsCabin.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "02064C:DLCCoast.esm"
+        }
+      ],
+      "Position": "55831.234, 42858.113, 1039.8103",
+      "Rotation": "0, 0, 3.0331314"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "00085C:SBS - PermaFrostLongfellowsCabin.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "054570:DLCCoast.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostLongfellowsCabin.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "02064C:DLCCoast.esm"
+        }
+      ],
+      "Position": "55810.29, 42085.562, 1407.971",
+      "Rotation": "0, 0, -1.5842556"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "00085D:SBS - PermaFrostLongfellowsCabin.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "0E0B85:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostLongfellowsCabin.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "02064C:DLCCoast.esm"
+        }
+      ],
+      "Position": "55745.434, 42148.695, 1423.971",
+      "Rotation": "0, 0, 1.5573262"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "00085E:SBS - PermaFrostLongfellowsCabin.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "0025EF:DLCCoast.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostLongfellowsCabin.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "02064C:DLCCoast.esm"
+        }
+      ],
+      "Position": "55058.836, 43968.406, 870.01965",
+      "Rotation": "0, 0, 3.2564638"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "00085F:SBS - PermaFrostLongfellowsCabin.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "05457A:DLCCoast.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostLongfellowsCabin.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "02064C:DLCCoast.esm"
+        }
+      ],
+      "Position": "55799.938, 42853.492, 1295.971",
+      "Rotation": "0, 0, 4.698929"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000860:SBS - PermaFrostLongfellowsCabin.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "VirtualMachineAdapter": {
+        "Scripts": [
+          {
+            "Name": "DefaultDisableHavokOnLoad"
+          }
+        ]
+      },
+      "Base": "04E773:DLCCoast.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostLongfellowsCabin.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "02064C:DLCCoast.esm"
+        }
+      ],
+      "Position": "54900.02, 42481.105, 1128.0125",
+      "Rotation": "0, 0, 1.6541328"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000861:SBS - PermaFrostLongfellowsCabin.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "0E0B85:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostLongfellowsCabin.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "02064C:DLCCoast.esm"
+        }
+      ],
+      "Position": "55572.36, 42271.016, 1415.6934",
+      "Rotation": "0, 0, -0.005939245"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000862:SBS - PermaFrostLongfellowsCabin.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "05459B:DLCCoast.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostLongfellowsCabin.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "02064C:DLCCoast.esm"
+        }
+      ],
+      "Position": "55931.375, 42599.24, 1167.971",
+      "Rotation": "0, 0, 4.698915"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000863:SBS - PermaFrostLongfellowsCabin.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "035248:DLCCoast.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostLongfellowsCabin.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "02064C:DLCCoast.esm"
+        }
+      ],
+      "Position": "55325.633, 43913.82, 877.0649",
+      "Rotation": "0, 0, 4.2950454"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000864:SBS - PermaFrostLongfellowsCabin.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "00091A:DLCworkshop01.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostLongfellowsCabin.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "02064C:DLCCoast.esm"
+        }
+      ],
+      "Position": "54758.535, 43650.457, 924.08704",
+      "Rotation": "0, 0, 2.46788"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000865:SBS - PermaFrostLongfellowsCabin.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "01AC44:DLCCoast.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostLongfellowsCabin.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "02064C:DLCCoast.esm"
+        }
+      ],
+      "Position": "54209.742, 42462.582, 1072.1545",
+      "Rotation": "0, 0, 6.609214"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000866:SBS - PermaFrostLongfellowsCabin.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "22C663:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostLongfellowsCabin.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "02064C:DLCCoast.esm"
+        }
+      ],
+      "Position": "54523.52, 44024.754, 920.49805",
+      "Rotation": "0, 0, -0.3829379"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000867:SBS - PermaFrostLongfellowsCabin.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "VirtualMachineAdapter": {
+        "Scripts": [
+          {
+            "Name": "DefaultDisableHavokOnLoad"
+          }
+        ]
+      },
+      "Base": "000825:SettlerBuiltSettlements.esp",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostLongfellowsCabin.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "02064C:DLCCoast.esm"
+        }
+      ],
+      "Position": "55675.508, 42609.305, 1237.5214",
+      "Rotation": "0, 0, 1.570796"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000868:SBS - PermaFrostLongfellowsCabin.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "VirtualMachineAdapter": {
+        "Scripts": [
+          {
+            "Name": "DefaultDisableHavokOnLoad"
+          }
+        ]
+      },
+      "Base": "0330FF:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostLongfellowsCabin.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "02064C:DLCCoast.esm"
+        }
+      ],
+      "Position": "54742.977, 43653.64, 984.49805",
+      "Rotation": "0, 0, -0.014457703"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000869:SBS - PermaFrostLongfellowsCabin.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "000B01:DLCworkshop01.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostLongfellowsCabin.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "02064C:DLCCoast.esm"
+        }
+      ],
+      "Position": "55009.848, 43943.254, 1082.6156",
+      "Rotation": "0, 0, 1.0793017"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "00086A:SBS - PermaFrostLongfellowsCabin.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "000E75:DLCworkshop01.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostLongfellowsCabin.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "02064C:DLCCoast.esm"
+        }
+      ],
+      "Position": "54758.105, 43649.94, 934.49805",
+      "Rotation": "0, 0, 5.9089303"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "00086B:SBS - PermaFrostLongfellowsCabin.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "18C56F:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostLongfellowsCabin.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "02064C:DLCCoast.esm"
+        }
+      ],
+      "Position": "54768.805, 43925.203, 920.4981",
+      "Rotation": "0, 0, 1.2190073"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "00086C:SBS - PermaFrostLongfellowsCabin.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "002B7A:DLCCoast.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostLongfellowsCabin.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "02064C:DLCCoast.esm"
+        }
+      ],
+      "Position": "54269.062, 42616.297, 1072.1545",
+      "Rotation": "0, 0, 7.8391404"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "00086D:SBS - PermaFrostLongfellowsCabin.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "0E0B9D:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostLongfellowsCabin.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "02064C:DLCCoast.esm"
+        }
+      ],
+      "Position": "54596.098, 43502.008, 920.49805",
+      "Rotation": "0, 0, 1.1878659"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "00086E:SBS - PermaFrostLongfellowsCabin.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "VirtualMachineAdapter": {
+        "Scripts": [
+          {
+            "Name": "DefaultDisableHavokOnLoad"
+          }
+        ]
+      },
+      "Base": "040DF0:DLCCoast.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostLongfellowsCabin.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "02064C:DLCCoast.esm"
+        }
+      ],
+      "Position": "55375.293, 42200.156, 1064.9121",
+      "Rotation": "0.04299515, 0.0071453797, 1.0487018"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "00086F:SBS - PermaFrostLongfellowsCabin.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "VirtualMachineAdapter": {
+        "Scripts": [
+          {
+            "Name": "DefaultDisableHavokOnLoad"
+          }
+        ]
+      },
+      "Base": "0330FF:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostLongfellowsCabin.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "02064C:DLCCoast.esm"
+        }
+      ],
+      "Position": "54739.477, 43685.3, 984.4768",
+      "Rotation": "0, 0, 3.8237736"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000870:SBS - PermaFrostLongfellowsCabin.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "VirtualMachineAdapter": {
+        "Scripts": [
+          {
+            "Name": "DefaultDisableHavokOnLoad"
+          }
+        ]
+      },
+      "Base": "000918:DLCworkshop01.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostLongfellowsCabin.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "02064C:DLCCoast.esm"
+        }
+      ],
+      "Position": "55627.6, 42755.2, 1054.9764",
+      "Rotation": "0, 0, 0.94235724"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000871:SBS - PermaFrostLongfellowsCabin.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "110000:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostLongfellowsCabin.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "02064C:DLCCoast.esm"
+        }
+      ],
+      "Position": "55189.75, 43741.13, 920.49805",
+      "Rotation": "0, 0, -0.38292977"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000872:SBS - PermaFrostLongfellowsCabin.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "1A90C4:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostLongfellowsCabin.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "02064C:DLCCoast.esm"
+        }
+      ],
+      "Position": "54399.855, 44335.74, 948.03235",
+      "Rotation": "0, 0, 2.7826235"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000873:SBS - PermaFrostLongfellowsCabin.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "0E0BB7:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostLongfellowsCabin.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "02064C:DLCCoast.esm"
+        }
+      ],
+      "Position": "54619.176, 43787.29, 920.49805",
+      "Rotation": "0, 0, 1.1878728"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000874:SBS - PermaFrostLongfellowsCabin.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "00190A:DLCCoast.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostLongfellowsCabin.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "02064C:DLCCoast.esm"
+        }
+      ],
+      "Position": "54183.97, 42556.85, 1072.1545",
+      "Rotation": "0, 0, 6.2532544"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000875:SBS - PermaFrostLongfellowsCabin.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "1A90C4:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostLongfellowsCabin.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "02064C:DLCCoast.esm"
+        }
+      ],
+      "Position": "54639.625, 44434.348, 948.0323",
+      "Rotation": "0, 0, 2.744967"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000876:SBS - PermaFrostLongfellowsCabin.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "VirtualMachineAdapter": {
+        "Scripts": [
+          {
+            "Name": "DefaultDisableHavokOnLoad"
+          }
+        ]
+      },
+      "Base": "000918:DLCworkshop01.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostLongfellowsCabin.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "02064C:DLCCoast.esm"
+        }
+      ],
+      "Position": "54508.164, 44405.75, 920.4981",
+      "Rotation": "0, 0, 3.9127073"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000877:SBS - PermaFrostLongfellowsCabin.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "18C56F:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostLongfellowsCabin.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "02064C:DLCCoast.esm"
+        }
+      ],
+      "Position": "55027.457, 43486.48, 920.4773",
+      "Rotation": "0, 0, 4.3375154"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000878:SBS - PermaFrostLongfellowsCabin.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "05D70B:DLCCoast.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostLongfellowsCabin.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "02064C:DLCCoast.esm"
+        }
+      ],
+      "Position": "55683.16, 42019.844, 1295.971",
+      "Rotation": "0, 0, -1.5842506"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000879:SBS - PermaFrostLongfellowsCabin.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "VirtualMachineAdapter": {
+        "Scripts": [
+          {
+            "Name": "DefaultDisableHavokOnLoad"
+          }
+        ]
+      },
+      "Base": "000918:DLCworkshop01.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostLongfellowsCabin.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "02064C:DLCCoast.esm"
+        }
+      ],
+      "Position": "55889.03, 42180.676, 1423.9708",
+      "Rotation": "0, 0, 3.7089078"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "00087A:SBS - PermaFrostLongfellowsCabin.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "05455F:DLCCoast.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostLongfellowsCabin.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "02064C:DLCCoast.esm"
+        }
+      ],
+      "Position": "55934.832, 42343.26, 1167.971",
+      "Rotation": "0, 0, 4.698926"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "00087B:SBS - PermaFrostLongfellowsCabin.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "0E0B92:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostLongfellowsCabin.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "02064C:DLCCoast.esm"
+        }
+      ],
+      "Position": "54714.83, 43549.836, 920.49805",
+      "Rotation": "0, 0, -5.095329"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "00087C:SBS - PermaFrostLongfellowsCabin.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "0E0B98:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostLongfellowsCabin.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "02064C:DLCCoast.esm"
+        }
+      ],
+      "Position": "55356.3, 43670.227, 920.49805",
+      "Rotation": "0, 0, -0.38294077"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "00087D:SBS - PermaFrostLongfellowsCabin.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "054590:DLCCoast.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostLongfellowsCabin.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "02064C:DLCCoast.esm"
+        }
+      ],
+      "Position": "55364.918, 41887.55, 1039.971",
+      "Rotation": "0, 0, -6.2966466"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "00087E:SBS - PermaFrostLongfellowsCabin.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "VirtualMachineAdapter": {
+        "Scripts": [
+          {
+            "Name": "DefaultDisableHavokOnLoad"
+          }
+        ]
+      },
+      "Base": "040DF0:DLCCoast.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostLongfellowsCabin.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "02064C:DLCCoast.esm"
+        }
+      ],
+      "Position": "55399.043, 42239.555, 1062.4375",
+      "Rotation": "0.06844566, -0.0007535601, 0.35388356"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "00087F:SBS - PermaFrostLongfellowsCabin.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "VirtualMachineAdapter": {
+        "Scripts": [
+          {
+            "Name": "DefaultDisableHavokOnLoad"
+          }
+        ]
+      },
+      "Base": "000918:DLCworkshop01.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostLongfellowsCabin.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "02064C:DLCCoast.esm"
+        }
+      ],
+      "Position": "54267.61, 44311.418, 920.4981",
+      "Rotation": "0, 0, 3.954271"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000880:SBS - PermaFrostLongfellowsCabin.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "054573:DLCCoast.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostLongfellowsCabin.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "02064C:DLCCoast.esm"
+        }
+      ],
+      "Position": "54292.91, 42266.473, 1056.1545",
+      "Rotation": "0, 0, -0.0016841888"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000881:SBS - PermaFrostLongfellowsCabin.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "0E0B88:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostLongfellowsCabin.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "02064C:DLCCoast.esm"
+        }
+      ],
+      "Position": "54619.176, 43787.293, 920.49805",
+      "Rotation": "0, 0, -3.5245273"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000882:SBS - PermaFrostLongfellowsCabin.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "01AC44:DLCCoast.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostLongfellowsCabin.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "02064C:DLCCoast.esm"
+        }
+      ],
+      "Position": "54354.465, 42590.332, 1072.1545",
+      "Rotation": "0, 0, 1.3781866"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000883:SBS - PermaFrostLongfellowsCabin.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "0E0B92:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostLongfellowsCabin.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "02064C:DLCCoast.esm"
+        }
+      ],
+      "Position": "54856.637, 43882.945, 920.49805",
+      "Rotation": "0, 0, -1.9537057"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000884:SBS - PermaFrostLongfellowsCabin.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "0E0BAB:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostLongfellowsCabin.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "02064C:DLCCoast.esm"
+        }
+      ],
+      "Position": "54452.617, 43858.195, 920.49805",
+      "Rotation": "0, 0, 2.7586658"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000885:SBS - PermaFrostLongfellowsCabin.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "0E0BB2:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostLongfellowsCabin.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "02064C:DLCCoast.esm"
+        }
+      ],
+      "Position": "54762.88, 44286.98, 807.2038",
+      "Rotation": "0, 0, -5.0953126"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000886:SBS - PermaFrostLongfellowsCabin.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "1A90C4:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostLongfellowsCabin.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "02064C:DLCCoast.esm"
+        }
+      ],
+      "Position": "55441.844, 42586.15, 1422.7654",
+      "Rotation": "0, 0, 1.5780523"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000887:SBS - PermaFrostLongfellowsCabin.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "VirtualMachineAdapter": {
+        "Scripts": [
+          {
+            "Name": "DefaultDisableHavokOnLoad"
+          }
+        ]
+      },
+      "Base": "178B1D:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostLongfellowsCabin.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "02064C:DLCCoast.esm"
+        }
+      ],
+      "Position": "54896.65, 42461.996, 1128.004",
+      "Rotation": "0, 0, -0.24393831"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000888:SBS - PermaFrostLongfellowsCabin.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "00A2BF:DLCCoast.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostLongfellowsCabin.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "02064C:DLCCoast.esm"
+        }
+      ],
+      "Position": "54612.09, 43279.883, 920.5435",
+      "Rotation": "-0.00872664, 0, 2.8122387"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000889:SBS - PermaFrostLongfellowsCabin.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "02C59C:DLCCoast.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostLongfellowsCabin.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "02064C:DLCCoast.esm"
+        }
+      ],
+      "Position": "54385.824, 42477.86, 1072.1545",
+      "Rotation": "0, 0, 1.4620908"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "00088A:SBS - PermaFrostLongfellowsCabin.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "05D70B:DLCCoast.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostLongfellowsCabin.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "02064C:DLCCoast.esm"
+        }
+      ],
+      "Position": "54951.453, 43990.137, 792.49805",
+      "Rotation": "0, 0, 1.1878821"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "00088B:SBS - PermaFrostLongfellowsCabin.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "054595:DLCCoast.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostLongfellowsCabin.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "02064C:DLCCoast.esm"
+        }
+      ],
+      "Position": "55798.215, 42981.48, 1039.971",
+      "Rotation": "0, 0, 3.1281376"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "00088C:SBS - PermaFrostLongfellowsCabin.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "05458F:DLCCoast.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostLongfellowsCabin.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "02064C:DLCCoast.esm"
+        }
+      ],
+      "Position": "55881.168, 41574.47, 1167.971",
+      "Rotation": "0, 0, -1.584237"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "00088D:SBS - PermaFrostLongfellowsCabin.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "22C663:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostLongfellowsCabin.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "02064C:DLCCoast.esm"
+        }
+      ],
+      "Position": "54190.402, 44166.56, 920.49805",
+      "Rotation": "0, 0, 5.900243"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "00088E:SBS - PermaFrostLongfellowsCabin.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "1BDDBB:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostLongfellowsCabin.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "02064C:DLCCoast.esm"
+        }
+      ],
+      "Position": "55328.65, 42587.234, 1053.7683",
+      "Rotation": "0, 0, 1.4890113"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "00088F:SBS - PermaFrostLongfellowsCabin.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "VirtualMachineAdapter": {
+        "Scripts": [
+          {
+            "Name": "DefaultDisableHavokOnLoad"
+          }
+        ]
+      },
+      "Base": "0140F9:DLCCoast.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostLongfellowsCabin.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "02064C:DLCCoast.esm"
+        }
+      ],
+      "Position": "54717.043, 43644.848, 984.49805",
+      "Rotation": "0, 0, 1.2318155"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000890:SBS - PermaFrostLongfellowsCabin.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "0E0B9E:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostLongfellowsCabin.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "02064C:DLCCoast.esm"
+        }
+      ],
+      "Position": "55237.574, 43622.4, 920.49805",
+      "Rotation": "0, 0, -0.3829322"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000891:SBS - PermaFrostLongfellowsCabin.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "054563:DLCCoast.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostLongfellowsCabin.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "02064C:DLCCoast.esm"
+        }
+      ],
+      "Position": "55812.008, 42212.844, 1037.971",
+      "Rotation": "0, 0, -0.013465509"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000892:SBS - PermaFrostLongfellowsCabin.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "VirtualMachineAdapter": {
+        "Scripts": [
+          {
+            "Name": "DefaultDisableHavokOnLoad"
+          }
+        ]
+      },
+      "Base": "044043:DLCCoast.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostLongfellowsCabin.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "02064C:DLCCoast.esm"
+        }
+      ],
+      "Position": "54635.723, 42395.363, 1128.8398",
+      "Rotation": "1.5704556, 1.2180274, 1.5708653"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000893:SBS - PermaFrostLongfellowsCabin.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "21060C:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostLongfellowsCabin.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "02064C:DLCCoast.esm"
+        }
+      ],
+      "Position": "54228.484, 42522.367, 1072.1545",
+      "Rotation": "0, 0, -4.7140684"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000894:SBS - PermaFrostLongfellowsCabin.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "21060C:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostLongfellowsCabin.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "02064C:DLCCoast.esm"
+        }
+      ],
+      "Position": "54228.914, 42266.363, 1072.1545",
+      "Rotation": "0, 0, -4.7140636"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000895:SBS - PermaFrostLongfellowsCabin.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "0E0BB3:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostLongfellowsCabin.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "02064C:DLCCoast.esm"
+        }
+      ],
+      "Position": "55334.008, 43799.234, 877.83136",
+      "Rotation": "0, 0, -0.38292027"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000896:SBS - PermaFrostLongfellowsCabin.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "VirtualMachineAdapter": {
+        "Scripts": [
+          {
+            "Name": "DefaultDisableHavokOnLoad"
+          }
+        ]
+      },
+      "Base": "0330FF:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostLongfellowsCabin.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "02064C:DLCCoast.esm"
+        }
+      ],
+      "Position": "54776.105, 43691.71, 984.49805",
+      "Rotation": "0, 0, 4.327021"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000897:SBS - PermaFrostLongfellowsCabin.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "VirtualMachineAdapter": {
+        "Scripts": [
+          {
+            "Name": "DefaultDisableHavokOnLoad"
+          }
+        ]
+      },
+      "Base": "0140F9:DLCCoast.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostLongfellowsCabin.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "02064C:DLCCoast.esm"
+        }
+      ],
+      "Position": "54721.35, 43621.715, 984.49805",
+      "Rotation": "0, 0, -0.06740355"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000898:SBS - PermaFrostLongfellowsCabin.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "054586:DLCCoast.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostLongfellowsCabin.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "02064C:DLCCoast.esm"
+        }
+      ],
+      "Position": "55530.406, 42588.445, 1400.2313",
+      "Rotation": "0, 0, 1.5634116"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000899:SBS - PermaFrostLongfellowsCabin.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "22C663:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostLongfellowsCabin.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "02064C:DLCCoast.esm"
+        }
+      ],
+      "Position": "54665.324, 44357.867, 920.49805",
+      "Rotation": "0, 0, 5.900259"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "00089A:SBS - PermaFrostLongfellowsCabin.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "054576:DLCCoast.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostLongfellowsCabin.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "02064C:DLCCoast.esm"
+        }
+      ],
+      "Position": "55751.46, 41700.74, 1167.971",
+      "Rotation": "0, 0, -3.1550374"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "00089B:SBS - PermaFrostLongfellowsCabin.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "0DB83B:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostLongfellowsCabin.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "02064C:DLCCoast.esm"
+        }
+      ],
+      "Position": "54705.734, 41603.832, 1062.29",
+      "Rotation": "0, 0, 2.9864655"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "00089C:SBS - PermaFrostLongfellowsCabin.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "000B01:DLCworkshop01.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostLongfellowsCabin.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "02064C:DLCCoast.esm"
+        }
+      ],
+      "Position": "55374.406, 43614.8, 1063.0708",
+      "Rotation": "0, 0, 1.1878654"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "00089D:SBS - PermaFrostLongfellowsCabin.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "VirtualMachineAdapter": {
+        "Scripts": [
+          {
+            "Name": "DefaultDisableHavokOnLoad"
+          }
+        ]
+      },
+      "Base": "040DF0:DLCCoast.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostLongfellowsCabin.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "02064C:DLCCoast.esm"
+        }
+      ],
+      "Position": "55420.64, 42132.066, 1063.0328",
+      "Rotation": "-0.052719295, -0.027175637, -1.7646608"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "00089E:SBS - PermaFrostLongfellowsCabin.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "002B79:DLCCoast.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostLongfellowsCabin.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "02064C:DLCCoast.esm"
+        }
+      ],
+      "Position": "54210.51, 42377.19, 1072.1545",
+      "Rotation": "0, 0, 6.3452005"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "00089F:SBS - PermaFrostLongfellowsCabin.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "000E81:DLCworkshop01.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostLongfellowsCabin.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "02064C:DLCCoast.esm"
+        }
+      ],
+      "Position": "54695.883, 43625.504, 924.9981",
+      "Rotation": "0, 0, -0.37424323"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0008A0:SBS - PermaFrostLongfellowsCabin.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "054582:DLCCoast.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostLongfellowsCabin.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "02064C:DLCCoast.esm"
+        }
+      ],
+      "Position": "55806.84, 42341.535, 1417.971",
+      "Rotation": "0, 0, -1.5842751"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0008A1:SBS - PermaFrostLongfellowsCabin.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "0E0B88:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostLongfellowsCabin.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "02064C:DLCCoast.esm"
+        }
+      ],
+      "Position": "54952.29, 43645.48, 920.49805",
+      "Rotation": "0, 0, 2.7586722"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0008A2:SBS - PermaFrostLongfellowsCabin.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "0E0B9E:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostLongfellowsCabin.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "02064C:DLCCoast.esm"
+        }
+      ],
+      "Position": "54762.652, 43431.1, 920.49805",
+      "Rotation": "0, 0, -6.6661196"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0008A3:SBS - PermaFrostLongfellowsCabin.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "0E0BB7:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostLongfellowsCabin.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "02064C:DLCCoast.esm"
+        }
+      ],
+      "Position": "54619.176, 43787.297, 920.4981",
+      "Rotation": "0, 0, -3.5244958"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0008A4:SBS - PermaFrostLongfellowsCabin.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "00091A:DLCworkshop01.esm",
+      "Scale": 0.5,
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostLongfellowsCabin.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "02064C:DLCCoast.esm"
+        }
+      ],
+      "Position": "54289.113, 42580.668, 1131.7435",
+      "Rotation": "0, 0, 8.295275"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0008A5:SBS - PermaFrostLongfellowsCabin.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "0025E1:DLCCoast.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostLongfellowsCabin.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "02064C:DLCCoast.esm"
+        }
+      ],
+      "Position": "55636.543, 43491.547, 897.29047",
+      "Rotation": "0, 0, 2.2055228"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0008A6:SBS - PermaFrostLongfellowsCabin.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "035249:DLCCoast.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostLongfellowsCabin.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "02064C:DLCCoast.esm"
+        }
+      ],
+      "Position": "55843.97, 43851.242, 871.48865",
+      "Rotation": "-0.09599311, 0, 1.5306145"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0008A8:SBS - PermaFrostLongfellowsCabin.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "1A90C4:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostLongfellowsCabin.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "02064C:DLCCoast.esm"
+        }
+      ],
+      "Position": "55447.91, 42334.277, 1423.2408",
+      "Rotation": "0, 0, 1.5648518"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0008A9:SBS - PermaFrostLongfellowsCabin.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "18C56F:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostLongfellowsCabin.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "02064C:DLCCoast.esm"
+        }
+      ],
+      "Position": "54532.637, 43512.125, 920.53723",
+      "Rotation": "0, 0, 2.7361271"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0008AA:SBS - PermaFrostLongfellowsCabin.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "054576:DLCCoast.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostLongfellowsCabin.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "02064C:DLCCoast.esm"
+        }
+      ],
+      "Position": "55683.16, 42019.844, 1039.971",
+      "Rotation": "0, 0, -1.5842422"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0008AB:SBS - PermaFrostLongfellowsCabin.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "000E81:DLCworkshop01.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostLongfellowsCabin.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "02064C:DLCCoast.esm"
+        }
+      ],
+      "Position": "54782.543, 43587.72, 924.9981",
+      "Rotation": "0, 0, -1.9450616"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0008AC:SBS - PermaFrostLongfellowsCabin.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "020198:DLCCoast.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostLongfellowsCabin.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "02064C:DLCCoast.esm"
+        }
+      ],
+      "Position": "54211.438, 42525.7, 1072.1545",
+      "Rotation": "0, 0, 7.830161"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0008AD:SBS - PermaFrostLongfellowsCabin.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "VirtualMachineAdapter": {
+        "Scripts": [
+          {
+            "Name": "DefaultDisableHavokOnLoad"
+          }
+        ]
+      },
+      "Base": "0140F9:DLCCoast.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostLongfellowsCabin.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "02064C:DLCCoast.esm"
+        }
+      ],
+      "Position": "54737.887, 43609.418, 984.49805",
+      "Rotation": "0, 0, 0.7066354"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0008AE:SBS - PermaFrostLongfellowsCabin.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "054576:DLCCoast.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostLongfellowsCabin.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "02064C:DLCCoast.esm"
+        }
+      ],
+      "Position": "55939.14, 42023.293, 1167.971",
+      "Rotation": "0, 0, 1.5573455"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0008AF:SBS - PermaFrostLongfellowsCabin.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "05455E:DLCCoast.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostLongfellowsCabin.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "02064C:DLCCoast.esm"
+        }
+      ],
+      "Position": "55934.83, 42343.26, 1167.971",
+      "Rotation": "0, 0, -1.5842736"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0008B0:SBS - PermaFrostLongfellowsCabin.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "VirtualMachineAdapter": {
+        "Scripts": [
+          {
+            "Name": "DefaultDisableHavokOnLoad"
+          }
+        ]
+      },
+      "Base": "0330FF:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostLongfellowsCabin.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "02064C:DLCCoast.esm"
+        }
+      ],
+      "Position": "54770.86, 43660.715, 984.49805",
+      "Rotation": "0, 0, -0.32953855"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0008B1:SBS - PermaFrostLongfellowsCabin.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "VirtualMachineAdapter": {
+        "Scripts": [
+          {
+            "Name": "DefaultDisableHavokOnLoad"
+          }
+        ]
+      },
+      "Base": "008833:DLCCoast.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostLongfellowsCabin.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "02064C:DLCCoast.esm"
+        }
+      ],
+      "Position": "54896.094, 42495.605, 1128.0095",
+      "Rotation": "0, 0, 1.154296"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0008B2:SBS - PermaFrostLongfellowsCabin.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "0E0BB7:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostLongfellowsCabin.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "02064C:DLCCoast.esm"
+        }
+      ],
+      "Position": "55189.75, 43741.13, 920.49805",
+      "Rotation": "0, 0, -1.953715"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0008B3:SBS - PermaFrostLongfellowsCabin.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "VirtualMachineAdapter": {
+        "Scripts": [
+          {
+            "Name": "DefaultDisableHavokOnLoad"
+          }
+        ]
+      },
+      "Base": "01C714:DLCCoast.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostLongfellowsCabin.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "02064C:DLCCoast.esm"
+        }
+      ],
+      "Position": "54761.973, 43622.043, 984.49805",
+      "Rotation": "0, 0, 1.965302"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0008B4:SBS - PermaFrostLongfellowsCabin.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "054576:DLCCoast.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostLongfellowsCabin.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "02064C:DLCCoast.esm"
+        }
+      ],
+      "Position": "55942.582, 41767.312, 1167.971",
+      "Rotation": "0, 0, 1.5573448"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0008B5:SBS - PermaFrostLongfellowsCabin.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "VirtualMachineAdapter": {
+        "Scripts": [
+          {
+            "Name": "DefaultDisableHavokOnLoad"
+          }
+        ]
+      },
+      "Base": "01C714:DLCCoast.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostLongfellowsCabin.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "02064C:DLCCoast.esm"
+        }
+      ],
+      "Position": "54796.965, 43644.26, 984.49805",
+      "Rotation": "0, 0, 1.1117681"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0008B6:SBS - PermaFrostLongfellowsCabin.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "0E0BAB:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostLongfellowsCabin.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "02064C:DLCCoast.esm"
+        }
+      ],
+      "Position": "54643.92, 43383.28, 920.49805",
+      "Rotation": "0, 0, -5.095322"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0008B7:SBS - PermaFrostLongfellowsCabin.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "VirtualMachineAdapter": {
+        "Scripts": [
+          {
+            "Name": "DefaultDisableHavokOnLoad"
+          }
+        ]
+      },
+      "Base": "0140F9:DLCCoast.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostLongfellowsCabin.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "02064C:DLCCoast.esm"
+        }
+      ],
+      "Position": "54735.098, 43629.555, 984.49805",
+      "Rotation": "0, 0, 5.2184525"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0008B8:SBS - PermaFrostLongfellowsCabin.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "035249:DLCCoast.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostLongfellowsCabin.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "02064C:DLCCoast.esm"
+        }
+      ],
+      "Position": "55436.7, 42155.49, 1058.2764",
+      "Rotation": "0, 0, -0.10106122"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0008B9:SBS - PermaFrostLongfellowsCabin.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "0E0B86:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostLongfellowsCabin.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "02064C:DLCCoast.esm"
+        }
+      ],
+      "Position": "54229.02, 42202.363, 1072.1545",
+      "Rotation": "0, 0, -0.001672983"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0008BA:SBS - PermaFrostLongfellowsCabin.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "18C56F:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostLongfellowsCabin.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "02064C:DLCCoast.esm"
+        }
+      ],
+      "Position": "54782.434, 43376.11, 920.5373",
+      "Rotation": "0, 0, 1.1824528"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0008BB:SBS - PermaFrostLongfellowsCabin.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "VirtualMachineAdapter": {
+        "Scripts": [
+          {
+            "Name": "DefaultDisableHavokOnLoad"
+          }
+        ]
+      },
+      "Base": "0366C1:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostLongfellowsCabin.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "02064C:DLCCoast.esm"
+        }
+      ],
+      "Position": "54870.36, 42496.375, 1128.0042",
+      "Rotation": "0, 0, 2.8332314"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0008BC:SBS - PermaFrostLongfellowsCabin.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "22C663:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostLongfellowsCabin.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "02064C:DLCCoast.esm"
+        }
+      ],
+      "Position": "54427.863, 44262.215, 920.49805",
+      "Rotation": "0, 0, 5.90025"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0008BD:SBS - PermaFrostLongfellowsCabin.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "054572:DLCCoast.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostLongfellowsCabin.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "02064C:DLCCoast.esm"
+        }
+      ],
+      "Position": "55803.387, 42597.51, 1151.971",
+      "Rotation": "0, 0, -3.1550772"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0008BE:SBS - PermaFrostLongfellowsCabin.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "0E0BB3:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostLongfellowsCabin.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "02064C:DLCCoast.esm"
+        }
+      ],
+      "Position": "54474.918, 43729.184, 877.83136",
+      "Rotation": "0, 0, -3.5245132"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0008BF:SBS - PermaFrostLongfellowsCabin.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "0008D7:DLCworkshop02.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostLongfellowsCabin.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "02064C:DLCCoast.esm"
+        }
+      ],
+      "Position": "55784.59, 43101.79, 930.75616",
+      "Rotation": "0, 0, 1.5073088"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0008C0:SBS - PermaFrostLongfellowsCabin.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "0E0BB2:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostLongfellowsCabin.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "02064C:DLCCoast.esm"
+        }
+      ],
+      "Position": "54169.227, 44047.848, 807.2038",
+      "Rotation": "0, 0, -5.0953336"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0008C1:SBS - PermaFrostLongfellowsCabin.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "0E0B99:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostLongfellowsCabin.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "02064C:DLCCoast.esm"
+        }
+      ],
+      "Position": "54452.617, 43858.2, 920.49805",
+      "Rotation": "0, 0, 1.1878582"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0008C2:SBS - PermaFrostLongfellowsCabin.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "03524A:DLCCoast.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostLongfellowsCabin.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "02064C:DLCCoast.esm"
+        }
+      ],
+      "Position": "55844.812, 43988.055, 892.1456",
+      "Rotation": "-0.18325958, 0, 1.0615433"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "01279A:DLCCoast.esm",
+      "VersionControl": 8593273,
+      "Base": "0072E0:DLCCoast.esm",
+      "Scale": 0.78,
+      "Position": "55049.344, 44319.848, 821.18726",
+      "Rotation": "0.12434359, 0.12340447, 4.2623873",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostLongfellowsCabin.esp",
+        "Flags": [
+          "SetEnableStateToOppositeOfParent"
+        ],
+        "Unknown": "0x000000"
+      }
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "01279C:DLCCoast.esm",
+      "VersionControl": 8593273,
+      "Base": "0072E0:DLCCoast.esm",
+      "Scale": 0.78,
+      "Position": "54098.55, 41391.895, 947.01917",
+      "Rotation": "-0.108020395, 0.49820533, 1.9949182",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostLongfellowsCabin.esp",
+        "Flags": [
+          "SetEnableStateToOppositeOfParent"
+        ],
+        "Unknown": "0x000000"
+      }
+    }
+  ]
+}

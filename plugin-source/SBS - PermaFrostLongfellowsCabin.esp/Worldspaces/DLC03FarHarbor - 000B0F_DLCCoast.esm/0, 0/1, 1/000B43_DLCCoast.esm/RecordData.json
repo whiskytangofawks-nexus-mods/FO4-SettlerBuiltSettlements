@@ -1,0 +1,1675 @@
+{
+  "FormKey": "000B43:DLCCoast.esm",
+  "IsCompressed": true,
+  "MajorRecordFlagsRaw": 262144,
+  "VersionControl": 2760877,
+  "Version2": 3,
+  "Fallout4MajorRecordFlags": [
+    "Compressed"
+  ],
+  "Flags": [
+    "HasWater"
+  ],
+  "PreVisFilesTimestamp": 8365,
+  "InPreVisFileOf": "000BEB:DLCCoast.esm",
+  "PreCombinedFilesTimestamp": 8365,
+  "Grid": {
+    "Point": "13, 9",
+    "Flags": "-1344236288"
+  },
+  "MaxHeightData": {
+    "Offset": 512.0,
+    "HeightMap": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        9,
+        9,
+        6,
+        3,
+        3
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        9,
+        9,
+        6,
+        2,
+        3
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        2,
+        2,
+        2,
+        2,
+        3
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        2,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        2,
+        3,
+        3,
+        4,
+        4,
+        3,
+        3
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        2,
+        2,
+        3,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        3
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        2,
+        3,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        3,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        2,
+        2,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        2,
+        2,
+        3,
+        4,
+        5,
+        5,
+        5,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        2,
+        2,
+        3,
+        4,
+        5,
+        5,
+        5,
+        4,
+        4,
+        4,
+        4,
+        5
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        2,
+        2,
+        3,
+        5,
+        5,
+        5,
+        5,
+        5,
+        4,
+        4,
+        4,
+        5
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        2,
+        2,
+        3,
+        4,
+        5,
+        5,
+        5,
+        5,
+        5,
+        4,
+        5,
+        5
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        2,
+        3,
+        4,
+        5,
+        11,
+        11,
+        9,
+        5,
+        4,
+        5,
+        5
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        2,
+        3,
+        4,
+        10,
+        12,
+        10,
+        9,
+        6,
+        5,
+        5,
+        5
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        2,
+        3,
+        4,
+        5,
+        12,
+        6,
+        9,
+        6,
+        5,
+        5,
+        5
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        5,
+        5,
+        8,
+        8,
+        5,
+        5,
+        5
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        1,
+        2,
+        3,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        3,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        3,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        3,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        6
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        2,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        6,
+        6
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        2,
+        3,
+        4,
+        4,
+        4,
+        5,
+        5,
+        5,
+        6,
+        6,
+        6
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        3,
+        3,
+        4,
+        4,
+        5,
+        5,
+        5,
+        9,
+        9,
+        6
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        3,
+        3,
+        4,
+        4,
+        5,
+        5,
+        5,
+        11,
+        12,
+        6
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        3,
+        3,
+        4,
+        4,
+        5,
+        5,
+        5,
+        7,
+        10,
+        6
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        2,
+        4,
+        4,
+        4,
+        5,
+        5,
+        5,
+        9,
+        6,
+        6
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        4,
+        4,
+        4,
+        4,
+        4,
+        5,
+        10,
+        8,
+        6
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        3,
+        3,
+        4,
+        4,
+        4,
+        9,
+        9,
+        6,
+        6
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        2,
+        3,
+        4,
+        4,
+        4,
+        6,
+        9,
+        10,
+        13
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        2,
+        3,
+        4,
+        4,
+        4,
+        8,
+        5,
+        5,
+        6
+      ]
+    ]
+  },
+  "WaterHeight": 3.4028235e+38,
+  "Regions": [
+    "03B3EE:DLCCoast.esm",
+    "044170:DLCCoast.esm",
+    "2388E1:Fallout4.esm",
+    "00ADA4:DLCCoast.esm",
+    "02B254:DLCCoast.esm",
+    "053D13:DLCCoast.esm"
+  ],
+  "PhysicsReferences": [
+    "02D3ED:DLCCoast.esm",
+    "02D3F2:DLCCoast.esm",
+    "02D3F0:DLCCoast.esm",
+    "02D3EF:DLCCoast.esm",
+    "02D3EB:DLCCoast.esm",
+    "02D3EC:DLCCoast.esm",
+    "02D3EE:DLCCoast.esm",
+    "02D3F1:DLCCoast.esm"
+  ],
+  "CombinedMeshes": [
+    28861806,
+    82877219,
+    316928405,
+    324769019,
+    425316049,
+    524771173,
+    662107564,
+    736777074,
+    850632099,
+    973764369,
+    1043282813,
+    1499057873,
+    1735849388,
+    1924373923,
+    2117024637
+  ],
+  "CombinedMeshReferences": [
+    {
+      "Reference": "015CCB:DLCCoast.esm",
+      "CombinedMesh": 1499057873
+    },
+    {
+      "Reference": "015CC0:DLCCoast.esm",
+      "CombinedMesh": 1499057873
+    },
+    {
+      "Reference": "015CAB:DLCCoast.esm",
+      "CombinedMesh": 1735849388
+    },
+    {
+      "Reference": "015D4B:DLCCoast.esm",
+      "CombinedMesh": 1043282813
+    },
+    {
+      "Reference": "013EDD:DLCCoast.esm",
+      "CombinedMesh": 736777074
+    },
+    {
+      "Reference": "015CD9:DLCCoast.esm",
+      "CombinedMesh": 662107564
+    },
+    {
+      "Reference": "015CD2:DLCCoast.esm",
+      "CombinedMesh": 2117024637
+    },
+    {
+      "Reference": "015CB2:DLCCoast.esm",
+      "CombinedMesh": 1499057873
+    },
+    {
+      "Reference": "011CE8:DLCCoast.esm",
+      "CombinedMesh": 850632099
+    },
+    {
+      "Reference": "02F3AC:DLCCoast.esm",
+      "CombinedMesh": 316928405
+    },
+    {
+      "Reference": "015CDC:DLCCoast.esm",
+      "CombinedMesh": 1735849388
+    },
+    {
+      "Reference": "015CD7:DLCCoast.esm",
+      "CombinedMesh": 850632099
+    },
+    {
+      "Reference": "03A3DD:DLCCoast.esm",
+      "CombinedMesh": 1043282813
+    },
+    {
+      "Reference": "011D0D:DLCCoast.esm",
+      "CombinedMesh": 1924373923
+    },
+    {
+      "Reference": "015CA5:DLCCoast.esm",
+      "CombinedMesh": 662107564
+    },
+    {
+      "Reference": "015CAE:DLCCoast.esm",
+      "CombinedMesh": 1735849388
+    },
+    {
+      "Reference": "015CCE:DLCCoast.esm",
+      "CombinedMesh": 1735849388
+    },
+    {
+      "Reference": "015CE0:DLCCoast.esm",
+      "CombinedMesh": 1735849388
+    },
+    {
+      "Reference": "015CB6:DLCCoast.esm",
+      "CombinedMesh": 425316049
+    },
+    {
+      "Reference": "015CD6:DLCCoast.esm",
+      "CombinedMesh": 1499057873
+    },
+    {
+      "Reference": "015CDD:DLCCoast.esm",
+      "CombinedMesh": 1735849388
+    },
+    {
+      "Reference": "011D0C:DLCCoast.esm",
+      "CombinedMesh": 850632099
+    },
+    {
+      "Reference": "03A3DC:DLCCoast.esm",
+      "CombinedMesh": 1043282813
+    },
+    {
+      "Reference": "015CAF:DLCCoast.esm",
+      "CombinedMesh": 1499057873
+    },
+    {
+      "Reference": "015CA4:DLCCoast.esm",
+      "CombinedMesh": 1735849388
+    },
+    {
+      "Reference": "015CC4:DLCCoast.esm",
+      "CombinedMesh": 1499057873
+    },
+    {
+      "Reference": "015CCF:DLCCoast.esm",
+      "CombinedMesh": 1735849388
+    },
+    {
+      "Reference": "015CE1:DLCCoast.esm",
+      "CombinedMesh": 1735849388
+    },
+    {
+      "Reference": "015CC1:DLCCoast.esm",
+      "CombinedMesh": 1499057873
+    },
+    {
+      "Reference": "015CCA:DLCCoast.esm",
+      "CombinedMesh": 1499057873
+    },
+    {
+      "Reference": "015CAA:DLCCoast.esm",
+      "CombinedMesh": 662107564
+    },
+    {
+      "Reference": "013E99:DLCCoast.esm",
+      "CombinedMesh": 850632099
+    },
+    {
+      "Reference": "011CDE:DLCCoast.esm",
+      "CombinedMesh": 82877219
+    },
+    {
+      "Reference": "011D10:DLCCoast.esm",
+      "CombinedMesh": 850632099
+    },
+    {
+      "Reference": "013EDC:DLCCoast.esm",
+      "CombinedMesh": 850632099
+    },
+    {
+      "Reference": "011CE9:DLCCoast.esm",
+      "CombinedMesh": 850632099
+    },
+    {
+      "Reference": "015CD3:DLCCoast.esm",
+      "CombinedMesh": 1735849388
+    },
+    {
+      "Reference": "015CD8:DLCCoast.esm",
+      "CombinedMesh": 1735849388
+    },
+    {
+      "Reference": "015CB3:DLCCoast.esm",
+      "CombinedMesh": 1499057873
+    },
+    {
+      "Reference": "005124:DLCCoast.esm",
+      "CombinedMesh": 28861806
+    },
+    {
+      "Reference": "0127DF:DLCCoast.esm",
+      "CombinedMesh": 28861806
+    },
+    {
+      "Reference": "013EDF:DLCCoast.esm",
+      "CombinedMesh": 524771173
+    },
+    {
+      "Reference": "0127E0:DLCCoast.esm",
+      "CombinedMesh": 28861806
+    },
+    {
+      "Reference": "015CA9:DLCCoast.esm",
+      "CombinedMesh": 1735849388
+    },
+    {
+      "Reference": "015CC2:DLCCoast.esm",
+      "CombinedMesh": 1499057873
+    },
+    {
+      "Reference": "015CC9:DLCCoast.esm",
+      "CombinedMesh": 1499057873
+    },
+    {
+      "Reference": "015CB0:DLCCoast.esm",
+      "CombinedMesh": 1499057873
+    },
+    {
+      "Reference": "015CD0:DLCCoast.esm",
+      "CombinedMesh": 1735849388
+    },
+    {
+      "Reference": "015CDB:DLCCoast.esm",
+      "CombinedMesh": 1735849388
+    },
+    {
+      "Reference": "011CEA:DLCCoast.esm",
+      "CombinedMesh": 324769019
+    },
+    {
+      "Reference": "011D0F:DLCCoast.esm",
+      "CombinedMesh": 425316049
+    },
+    {
+      "Reference": "03A3DF:DLCCoast.esm",
+      "CombinedMesh": 1043282813
+    },
+    {
+      "Reference": "003EB5:DLCCoast.esm",
+      "CombinedMesh": 973764369
+    },
+    {
+      "Reference": "015CD5:DLCCoast.esm",
+      "CombinedMesh": 1499057873
+    },
+    {
+      "Reference": "015CDE:DLCCoast.esm",
+      "CombinedMesh": 1735849388
+    },
+    {
+      "Reference": "015CB5:DLCCoast.esm",
+      "CombinedMesh": 1499057873
+    },
+    {
+      "Reference": "015CE2:DLCCoast.esm",
+      "CombinedMesh": 1735849388
+    },
+    {
+      "Reference": "015D4C:DLCCoast.esm",
+      "CombinedMesh": 425316049
+    },
+    {
+      "Reference": "015CC7:DLCCoast.esm",
+      "CombinedMesh": 1499057873
+    },
+    {
+      "Reference": "015CCC:DLCCoast.esm",
+      "CombinedMesh": 1735849388
+    },
+    {
+      "Reference": "015CAC:DLCCoast.esm",
+      "CombinedMesh": 662107564
+    },
+    {
+      "Reference": "015CA7:DLCCoast.esm",
+      "CombinedMesh": 1735849388
+    },
+    {
+      "Reference": "03A3DE:DLCCoast.esm",
+      "CombinedMesh": 1043282813
+    },
+    {
+      "Reference": "011D0E:DLCCoast.esm",
+      "CombinedMesh": 850632099
+    },
+    {
+      "Reference": "015CDF:DLCCoast.esm",
+      "CombinedMesh": 1735849388
+    },
+    {
+      "Reference": "015CD4:DLCCoast.esm",
+      "CombinedMesh": 1499057873
+    },
+    {
+      "Reference": "015CB4:DLCCoast.esm",
+      "CombinedMesh": 1499057873
+    },
+    {
+      "Reference": "015D4D:DLCCoast.esm",
+      "CombinedMesh": 425316049
+    },
+    {
+      "Reference": "013EDB:DLCCoast.esm",
+      "CombinedMesh": 850632099
+    },
+    {
+      "Reference": "015C83:DLCCoast.esm",
+      "CombinedMesh": 1735849388
+    },
+    {
+      "Reference": "015CCD:DLCCoast.esm",
+      "CombinedMesh": 1735849388
+    },
+    {
+      "Reference": "015CC6:DLCCoast.esm",
+      "CombinedMesh": 1499057873
+    },
+    {
+      "Reference": "015CA6:DLCCoast.esm",
+      "CombinedMesh": 1735849388
+    },
+    {
+      "Reference": "015CAD:DLCCoast.esm",
+      "CombinedMesh": 1735849388
+    },
+    {
+      "Reference": "013ED5:DLCCoast.esm",
+      "CombinedMesh": 1924373923
+    },
+    {
+      "Reference": "013EDE:DLCCoast.esm",
+      "CombinedMesh": 524771173
+    },
+    {
+      "Reference": "015CA8:DLCCoast.esm",
+      "CombinedMesh": 1735849388
+    },
+    {
+      "Reference": "015CC8:DLCCoast.esm",
+      "CombinedMesh": 1499057873
+    },
+    {
+      "Reference": "015CC3:DLCCoast.esm",
+      "CombinedMesh": 1499057873
+    },
+    {
+      "Reference": "015D0A:DLCCoast.esm",
+      "CombinedMesh": 1735849388
+    },
+    {
+      "Reference": "011CEB:DLCCoast.esm",
+      "CombinedMesh": 324769019
+    },
+    {
+      "Reference": "015CE4:DLCCoast.esm",
+      "CombinedMesh": 1735849388
+    },
+    {
+      "Reference": "015CB1:DLCCoast.esm",
+      "CombinedMesh": 1499057873
+    },
+    {
+      "Reference": "015CE3:DLCCoast.esm",
+      "CombinedMesh": 1735849388
+    },
+    {
+      "Reference": "015CDA:DLCCoast.esm",
+      "CombinedMesh": 1735849388
+    },
+    {
+      "Reference": "015CD1:DLCCoast.esm",
+      "CombinedMesh": 1735849388
+    }
+  ],
+  "MajorFlags": [
+    "0x40000"
+  ],
+  "Temporary": [
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000823:SBS - PermaFrostLongfellowsCabin.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "0E0063:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostLongfellowsCabin.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "02064C:DLCCoast.esm"
+        }
+      ],
+      "Position": "55172.746, 40525.27, 1006.1599",
+      "Rotation": "0, 0, 1.0784658"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000824:SBS - PermaFrostLongfellowsCabin.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "0E0063:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostLongfellowsCabin.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "02064C:DLCCoast.esm"
+        }
+      ],
+      "Position": "55435.957, 40411.92, 1020.5404",
+      "Rotation": "0, 0, 1.3595136"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000825:SBS - PermaFrostLongfellowsCabin.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "0E004B:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostLongfellowsCabin.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "02064C:DLCCoast.esm"
+        }
+      ],
+      "Position": "55335.613, 40435.867, 1020.99695",
+      "Rotation": "0, 0, 4.724424"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000826:SBS - PermaFrostLongfellowsCabin.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "0E0063:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostLongfellowsCabin.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "02064C:DLCCoast.esm"
+        }
+      ],
+      "Position": "55398.094, 40606.92, 1035.8328",
+      "Rotation": "0, 0, 1.8921266"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000827:SBS - PermaFrostLongfellowsCabin.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "0E004B:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostLongfellowsCabin.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "02064C:DLCCoast.esm"
+        }
+      ],
+      "Position": "55380.504, 40755.965, 1060.6628",
+      "Rotation": "0, 0, 2.6820216"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "00082A:SBS - PermaFrostLongfellowsCabin.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "0E004B:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostLongfellowsCabin.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "02064C:DLCCoast.esm"
+        }
+      ],
+      "Position": "55271.836, 40644.836, 1040.194",
+      "Rotation": "0, 0, 2.6875958"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "011D18:DLCCoast.esm",
+      "VersionControl": 8593273,
+      "Version2": 1,
+      "Base": "0025A4:DLCCoast.esm",
+      "Scale": 0.62,
+      "Position": "55392.55, 40400.656, 1012.8861",
+      "Rotation": "0, -0, 3.142389",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostLongfellowsCabin.esp",
+        "Flags": [
+          "SetEnableStateToOppositeOfParent"
+        ],
+        "Unknown": "0x000000"
+      }
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "01279D:DLCCoast.esm",
+      "VersionControl": 8593273,
+      "Base": "0072E0:DLCCoast.esm",
+      "Scale": 0.78,
+      "Position": "54889.45, 40272.957, 1063.5688",
+      "Rotation": "0.08952042, 0.04559825, 2.6879277",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostLongfellowsCabin.esp",
+        "Flags": [
+          "SetEnableStateToOppositeOfParent"
+        ],
+        "Unknown": "0x000000"
+      }
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "01279E:DLCCoast.esm",
+      "VersionControl": 8593273,
+      "Base": "0072DF:DLCCoast.esm",
+      "Scale": 0.94,
+      "Position": "55294.945, 40475.387, 982.84143",
+      "Rotation": "0, 0.06241881, 5.8731837",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostLongfellowsCabin.esp",
+        "Flags": [
+          "SetEnableStateToOppositeOfParent"
+        ],
+        "Unknown": "0x000000"
+      }
+    }
+  ]
+}

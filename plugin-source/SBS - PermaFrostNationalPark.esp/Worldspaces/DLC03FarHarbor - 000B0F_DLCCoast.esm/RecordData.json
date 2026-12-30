@@ -1,0 +1,11 @@
+{
+  "FormKey": "000B0F:DLCCoast.esm",
+  "EditorID": "DLC03FarHarbor",
+  "MajorRecordFlagsRaw": 16384,
+  "Fallout4MajorRecordFlags": [
+    "0x4000"
+  ],
+  "MajorFlags": [
+    "PartialForm"
+  ]
+}

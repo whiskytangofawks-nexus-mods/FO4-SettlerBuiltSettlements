@@ -1,0 +1,2178 @@
+{
+  "FormKey": "000C44:DLCCoast.esm",
+  "IsCompressed": true,
+  "MajorRecordFlagsRaw": 262144,
+  "VersionControl": 2760877,
+  "EditorID": "NationalParkVisitorsCenterExt04",
+  "Version2": 8,
+  "Fallout4MajorRecordFlags": [
+    "Compressed"
+  ],
+  "Flags": [
+    "HasWater"
+  ],
+  "PreVisFilesTimestamp": 8365,
+  "InPreVisFileOf": "000C45:DLCCoast.esm",
+  "PreCombinedFilesTimestamp": 8365,
+  "Grid": {
+    "Point": "6, 10",
+    "Flags": "-1344236288"
+  },
+  "MaxHeightData": {
+    "Offset": 1024.0,
+    "HeightMap": [
+      [
+        10,
+        12,
+        9,
+        16,
+        18,
+        17,
+        7,
+        7,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        7,
+        7,
+        6,
+        6,
+        6,
+        5,
+        5,
+        7,
+        8,
+        12,
+        12,
+        10,
+        10,
+        10,
+        7,
+        7
+      ],
+      [
+        9,
+        9,
+        9,
+        16,
+        17,
+        16,
+        7,
+        7,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        7,
+        7,
+        6,
+        6,
+        6,
+        5,
+        5,
+        5,
+        12,
+        12,
+        11,
+        11,
+        10,
+        10,
+        9
+      ],
+      [
+        9,
+        9,
+        9,
+        8,
+        15,
+        15,
+        7,
+        7,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        7,
+        7,
+        6,
+        6,
+        6,
+        5,
+        10,
+        11,
+        11,
+        11,
+        11,
+        11,
+        11,
+        10
+      ],
+      [
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        8,
+        7,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        7,
+        7,
+        6,
+        6,
+        5,
+        9,
+        10,
+        11,
+        11,
+        11,
+        11,
+        11,
+        11
+      ],
+      [
+        9,
+        9,
+        9,
+        9,
+        10,
+        10,
+        10,
+        9,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        9,
+        9,
+        8,
+        8,
+        7,
+        7,
+        6,
+        6,
+        6,
+        5,
+        9,
+        10,
+        10,
+        11,
+        11,
+        11,
+        11
+      ],
+      [
+        9,
+        9,
+        9,
+        10,
+        11,
+        11,
+        10,
+        9,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        9,
+        9,
+        8,
+        8,
+        8,
+        7,
+        7,
+        6,
+        6,
+        6,
+        5,
+        5,
+        10,
+        10,
+        11,
+        11,
+        11
+      ],
+      [
+        9,
+        9,
+        9,
+        10,
+        10,
+        10,
+        10,
+        9,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        10,
+        10,
+        8,
+        8,
+        7,
+        8,
+        7,
+        6,
+        6,
+        5,
+        5,
+        5,
+        9,
+        10,
+        11,
+        11
+      ],
+      [
+        9,
+        10,
+        10,
+        10,
+        10,
+        10,
+        9,
+        9,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        10,
+        10,
+        9,
+        8,
+        8,
+        8,
+        7,
+        6,
+        6,
+        6,
+        5,
+        5,
+        5,
+        5,
+        11,
+        11
+      ],
+      [
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        11,
+        10,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        9,
+        9,
+        12,
+        14,
+        17,
+        8,
+        8,
+        7,
+        7,
+        6,
+        6,
+        6,
+        5,
+        5,
+        5,
+        5,
+        5
+      ],
+      [
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        12,
+        9,
+        8,
+        8,
+        8,
+        9,
+        9,
+        9,
+        9,
+        9,
+        11,
+        15,
+        17,
+        18,
+        15,
+        8,
+        7,
+        7,
+        6,
+        6,
+        6,
+        5,
+        5,
+        5,
+        5,
+        5
+      ],
+      [
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        12,
+        12,
+        12,
+        16,
+        8,
+        8,
+        7,
+        7,
+        6,
+        6,
+        6,
+        5,
+        8,
+        9,
+        9,
+        5
+      ],
+      [
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        11,
+        12,
+        12,
+        8,
+        8,
+        7,
+        7,
+        7,
+        6,
+        6,
+        5,
+        10,
+        10,
+        8,
+        5
+      ],
+      [
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        12,
+        8,
+        8,
+        7,
+        7,
+        6,
+        6,
+        6,
+        5,
+        5,
+        5,
+        5,
+        5
+      ],
+      [
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        9,
+        9,
+        9,
+        9,
+        10,
+        10,
+        9,
+        9,
+        9,
+        10,
+        13,
+        13,
+        8,
+        7,
+        7,
+        7,
+        6,
+        6,
+        6,
+        5,
+        5,
+        5,
+        5,
+        5
+      ],
+      [
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        13,
+        13,
+        8,
+        7,
+        7,
+        6,
+        6,
+        6,
+        6,
+        5,
+        5,
+        5,
+        5,
+        5
+      ],
+      [
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        10,
+        9,
+        9,
+        8,
+        8,
+        8,
+        7,
+        7,
+        6,
+        6,
+        6,
+        5,
+        5,
+        5,
+        5,
+        5,
+        4
+      ],
+      [
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        9,
+        10,
+        10,
+        10,
+        10,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        8,
+        8,
+        7,
+        7,
+        6,
+        6,
+        6,
+        5,
+        5,
+        5,
+        5,
+        5,
+        4
+      ],
+      [
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        9,
+        10,
+        9,
+        9,
+        9,
+        9,
+        8,
+        8,
+        8,
+        7,
+        6,
+        6,
+        5,
+        10,
+        10,
+        5,
+        5,
+        5,
+        4
+      ],
+      [
+        11,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        9,
+        10,
+        10,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        8,
+        6,
+        5,
+        5,
+        10,
+        9,
+        5,
+        4,
+        4
+      ],
+      [
+        11,
+        11,
+        11,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        11,
+        12,
+        9,
+        10,
+        10,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        8,
+        6,
+        5,
+        5,
+        8,
+        5,
+        5,
+        4,
+        4
+      ],
+      [
+        11,
+        11,
+        11,
+        11,
+        11,
+        11,
+        11,
+        10,
+        10,
+        15,
+        14,
+        12,
+        12,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        8,
+        8,
+        5,
+        5,
+        5,
+        5,
+        4,
+        4,
+        4
+      ],
+      [
+        11,
+        11,
+        11,
+        11,
+        11,
+        11,
+        11,
+        10,
+        10,
+        16,
+        15,
+        9,
+        9,
+        9,
+        9,
+        9,
+        8,
+        8,
+        9,
+        9,
+        9,
+        9,
+        8,
+        8,
+        8,
+        5,
+        5,
+        5,
+        5,
+        4,
+        4,
+        4
+      ],
+      [
+        11,
+        11,
+        11,
+        11,
+        11,
+        11,
+        11,
+        10,
+        10,
+        9,
+        9,
+        18,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        6,
+        5,
+        5,
+        5,
+        4,
+        4,
+        4,
+        4
+      ],
+      [
+        11,
+        11,
+        10,
+        11,
+        11,
+        11,
+        10,
+        10,
+        9,
+        9,
+        9,
+        14,
+        8,
+        7,
+        8,
+        8,
+        8,
+        8,
+        8,
+        6,
+        6,
+        6,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        4,
+        4,
+        3,
+        4
+      ],
+      [
+        11,
+        11,
+        10,
+        10,
+        11,
+        10,
+        10,
+        9,
+        9,
+        9,
+        15,
+        12,
+        12,
+        7,
+        7,
+        8,
+        7,
+        7,
+        6,
+        6,
+        6,
+        5,
+        5,
+        5,
+        5,
+        4,
+        4,
+        4,
+        4,
+        2,
+        2,
+        2
+      ],
+      [
+        11,
+        11,
+        10,
+        10,
+        11,
+        11,
+        9,
+        9,
+        9,
+        9,
+        16,
+        7,
+        13,
+        12,
+        6,
+        7,
+        7,
+        7,
+        5,
+        5,
+        5,
+        4,
+        4,
+        4,
+        4,
+        4,
+        3,
+        3,
+        2,
+        1,
+        1,
+        1
+      ],
+      [
+        11,
+        10,
+        10,
+        9,
+        10,
+        11,
+        8,
+        8,
+        9,
+        8,
+        7,
+        6,
+        6,
+        6,
+        6,
+        7,
+        7,
+        6,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        3,
+        3,
+        2,
+        2,
+        2,
+        1,
+        1
+      ],
+      [
+        10,
+        10,
+        9,
+        9,
+        9,
+        8,
+        8,
+        8,
+        8,
+        8,
+        7,
+        6,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        3,
+        1,
+        2,
+        2,
+        1,
+        1,
+        0
+      ],
+      [
+        10,
+        10,
+        9,
+        9,
+        8,
+        8,
+        7,
+        7,
+        7,
+        7,
+        6,
+        5,
+        5,
+        4,
+        5,
+        5,
+        5,
+        5,
+        4,
+        4,
+        3,
+        4,
+        4,
+        4,
+        3,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        9,
+        9,
+        8,
+        8,
+        8,
+        7,
+        7,
+        6,
+        6,
+        6,
+        5,
+        5,
+        5,
+        4,
+        4,
+        4,
+        5,
+        5,
+        4,
+        4,
+        3,
+        3,
+        3,
+        3,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        9,
+        9,
+        9,
+        7,
+        7,
+        7,
+        6,
+        6,
+        6,
+        5,
+        5,
+        5,
+        5,
+        4,
+        3,
+        4,
+        4,
+        4,
+        4,
+        3,
+        3,
+        2,
+        2,
+        2,
+        1,
+        9,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        9,
+        9,
+        9,
+        8,
+        7,
+        7,
+        6,
+        6,
+        5,
+        5,
+        5,
+        5,
+        7,
+        7,
+        7,
+        3,
+        3,
+        3,
+        3,
+        3,
+        9,
+        9,
+        7,
+        2,
+        1,
+        8,
+        5,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    ]
+  },
+  "WaterHeight": 3.4028235e+38,
+  "Regions": [
+    "03B3EE:DLCCoast.esm",
+    "04DFE9:DLCCoast.esm",
+    "00ADA4:DLCCoast.esm",
+    "2388E1:Fallout4.esm",
+    "040E50:DLCCoast.esm",
+    "044170:DLCCoast.esm",
+    "053D13:DLCCoast.esm"
+  ],
+  "Location": "009353:DLCCoast.esm",
+  "PhysicsReferences": [
+    "04E7CC:DLCCoast.esm"
+  ],
+  "CombinedMeshes": [
+    82877219,
+    158464202,
+    210030716,
+    316928405,
+    324769019,
+    482666451,
+    524771173,
+    563641934,
+    568854872,
+    731522148,
+    850632099,
+    851700405,
+    928957367,
+    942779081,
+    973764369,
+    1001525887,
+    1250047850,
+    1398510843,
+    1642596696,
+    1805263972,
+    1866401096,
+    1924373923,
+    1925442229,
+    2016520905,
+    2472252667,
+    2485828014,
+    2548517849,
+    2711125582,
+    2879005796,
+    2921051758,
+    2998115747,
+    3545994491,
+    4071857571,
+    4164004553
+  ],
+  "CombinedMeshReferences": [
+    {
+      "Reference": "00E44D:DLCCoast.esm",
+      "CombinedMesh": 851700405
+    },
+    {
+      "Reference": "008C56:DLCCoast.esm",
+      "CombinedMesh": 850632099
+    },
+    {
+      "Reference": "03646C:DLCCoast.esm",
+      "CombinedMesh": 524771173
+    },
+    {
+      "Reference": "008C0A:DLCCoast.esm",
+      "CombinedMesh": 324769019
+    },
+    {
+      "Reference": "0363C5:DLCCoast.esm",
+      "CombinedMesh": 158464202
+    },
+    {
+      "Reference": "0363AE:DLCCoast.esm",
+      "CombinedMesh": 731522148
+    },
+    {
+      "Reference": "008C24:DLCCoast.esm",
+      "CombinedMesh": 324769019
+    },
+    {
+      "Reference": "0363C0:DLCCoast.esm",
+      "CombinedMesh": 850632099
+    },
+    {
+      "Reference": "008BCD:DLCCoast.esm",
+      "CombinedMesh": 850632099
+    },
+    {
+      "Reference": "00E43A:DLCCoast.esm",
+      "CombinedMesh": 1398510843
+    },
+    {
+      "Reference": "008C16:DLCCoast.esm",
+      "CombinedMesh": 324769019
+    },
+    {
+      "Reference": "008C7D:DLCCoast.esm",
+      "CombinedMesh": 2472252667
+    },
+    {
+      "Reference": "036470:DLCCoast.esm",
+      "CombinedMesh": 4164004553
+    },
+    {
+      "Reference": "00E423:DLCCoast.esm",
+      "CombinedMesh": 851700405
+    },
+    {
+      "Reference": "0363B2:DLCCoast.esm",
+      "CombinedMesh": 850632099
+    },
+    {
+      "Reference": "03649E:DLCCoast.esm",
+      "CombinedMesh": 942779081
+    },
+    {
+      "Reference": "039A53:DLCCoast.esm",
+      "CombinedMesh": 1398510843
+    },
+    {
+      "Reference": "008C05:DLCCoast.esm",
+      "CombinedMesh": 850632099
+    },
+    {
+      "Reference": "008C6E:DLCCoast.esm",
+      "CombinedMesh": 850632099
+    },
+    {
+      "Reference": "00933D:DLCCoast.esm",
+      "CombinedMesh": 850632099
+    },
+    {
+      "Reference": "00E41E:DLCCoast.esm",
+      "CombinedMesh": 2879005796
+    },
+    {
+      "Reference": "008C80:DLCCoast.esm",
+      "CombinedMesh": 4071857571
+    },
+    {
+      "Reference": "00E430:DLCCoast.esm",
+      "CombinedMesh": 1924373923
+    },
+    {
+      "Reference": "00EBD0:DLCCoast.esm",
+      "CombinedMesh": 850632099
+    },
+    {
+      "Reference": "008C40:DLCCoast.esm",
+      "CombinedMesh": 850632099
+    },
+    {
+      "Reference": "008C59:DLCCoast.esm",
+      "CombinedMesh": 850632099
+    },
+    {
+      "Reference": "036454:DLCCoast.esm",
+      "CombinedMesh": 942779081
+    },
+    {
+      "Reference": "008BF5:DLCCoast.esm",
+      "CombinedMesh": 850632099
+    },
+    {
+      "Reference": "008C72:DLCCoast.esm",
+      "CombinedMesh": 324769019
+    },
+    {
+      "Reference": "008C19:DLCCoast.esm",
+      "CombinedMesh": 324769019
+    },
+    {
+      "Reference": "008C5C:DLCCoast.esm",
+      "CombinedMesh": 850632099
+    },
+    {
+      "Reference": "008C37:DLCCoast.esm",
+      "CombinedMesh": 568854872
+    },
+    {
+      "Reference": "036451:DLCCoast.esm",
+      "CombinedMesh": 942779081
+    },
+    {
+      "Reference": "00E435:DLCCoast.esm",
+      "CombinedMesh": 1924373923
+    },
+    {
+      "Reference": "008C2E:DLCCoast.esm",
+      "CombinedMesh": 568854872
+    },
+    {
+      "Reference": "00E424:DLCCoast.esm",
+      "CombinedMesh": 2711125582
+    },
+    {
+      "Reference": "008C3F:DLCCoast.esm",
+      "CombinedMesh": 2472252667
+    },
+    {
+      "Reference": "008C11:DLCCoast.esm",
+      "CombinedMesh": 324769019
+    },
+    {
+      "Reference": "008C7A:DLCCoast.esm",
+      "CombinedMesh": 3545994491
+    },
+    {
+      "Reference": "00E34D:DLCCoast.esm",
+      "CombinedMesh": 210030716
+    },
+    {
+      "Reference": "0363AC:DLCCoast.esm",
+      "CombinedMesh": 2879005796
+    },
+    {
+      "Reference": "008C4D:DLCCoast.esm",
+      "CombinedMesh": 850632099
+    },
+    {
+      "Reference": "0363C7:DLCCoast.esm",
+      "CombinedMesh": 851700405
+    },
+    {
+      "Reference": "008BCA:DLCCoast.esm",
+      "CombinedMesh": 850632099
+    },
+    {
+      "Reference": "00E43D:DLCCoast.esm",
+      "CombinedMesh": 1925442229
+    },
+    {
+      "Reference": "03646E:DLCCoast.esm",
+      "CombinedMesh": 524771173
+    },
+    {
+      "Reference": "008C08:DLCCoast.esm",
+      "CombinedMesh": 324769019
+    },
+    {
+      "Reference": "036A60:DLCCoast.esm",
+      "CombinedMesh": 1924373923
+    },
+    {
+      "Reference": "0363C2:DLCCoast.esm",
+      "CombinedMesh": 1924373923
+    },
+    {
+      "Reference": "008C23:DLCCoast.esm",
+      "CombinedMesh": 324769019
+    },
+    {
+      "Reference": "00E438:DLCCoast.esm",
+      "CombinedMesh": 1924373923
+    },
+    {
+      "Reference": "03646B:DLCCoast.esm",
+      "CombinedMesh": 942779081
+    },
+    {
+      "Reference": "008C66:DLCCoast.esm",
+      "CombinedMesh": 850632099
+    },
+    {
+      "Reference": "03645C:DLCCoast.esm",
+      "CombinedMesh": 2921051758
+    },
+    {
+      "Reference": "0363B0:DLCCoast.esm",
+      "CombinedMesh": 482666451
+    },
+    {
+      "Reference": "008C7F:DLCCoast.esm",
+      "CombinedMesh": 2472252667
+    },
+    {
+      "Reference": "008BF8:DLCCoast.esm",
+      "CombinedMesh": 850632099
+    },
+    {
+      "Reference": "00E432:DLCCoast.esm",
+      "CombinedMesh": 324769019
+    },
+    {
+      "Reference": "008C82:DLCCoast.esm",
+      "CombinedMesh": 4071857571
+    },
+    {
+      "Reference": "0363C8:DLCCoast.esm",
+      "CombinedMesh": 482666451
+    },
+    {
+      "Reference": "00933F:DLCCoast.esm",
+      "CombinedMesh": 850632099
+    },
+    {
+      "Reference": "00E41C:DLCCoast.esm",
+      "CombinedMesh": 2548517849
+    },
+    {
+      "Reference": "008C5B:DLCCoast.esm",
+      "CombinedMesh": 850632099
+    },
+    {
+      "Reference": "008CF0:DLCCoast.esm",
+      "CombinedMesh": 1398510843
+    },
+    {
+      "Reference": "036456:DLCCoast.esm",
+      "CombinedMesh": 2016520905
+    },
+    {
+      "Reference": "0363BF:DLCCoast.esm",
+      "CombinedMesh": 4071857571
+    },
+    {
+      "Reference": "008C35:DLCCoast.esm",
+      "CombinedMesh": 568854872
+    },
+    {
+      "Reference": "036453:DLCCoast.esm",
+      "CombinedMesh": 942779081
+    },
+    {
+      "Reference": "008BF7:DLCCoast.esm",
+      "CombinedMesh": 850632099
+    },
+    {
+      "Reference": "00E400:DLCCoast.esm",
+      "CombinedMesh": 82877219
+    },
+    {
+      "Reference": "008C70:DLCCoast.esm",
+      "CombinedMesh": 2998115747
+    },
+    {
+      "Reference": "00E437:DLCCoast.esm",
+      "CombinedMesh": 1924373923
+    },
+    {
+      "Reference": "008C2C:DLCCoast.esm",
+      "CombinedMesh": 568854872
+    },
+    {
+      "Reference": "00E35E:DLCCoast.esm",
+      "CombinedMesh": 82877219
+    },
+    {
+      "Reference": "00E419:DLCCoast.esm",
+      "CombinedMesh": 158464202
+    },
+    {
+      "Reference": "036450:DLCCoast.esm",
+      "CombinedMesh": 942779081
+    },
+    {
+      "Reference": "008C36:DLCCoast.esm",
+      "CombinedMesh": 568854872
+    },
+    {
+      "Reference": "00E41A:DLCCoast.esm",
+      "CombinedMesh": 1805263972
+    },
+    {
+      "Reference": "008C2F:DLCCoast.esm",
+      "CombinedMesh": 568854872
+    },
+    {
+      "Reference": "008CEF:DLCCoast.esm",
+      "CombinedMesh": 1398510843
+    },
+    {
+      "Reference": "008C6F:DLCCoast.esm",
+      "CombinedMesh": 850632099
+    },
+    {
+      "Reference": "008C41:DLCCoast.esm",
+      "CombinedMesh": 850632099
+    },
+    {
+      "Reference": "008C81:DLCCoast.esm",
+      "CombinedMesh": 4071857571
+    },
+    {
+      "Reference": "008BC6:DLCCoast.esm",
+      "CombinedMesh": 850632099
+    },
+    {
+      "Reference": "00E431:DLCCoast.esm",
+      "CombinedMesh": 1924373923
+    },
+    {
+      "Reference": "036455:DLCCoast.esm",
+      "CombinedMesh": 942779081
+    },
+    {
+      "Reference": "008C65:DLCCoast.esm",
+      "CombinedMesh": 850632099
+    },
+    {
+      "Reference": "008BCC:DLCCoast.esm",
+      "CombinedMesh": 850632099
+    },
+    {
+      "Reference": "00E43B:DLCCoast.esm",
+      "CombinedMesh": 851700405
+    },
+    {
+      "Reference": "008C4B:DLCCoast.esm",
+      "CombinedMesh": 850632099
+    },
+    {
+      "Reference": "0363C1:DLCCoast.esm",
+      "CombinedMesh": 1924373923
+    },
+    {
+      "Reference": "008C7C:DLCCoast.esm",
+      "CombinedMesh": 324769019
+    },
+    {
+      "Reference": "008BD5:DLCCoast.esm",
+      "CombinedMesh": 324769019
+    },
+    {
+      "Reference": "008C12:DLCCoast.esm",
+      "CombinedMesh": 324769019
+    },
+    {
+      "Reference": "008C57:DLCCoast.esm",
+      "CombinedMesh": 850632099
+    },
+    {
+      "Reference": "008BD0:DLCCoast.esm",
+      "CombinedMesh": 850632099
+    },
+    {
+      "Reference": "008C0B:DLCCoast.esm",
+      "CombinedMesh": 324769019
+    },
+    {
+      "Reference": "00E410:DLCCoast.esm",
+      "CombinedMesh": 942779081
+    },
+    {
+      "Reference": "03646D:DLCCoast.esm",
+      "CombinedMesh": 2016520905
+    },
+    {
+      "Reference": "00E43E:DLCCoast.esm",
+      "CombinedMesh": 1805263972
+    },
+    {
+      "Reference": "008C4E:DLCCoast.esm",
+      "CombinedMesh": 850632099
+    },
+    {
+      "Reference": "0363C4:DLCCoast.esm",
+      "CombinedMesh": 324769019
+    },
+    {
+      "Reference": "008C25:DLCCoast.esm",
+      "CombinedMesh": 324769019
+    },
+    {
+      "Reference": "0363AF:DLCCoast.esm",
+      "CombinedMesh": 928957367
+    },
+    {
+      "Reference": "00E444:DLCCoast.esm",
+      "CombinedMesh": 1805263972
+    },
+    {
+      "Reference": "00E42F:DLCCoast.esm",
+      "CombinedMesh": 1398510843
+    },
+    {
+      "Reference": "008C34:DLCCoast.esm",
+      "CombinedMesh": 1642596696
+    },
+    {
+      "Reference": "00EBCF:DLCCoast.esm",
+      "CombinedMesh": 324769019
+    },
+    {
+      "Reference": "008C1A:DLCCoast.esm",
+      "CombinedMesh": 324769019
+    },
+    {
+      "Reference": "008BF6:DLCCoast.esm",
+      "CombinedMesh": 850632099
+    },
+    {
+      "Reference": "008C2D:DLCCoast.esm",
+      "CombinedMesh": 568854872
+    },
+    {
+      "Reference": "00E436:DLCCoast.esm",
+      "CombinedMesh": 850632099
+    },
+    {
+      "Reference": "00E35F:DLCCoast.esm",
+      "CombinedMesh": 316928405
+    },
+    {
+      "Reference": "0363C9:DLCCoast.esm",
+      "CombinedMesh": 482666451
+    },
+    {
+      "Reference": "0092D5:DLCCoast.esm",
+      "CombinedMesh": 850632099
+    },
+    {
+      "Reference": "00E374:DLCCoast.esm",
+      "CombinedMesh": 973764369
+    },
+    {
+      "Reference": "00E433:DLCCoast.esm",
+      "CombinedMesh": 1250047850
+    },
+    {
+      "Reference": "008C83:DLCCoast.esm",
+      "CombinedMesh": 4071857571
+    },
+    {
+      "Reference": "00E41D:DLCCoast.esm",
+      "CombinedMesh": 2485828014
+    },
+    {
+      "Reference": "008C6D:DLCCoast.esm",
+      "CombinedMesh": 850632099
+    },
+    {
+      "Reference": "00933E:DLCCoast.esm",
+      "CombinedMesh": 850632099
+    },
+    {
+      "Reference": "008CF1:DLCCoast.esm",
+      "CombinedMesh": 324769019
+    },
+    {
+      "Reference": "036457:DLCCoast.esm",
+      "CombinedMesh": 2016520905
+    },
+    {
+      "Reference": "008C5A:DLCCoast.esm",
+      "CombinedMesh": 850632099
+    },
+    {
+      "Reference": "00E439:DLCCoast.esm",
+      "CombinedMesh": 1866401096
+    },
+    {
+      "Reference": "0363C3:DLCCoast.esm",
+      "CombinedMesh": 316928405
+    },
+    {
+      "Reference": "008C22:DLCCoast.esm",
+      "CombinedMesh": 324769019
+    },
+    {
+      "Reference": "008C50:DLCCoast.esm",
+      "CombinedMesh": 850632099
+    },
+    {
+      "Reference": "0363B1:DLCCoast.esm",
+      "CombinedMesh": 324769019
+    },
+    {
+      "Reference": "008BD7:DLCCoast.esm",
+      "CombinedMesh": 324769019
+    },
+    {
+      "Reference": "008BF9:DLCCoast.esm",
+      "CombinedMesh": 850632099
+    },
+    {
+      "Reference": "008C7E:DLCCoast.esm",
+      "CombinedMesh": 2472252667
+    },
+    {
+      "Reference": "008C55:DLCCoast.esm",
+      "CombinedMesh": 850632099
+    },
+    {
+      "Reference": "008BCB:DLCCoast.esm",
+      "CombinedMesh": 850632099
+    },
+    {
+      "Reference": "00E43C:DLCCoast.esm",
+      "CombinedMesh": 1925442229
+    },
+    {
+      "Reference": "0363AD:DLCCoast.esm",
+      "CombinedMesh": 1805263972
+    },
+    {
+      "Reference": "008C27:DLCCoast.esm",
+      "CombinedMesh": 568854872
+    },
+    {
+      "Reference": "0363C6:DLCCoast.esm",
+      "CombinedMesh": 563641934
+    },
+    {
+      "Reference": "008C4C:DLCCoast.esm",
+      "CombinedMesh": 850632099
+    },
+    {
+      "Reference": "008C09:DLCCoast.esm",
+      "CombinedMesh": 324769019
+    },
+    {
+      "Reference": "00E42A:DLCCoast.esm",
+      "CombinedMesh": 1001525887
+    },
+    {
+      "Reference": "03646F:DLCCoast.esm",
+      "CombinedMesh": 942779081
+    },
+    {
+      "Reference": "00E434:DLCCoast.esm",
+      "CombinedMesh": 2016520905
+    },
+    {
+      "Reference": "036318:DLCCoast.esm",
+      "CombinedMesh": 851700405
+    },
+    {
+      "Reference": "036452:DLCCoast.esm",
+      "CombinedMesh": 942779081
+    }
+  ],
+  "MajorFlags": [
+    "0x40000"
+  ],
+  "Temporary": [
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000841:SBS - PermaFrostNationalPark.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "054573:DLCCoast.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostNationalPark.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "00AB20:DLCCoast.esm"
+        }
+      ],
+      "Position": "24691.746, 44918.992, 1869.3434",
+      "Rotation": "0, 0, 3.7402778"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000842:SBS - PermaFrostNationalPark.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "000869:DLCworkshop02.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostNationalPark.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "00AB20:DLCCoast.esm"
+        }
+      ],
+      "Position": "25256.025, 45049.33, 1626.0809",
+      "Rotation": "0, 0, 2.209175"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000843:SBS - PermaFrostNationalPark.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "00087B:DLCworkshop02.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostNationalPark.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "00AB20:DLCCoast.esm"
+        }
+      ],
+      "Position": "25256.025, 45049.33, 1626.0809",
+      "Rotation": "0, 0, 2.2091763"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000844:SBS - PermaFrostNationalPark.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "000869:DLCworkshop02.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostNationalPark.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "00AB20:DLCCoast.esm"
+        }
+      ],
+      "Position": "24779.396, 44760.23, 1626.1254",
+      "Rotation": "0, 0, 2.2116272"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000845:SBS - PermaFrostNationalPark.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "VirtualMachineAdapter": {
+        "Scripts": [
+          {
+            "Name": "DefaultDisableHavokOnLoad"
+          }
+        ]
+      },
+      "Base": "000918:DLCworkshop01.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostNationalPark.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "00AB20:DLCCoast.esm"
+        }
+      ],
+      "Position": "25165.098, 44897.105, 1626.129",
+      "Rotation": "0, 0, 2.5070496"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000846:SBS - PermaFrostNationalPark.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "000B01:DLCworkshop01.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostNationalPark.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "00AB20:DLCCoast.esm"
+        }
+      ],
+      "Position": "25311.39, 44859.086, 1775.9579",
+      "Rotation": "0, 0, 3.7652404"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000847:SBS - PermaFrostNationalPark.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "000867:DLCworkshop02.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostNationalPark.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "00AB20:DLCCoast.esm"
+        }
+      ],
+      "Position": "24626.344, 44555.02, 1626.1254",
+      "Rotation": "0, 0, 2.2116299"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000848:SBS - PermaFrostNationalPark.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "000866:DLCworkshop02.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostNationalPark.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "00AB20:DLCCoast.esm"
+        }
+      ],
+      "Position": "24927.812, 44967.316, 1626.1254",
+      "Rotation": "0, 0, 8.475622"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000849:SBS - PermaFrostNationalPark.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "000D6D:DLCworkshop02.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostNationalPark.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "00AB20:DLCCoast.esm"
+        }
+      ],
+      "Position": "24779.396, 44760.23, 1626.1254",
+      "Rotation": "0, 0, -0.9299745"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "00084A:SBS - PermaFrostNationalPark.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "000859:DLCworkshop02.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostNationalPark.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "00AB20:DLCCoast.esm"
+        }
+      ],
+      "Position": "24708.785, 44499.195, 1880.4446",
+      "Rotation": "0, 0, -0.8950004"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "00084B:SBS - PermaFrostNationalPark.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "000859:DLCworkshop02.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostNationalPark.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "00AB20:DLCCoast.esm"
+        }
+      ],
+      "Position": "25029.05, 44898.66, 1880.4446",
+      "Rotation": "0, 0, -7.178191"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "00084C:SBS - PermaFrostNationalPark.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "00085A:DLCworkshop02.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostNationalPark.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "00AB20:DLCCoast.esm"
+        }
+      ],
+      "Position": "24918.852, 44658.895, 1880.4446",
+      "Rotation": "0, 0, -7.1781874"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "00084D:SBS - PermaFrostNationalPark.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "0E0B84:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostNationalPark.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "00AB20:DLCCoast.esm"
+        }
+      ],
+      "Position": "25038.951, 44808.695, 1896.4446",
+      "Rotation": "0, 0, -0.89499426"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "00084E:SBS - PermaFrostNationalPark.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "0E0B84:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostNationalPark.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "00AB20:DLCCoast.esm"
+        }
+      ],
+      "Position": "24718.686, 44409.23, 1896.4446",
+      "Rotation": "0, 0, -0.89499426"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "00084F:SBS - PermaFrostNationalPark.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "0E0B84:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostNationalPark.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "00AB20:DLCCoast.esm"
+        }
+      ],
+      "Position": "24958.885, 44708.83, 1896.4446",
+      "Rotation": "0, 0, -0.8949937"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000850:SBS - PermaFrostNationalPark.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "0E0B85:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostNationalPark.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "00AB20:DLCCoast.esm"
+        }
+      ],
+      "Position": "24878.818, 44608.96, 1896.4446",
+      "Rotation": "0, 0, -0.8950074"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000851:SBS - PermaFrostNationalPark.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "0E0B85:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostNationalPark.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "00AB20:DLCCoast.esm"
+        }
+      ],
+      "Position": "24798.752, 44509.098, 1896.4446",
+      "Rotation": "0, 0, -0.89499426"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000852:SBS - PermaFrostNationalPark.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "0E0B85:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostNationalPark.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "00AB20:DLCCoast.esm"
+        }
+      ],
+      "Position": "25119.018, 44908.562, 1896.4446",
+      "Rotation": "0, 0, -0.89499897"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000853:SBS - PermaFrostNationalPark.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "00086A:DLCworkshop02.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostNationalPark.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "00AB20:DLCCoast.esm"
+        }
+      ],
+      "Position": "24652.42, 44375.887, 1626.1254",
+      "Rotation": "0, 0, 6.924026"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000854:SBS - PermaFrostNationalPark.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "000870:DLCworkshop02.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostNationalPark.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "00AB20:DLCCoast.esm"
+        }
+      ],
+      "Position": "25106.408, 44996.83, 1626.1254",
+      "Rotation": "0, 0, -2.5199416"
+    }
+  ]
+}

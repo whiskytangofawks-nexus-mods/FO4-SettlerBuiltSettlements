@@ -1,0 +1,13 @@
+name = "PermaFrostLongfellowsCabin"
+# A bed inside Longfellow's own.
+drop = [135]
+# The logs, stumps and tree in the walls and the crops.
+hide = [
+    "012766:DLCCoast.esm",
+    "011D18:DLCCoast.esm",
+    "01279A:DLCCoast.esm",
+    "01279D:DLCCoast.esm",
+    "012765:DLCCoast.esm",
+    "01279C:DLCCoast.esm",
+    "01279E:DLCCoast.esm",
+]

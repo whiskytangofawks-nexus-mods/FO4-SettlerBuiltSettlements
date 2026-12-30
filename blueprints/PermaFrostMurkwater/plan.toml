@@ -1,0 +1,3 @@
+name = "PermaFrostMurkwater"
+# The sofa and dresser that the author moved, and two cinder blocks, all inside walls.
+hide = ["16D2D9:Fallout4.esm", "16D2DD:Fallout4.esm", "16D2BA:Fallout4.esm", "16D2B9:Fallout4.esm"]

@@ -3378,6 +3378,7 @@
       "MutagenObjectType": "PlacedObject",
       "FormKey": "1B8C5A:Fallout4.esm",
       "Base": "0E0BB0:Fallout4.esm",
+      "Lock": {},
       "LinkedReferences": [
         {
           "KeywordOrReference": "1C5EDD:Fallout4.esm",

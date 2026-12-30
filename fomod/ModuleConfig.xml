@@ -467,6 +467,130 @@
 								</dependencyType>
 							</typeDescriptor>
 						</plugin>
+						<plugin name="Perma Frost's Dalton Farm">
+							<description>Perma Frost's settlement plan for Dalton Farm, in Far Harbor. Needs DLCworkshop01.esm, DLCCoast.esm, DLCworkshop02.esm.</description>
+							<files>
+								<file source="SBS - PermaFrostDaltonFarm.esp" destination="SBS - PermaFrostDaltonFarm.esp"/>
+							</files>
+							<typeDescriptor>
+								<dependencyType>
+									<defaultType name="NotUsable"/>
+									<patterns>
+										<pattern>
+											<dependencies operator="And">
+												<fileDependency file="DLCworkshop01.esm" state="Active"/>
+												<fileDependency file="DLCCoast.esm" state="Active"/>
+												<fileDependency file="DLCworkshop02.esm" state="Active"/>
+											</dependencies>
+											<type name="Recommended"/>
+										</pattern>
+									</patterns>
+								</dependencyType>
+							</typeDescriptor>
+						</plugin>
+						<plugin name="Perma Frost's Echo Lake Lumber">
+							<description>Perma Frost's settlement plan for Echo Lake Lumber, in Far Harbor. Needs DLCworkshop01.esm, DLCCoast.esm.</description>
+							<files>
+								<file source="SBS - PermaFrostEchoLake.esp" destination="SBS - PermaFrostEchoLake.esp"/>
+							</files>
+							<typeDescriptor>
+								<dependencyType>
+									<defaultType name="NotUsable"/>
+									<patterns>
+										<pattern>
+											<dependencies operator="And">
+												<fileDependency file="DLCworkshop01.esm" state="Active"/>
+												<fileDependency file="DLCCoast.esm" state="Active"/>
+											</dependencies>
+											<type name="Recommended"/>
+										</pattern>
+									</patterns>
+								</dependencyType>
+							</typeDescriptor>
+						</plugin>
+						<plugin name="Perma Frost's Red Rocket Truck Stop">
+							<description>Perma Frost's settlement plan for the Red Rocket Truck Stop. Needs DLCworkshop01.esm, DLCCoast.esm.</description>
+							<files>
+								<file source="SBS - PermaFrostRedRocket.esp" destination="SBS - PermaFrostRedRocket.esp"/>
+							</files>
+							<typeDescriptor>
+								<dependencyType>
+									<defaultType name="NotUsable"/>
+									<patterns>
+										<pattern>
+											<dependencies operator="And">
+												<fileDependency file="DLCworkshop01.esm" state="Active"/>
+												<fileDependency file="DLCCoast.esm" state="Active"/>
+											</dependencies>
+											<type name="Recommended"/>
+										</pattern>
+									</patterns>
+								</dependencyType>
+							</typeDescriptor>
+						</plugin>
+						<plugin name="Perma Frost's National Park Visitor's Center">
+							<description>Perma Frost's settlement plan for the National Park Visitor's Center, in Far Harbor. Needs DLCworkshop01.esm, DLCCoast.esm, DLCworkshop02.esm.</description>
+							<files>
+								<file source="SBS - PermaFrostNationalPark.esp" destination="SBS - PermaFrostNationalPark.esp"/>
+							</files>
+							<typeDescriptor>
+								<dependencyType>
+									<defaultType name="NotUsable"/>
+									<patterns>
+										<pattern>
+											<dependencies operator="And">
+												<fileDependency file="DLCworkshop01.esm" state="Active"/>
+												<fileDependency file="DLCCoast.esm" state="Active"/>
+												<fileDependency file="DLCworkshop02.esm" state="Active"/>
+											</dependencies>
+											<type name="Recommended"/>
+										</pattern>
+									</patterns>
+								</dependencyType>
+							</typeDescriptor>
+						</plugin>
+						<plugin name="Perma Frost's Longfellow's Cabin">
+							<description>Perma Frost's settlement plan for Longfellow's Cabin, in Far Harbor. Needs DLCworkshop01.esm, DLCCoast.esm, DLCworkshop02.esm.</description>
+							<files>
+								<file source="SBS - PermaFrostLongfellowsCabin.esp" destination="SBS - PermaFrostLongfellowsCabin.esp"/>
+							</files>
+							<typeDescriptor>
+								<dependencyType>
+									<defaultType name="NotUsable"/>
+									<patterns>
+										<pattern>
+											<dependencies operator="And">
+												<fileDependency file="DLCworkshop01.esm" state="Active"/>
+												<fileDependency file="DLCCoast.esm" state="Active"/>
+												<fileDependency file="DLCworkshop02.esm" state="Active"/>
+											</dependencies>
+											<type name="Recommended"/>
+										</pattern>
+									</patterns>
+								</dependencyType>
+							</typeDescriptor>
+						</plugin>
+						<plugin name="Perma Frost's Murkwater Construction Site">
+							<description>Perma Frost's settlement plan for Murkwater Construction Site. Needs DLCworkshop01.esm, DLCCoast.esm, DLCworkshop02.esm.</description>
+							<files>
+								<file source="SBS - PermaFrostMurkwater.esp" destination="SBS - PermaFrostMurkwater.esp"/>
+							</files>
+							<typeDescriptor>
+								<dependencyType>
+									<defaultType name="NotUsable"/>
+									<patterns>
+										<pattern>
+											<dependencies operator="And">
+												<fileDependency file="DLCworkshop01.esm" state="Active"/>
+												<fileDependency file="DLCCoast.esm" state="Active"/>
+												<fileDependency file="DLCworkshop02.esm" state="Active"/>
+											</dependencies>
+											<type name="Recommended"/>
+										</pattern>
+									</patterns>
+								</dependencyType>
+							</typeDescriptor>
+						</plugin>
 					</plugins>
 				</group>
 			</optionalFileGroups>

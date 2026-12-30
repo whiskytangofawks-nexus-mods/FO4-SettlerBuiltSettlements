@@ -1,0 +1,3 @@
+name = "PermaFrostDaltonFarm"
+# The roof and walls of the collapsed shack, which block the way onto the deck.
+hide = ["038EE6:DLCCoast.esm", "038EE8:DLCCoast.esm", "038EE9:DLCCoast.esm"]

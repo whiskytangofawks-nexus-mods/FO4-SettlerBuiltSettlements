@@ -1,0 +1,6103 @@
+{
+  "FormKey": "00E307:Fallout4.esm",
+  "IsCompressed": true,
+  "MajorRecordFlagsRaw": 262144,
+  "VersionControl": 2760484,
+  "EditorID": "POIBryanB01",
+  "Version2": 13,
+  "Fallout4MajorRecordFlags": [
+    "Compressed"
+  ],
+  "Flags": [
+    "HasWater"
+  ],
+  "PreVisFilesTimestamp": 7972,
+  "InPreVisFileOf": "00E718:Fallout4.esm",
+  "PreCombinedFilesTimestamp": 7972,
+  "Grid": {
+    "Point": "1, -24",
+    "Flags": "-1654112256"
+  },
+  "MaxHeightData": {
+    "Offset": 512.0,
+    "HeightMap": [
+      [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        2,
+        2,
+        2,
+        2,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0
+      ],
+      [
+        7,
+        4,
+        6,
+        5,
+        3,
+        2,
+        2,
+        3,
+        2,
+        1,
+        6,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2,
+        2,
+        2,
+        1,
+        1,
+        1,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        9,
+        3,
+        3,
+        3,
+        2,
+        2,
+        9,
+        9,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2,
+        3,
+        3,
+        3,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        9,
+        3,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        1,
+        2,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        3,
+        3,
+        3,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        1,
+        9,
+        9,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        4,
+        4,
+        4,
+        3,
+        3,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        2,
+        2,
+        2,
+        1,
+        2,
+        2,
+        2,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        7,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        4,
+        4,
+        4,
+        4,
+        4,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        2,
+        2,
+        2,
+        3,
+        2,
+        2,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2,
+        7,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        4,
+        4,
+        4,
+        4,
+        3,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        2,
+        2,
+        2,
+        2,
+        1,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        3,
+        4,
+        4,
+        4,
+        4,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        2,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2,
+        2,
+        2,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        8,
+        3,
+        3,
+        4,
+        4,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        7,
+        9,
+        2,
+        2,
+        2,
+        2,
+        1,
+        2,
+        2,
+        8,
+        3,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0
+      ],
+      [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2,
+        1,
+        4,
+        1,
+        5,
+        2,
+        2,
+        2,
+        2,
+        2,
+        4,
+        3,
+        2,
+        2,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2,
+        2,
+        9,
+        2,
+        2,
+        2,
+        2,
+        2,
+        3,
+        4,
+        4,
+        3,
+        2,
+        2,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        1,
+        1,
+        2,
+        1,
+        1,
+        10,
+        2,
+        2,
+        6,
+        4,
+        8,
+        2,
+        3,
+        2,
+        2,
+        3,
+        4,
+        4,
+        4,
+        1,
+        1,
+        1,
+        2,
+        2,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        1,
+        1,
+        2,
+        6,
+        2,
+        11,
+        2,
+        1,
+        6,
+        4,
+        4,
+        2,
+        3,
+        3,
+        2,
+        2,
+        2,
+        2,
+        4,
+        2,
+        1,
+        1,
+        2,
+        2,
+        1,
+        0,
+        0,
+        5,
+        2,
+        2
+      ],
+      [
+        1,
+        1,
+        1,
+        1,
+        1,
+        4,
+        2,
+        1,
+        1,
+        1,
+        6,
+        7,
+        2,
+        2,
+        2,
+        3,
+        3,
+        2,
+        2,
+        3,
+        4,
+        2,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        1,
+        1,
+        1,
+        2,
+        2,
+        1,
+        1,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        3,
+        2,
+        2,
+        4,
+        4,
+        2,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        1,
+        1,
+        1,
+        2,
+        2,
+        1,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        3,
+        3,
+        4,
+        2,
+        2,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        3,
+        3,
+        2,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        1,
+        1,
+        1,
+        3,
+        3,
+        2,
+        2,
+        2,
+        2,
+        3,
+        2,
+        2,
+        2,
+        2,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        8,
+        1,
+        1,
+        1,
+        1,
+        3,
+        7,
+        2,
+        2,
+        2,
+        5,
+        8,
+        2,
+        2,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        6,
+        1,
+        1,
+        4,
+        4,
+        3,
+        8,
+        6,
+        7,
+        7,
+        4,
+        4,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        4,
+        1,
+        8,
+        7,
+        4,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        7,
+        6,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        6,
+        1,
+        1,
+        2,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        3,
+        7,
+        8,
+        6,
+        0,
+        0,
+        2,
+        9,
+        1,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        1,
+        5,
+        8,
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        6,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        2,
+        0,
+        0,
+        2,
+        2,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        1,
+        1,
+        8,
+        1,
+        0,
+        0,
+        0,
+        2,
+        8,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        3,
+        2,
+        0,
+        0,
+        0,
+        1,
+        5,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        6,
+        6,
+        0,
+        0,
+        4,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        0
+      ],
+      [
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        1,
+        0,
+        1,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        6,
+        6,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        7,
+        1,
+        1,
+        5,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        0,
+        0,
+        0,
+        5,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    ]
+  },
+  "WaterHeight": 3.4028235e+38,
+  "Regions": [
+    "23C94C:Fallout4.esm",
+    "10FC86:Fallout4.esm",
+    "10FC85:Fallout4.esm",
+    "049BE0:Fallout4.esm"
+  ],
+  "Location": "178E7A:Fallout4.esm",
+  "Water": "102D5B:Fallout4.esm",
+  "PhysicsReferences": [
+    "1218C1:Fallout4.esm",
+    "12BA38:Fallout4.esm",
+    "107469:Fallout4.esm",
+    "107BF9:Fallout4.esm",
+    "12BCC7:Fallout4.esm"
+  ],
+  "CombinedMeshes": [
+    28861806,
+    176306026,
+    425316049,
+    524771173,
+    662107564,
+    736777074,
+    850632099,
+    851700405,
+    883756055,
+    942779081,
+    1001525887,
+    1043282813,
+    1810518898,
+    1924373923,
+    2323789674,
+    2572799697,
+    2809591212,
+    2884260722,
+    2998115747,
+    3090262729,
+    4071857571
+  ],
+  "CombinedMeshReferences": [
+    {
+      "Reference": "16D269:Fallout4.esm",
+      "CombinedMesh": 2998115747
+    },
+    {
+      "Reference": "11BF2B:Fallout4.esm",
+      "CombinedMesh": 942779081
+    },
+    {
+      "Reference": "16D2A9:Fallout4.esm",
+      "CombinedMesh": 850632099
+    },
+    {
+      "Reference": "16D287:Fallout4.esm",
+      "CombinedMesh": 1924373923
+    },
+    {
+      "Reference": "16D247:Fallout4.esm",
+      "CombinedMesh": 850632099
+    },
+    {
+      "Reference": "12BA57:Fallout4.esm",
+      "CombinedMesh": 2809591212
+    },
+    {
+      "Reference": "16D2B0:Fallout4.esm",
+      "CombinedMesh": 850632099
+    },
+    {
+      "Reference": "16D270:Fallout4.esm",
+      "CombinedMesh": 4071857571
+    },
+    {
+      "Reference": "16D25E:Fallout4.esm",
+      "CombinedMesh": 850632099
+    },
+    {
+      "Reference": "121A24:Fallout4.esm",
+      "CombinedMesh": 942779081
+    },
+    {
+      "Reference": "16D29E:Fallout4.esm",
+      "CombinedMesh": 1924373923
+    },
+    {
+      "Reference": "16D2B5:Fallout4.esm",
+      "CombinedMesh": 1810518898
+    },
+    {
+      "Reference": "16D275:Fallout4.esm",
+      "CombinedMesh": 4071857571
+    },
+    {
+      "Reference": "16D29B:Fallout4.esm",
+      "CombinedMesh": 1924373923
+    },
+    {
+      "Reference": "121A21:Fallout4.esm",
+      "CombinedMesh": 942779081
+    },
+    {
+      "Reference": "16D26C:Fallout4.esm",
+      "CombinedMesh": 1924373923
+    },
+    {
+      "Reference": "16D2AC:Fallout4.esm",
+      "CombinedMesh": 883756055
+    },
+    {
+      "Reference": "16D282:Fallout4.esm",
+      "CombinedMesh": 850632099
+    },
+    {
+      "Reference": "12BA52:Fallout4.esm",
+      "CombinedMesh": 2809591212
+    },
+    {
+      "Reference": "16D242:Fallout4.esm",
+      "CombinedMesh": 850632099
+    },
+    {
+      "Reference": "16D27F:Fallout4.esm",
+      "CombinedMesh": 883756055
+    },
+    {
+      "Reference": "16D2BF:Fallout4.esm",
+      "CombinedMesh": 1924373923
+    },
+    {
+      "Reference": "16D2D4:Fallout4.esm",
+      "CombinedMesh": 176306026
+    },
+    {
+      "Reference": "16D251:Fallout4.esm",
+      "CombinedMesh": 850632099
+    },
+    {
+      "Reference": "16D2A6:Fallout4.esm",
+      "CombinedMesh": 1924373923
+    },
+    {
+      "Reference": "16D2CD:Fallout4.esm",
+      "CombinedMesh": 850632099
+    },
+    {
+      "Reference": "1216F3:Fallout4.esm",
+      "CombinedMesh": 942779081
+    },
+    {
+      "Reference": "16D248:Fallout4.esm",
+      "CombinedMesh": 850632099
+    },
+    {
+      "Reference": "16D288:Fallout4.esm",
+      "CombinedMesh": 176306026
+    },
+    {
+      "Reference": "16D2A3:Fallout4.esm",
+      "CombinedMesh": 1924373923
+    },
+    {
+      "Reference": "1216F6:Fallout4.esm",
+      "CombinedMesh": 524771173
+    },
+    {
+      "Reference": "16D27A:Fallout4.esm",
+      "CombinedMesh": 1924373923
+    },
+    {
+      "Reference": "12BC83:Fallout4.esm",
+      "CombinedMesh": 425316049
+    },
+    {
+      "Reference": "16D2D1:Fallout4.esm",
+      "CombinedMesh": 850632099
+    },
+    {
+      "Reference": "121921:Fallout4.esm",
+      "CombinedMesh": 425316049
+    },
+    {
+      "Reference": "16D23F:Fallout4.esm",
+      "CombinedMesh": 850632099
+    },
+    {
+      "Reference": "12191E:Fallout4.esm",
+      "CombinedMesh": 662107564
+    },
+    {
+      "Reference": "12BA55:Fallout4.esm",
+      "CombinedMesh": 2809591212
+    },
+    {
+      "Reference": "16D245:Fallout4.esm",
+      "CombinedMesh": 2998115747
+    },
+    {
+      "Reference": "16D26B:Fallout4.esm",
+      "CombinedMesh": 1924373923
+    },
+    {
+      "Reference": "16D2AB:Fallout4.esm",
+      "CombinedMesh": 883756055
+    },
+    {
+      "Reference": "16D2C0:Fallout4.esm",
+      "CombinedMesh": 1924373923
+    },
+    {
+      "Reference": "16D29C:Fallout4.esm",
+      "CombinedMesh": 850632099
+    },
+    {
+      "Reference": "16D2B2:Fallout4.esm",
+      "CombinedMesh": 736777074
+    },
+    {
+      "Reference": "16D272:Fallout4.esm",
+      "CombinedMesh": 4071857571
+    },
+    {
+      "Reference": "16D259:Fallout4.esm",
+      "CombinedMesh": 850632099
+    },
+    {
+      "Reference": "121A23:Fallout4.esm",
+      "CombinedMesh": 524771173
+    },
+    {
+      "Reference": "16D2DC:Fallout4.esm",
+      "CombinedMesh": 1924373923
+    },
+    {
+      "Reference": "16D2B7:Fallout4.esm",
+      "CombinedMesh": 4071857571
+    },
+    {
+      "Reference": "16D277:Fallout4.esm",
+      "CombinedMesh": 4071857571
+    },
+    {
+      "Reference": "16D280:Fallout4.esm",
+      "CombinedMesh": 736777074
+    },
+    {
+      "Reference": "16D240:Fallout4.esm",
+      "CombinedMesh": 850632099
+    },
+    {
+      "Reference": "12BA50:Fallout4.esm",
+      "CombinedMesh": 2572799697
+    },
+    {
+      "Reference": "1216BE:Fallout4.esm",
+      "CombinedMesh": 662107564
+    },
+    {
+      "Reference": "16D26E:Fallout4.esm",
+      "CombinedMesh": 850632099
+    },
+    {
+      "Reference": "11BF2C:Fallout4.esm",
+      "CombinedMesh": 942779081
+    },
+    {
+      "Reference": "16D2C5:Fallout4.esm",
+      "CombinedMesh": 883756055
+    },
+    {
+      "Reference": "16D2AE:Fallout4.esm",
+      "CombinedMesh": 176306026
+    },
+    {
+      "Reference": "16D253:Fallout4.esm",
+      "CombinedMesh": 850632099
+    },
+    {
+      "Reference": "16D27D:Fallout4.esm",
+      "CombinedMesh": 942779081
+    },
+    {
+      "Reference": "12BC84:Fallout4.esm",
+      "CombinedMesh": 425316049
+    },
+    {
+      "Reference": "16D2D6:Fallout4.esm",
+      "CombinedMesh": 850632099
+    },
+    {
+      "Reference": "16D2BD:Fallout4.esm",
+      "CombinedMesh": 850632099
+    },
+    {
+      "Reference": "16D2CF:Fallout4.esm",
+      "CombinedMesh": 850632099
+    },
+    {
+      "Reference": "16D2A4:Fallout4.esm",
+      "CombinedMesh": 850632099
+    },
+    {
+      "Reference": "16D264:Fallout4.esm",
+      "CombinedMesh": 850632099
+    },
+    {
+      "Reference": "1216F4:Fallout4.esm",
+      "CombinedMesh": 942779081
+    },
+    {
+      "Reference": "16D24F:Fallout4.esm",
+      "CombinedMesh": 850632099
+    },
+    {
+      "Reference": "121A5E:Fallout4.esm",
+      "CombinedMesh": 662107564
+    },
+    {
+      "Reference": "16D2A1:Fallout4.esm",
+      "CombinedMesh": 1924373923
+    },
+    {
+      "Reference": "16D261:Fallout4.esm",
+      "CombinedMesh": 2998115747
+    },
+    {
+      "Reference": "16D296:Fallout4.esm",
+      "CombinedMesh": 850632099
+    },
+    {
+      "Reference": "16D23D:Fallout4.esm",
+      "CombinedMesh": 850632099
+    },
+    {
+      "Reference": "12BC81:Fallout4.esm",
+      "CombinedMesh": 2572799697
+    },
+    {
+      "Reference": "16D278:Fallout4.esm",
+      "CombinedMesh": 850632099
+    },
+    {
+      "Reference": "121923:Fallout4.esm",
+      "CombinedMesh": 1043282813
+    },
+    {
+      "Reference": "16D2D3:Fallout4.esm",
+      "CombinedMesh": 850632099
+    },
+    {
+      "Reference": "16D262:Fallout4.esm",
+      "CombinedMesh": 850632099
+    },
+    {
+      "Reference": "16D2A2:Fallout4.esm",
+      "CombinedMesh": 850632099
+    },
+    {
+      "Reference": "121A5D:Fallout4.esm",
+      "CombinedMesh": 662107564
+    },
+    {
+      "Reference": "16D24C:Fallout4.esm",
+      "CombinedMesh": 1924373923
+    },
+    {
+      "Reference": "1216F7:Fallout4.esm",
+      "CombinedMesh": 524771173
+    },
+    {
+      "Reference": "16D2D0:Fallout4.esm",
+      "CombinedMesh": 176306026
+    },
+    {
+      "Reference": "121920:Fallout4.esm",
+      "CombinedMesh": 662107564
+    },
+    {
+      "Reference": "16D27B:Fallout4.esm",
+      "CombinedMesh": 850632099
+    },
+    {
+      "Reference": "16D255:Fallout4.esm",
+      "CombinedMesh": 850632099
+    },
+    {
+      "Reference": "16D23E:Fallout4.esm",
+      "CombinedMesh": 2998115747
+    },
+    {
+      "Reference": "16D295:Fallout4.esm",
+      "CombinedMesh": 850632099
+    },
+    {
+      "Reference": "16D2BE:Fallout4.esm",
+      "CombinedMesh": 850632099
+    },
+    {
+      "Reference": "16D2D5:Fallout4.esm",
+      "CombinedMesh": 850632099
+    },
+    {
+      "Reference": "16D27E:Fallout4.esm",
+      "CombinedMesh": 2572799697
+    },
+    {
+      "Reference": "121A2A:Fallout4.esm",
+      "CombinedMesh": 28861806
+    },
+    {
+      "Reference": "16D267:Fallout4.esm",
+      "CombinedMesh": 1924373923
+    },
+    {
+      "Reference": "16D2A7:Fallout4.esm",
+      "CombinedMesh": 850632099
+    },
+    {
+      "Reference": "121957:Fallout4.esm",
+      "CombinedMesh": 942779081
+    },
+    {
+      "Reference": "16D289:Fallout4.esm",
+      "CombinedMesh": 736777074
+    },
+    {
+      "Reference": "12BA59:Fallout4.esm",
+      "CombinedMesh": 2323789674
+    },
+    {
+      "Reference": "16D274:Fallout4.esm",
+      "CombinedMesh": 4071857571
+    },
+    {
+      "Reference": "16D2B4:Fallout4.esm",
+      "CombinedMesh": 425316049
+    },
+    {
+      "Reference": "16D29A:Fallout4.esm",
+      "CombinedMesh": 1924373923
+    },
+    {
+      "Reference": "16D25A:Fallout4.esm",
+      "CombinedMesh": 736777074
+    },
+    {
+      "Reference": "16D2AD:Fallout4.esm",
+      "CombinedMesh": 1924373923
+    },
+    {
+      "Reference": "16D26D:Fallout4.esm",
+      "CombinedMesh": 1924373923
+    },
+    {
+      "Reference": "12BA53:Fallout4.esm",
+      "CombinedMesh": 2809591212
+    },
+    {
+      "Reference": "16D243:Fallout4.esm",
+      "CombinedMesh": 850632099
+    },
+    {
+      "Reference": "16D2C3:Fallout4.esm",
+      "CombinedMesh": 883756055
+    },
+    {
+      "Reference": "16D2A8:Fallout4.esm",
+      "CombinedMesh": 850632099
+    },
+    {
+      "Reference": "16D268:Fallout4.esm",
+      "CombinedMesh": 2998115747
+    },
+    {
+      "Reference": "16D246:Fallout4.esm",
+      "CombinedMesh": 850632099
+    },
+    {
+      "Reference": "121A3C:Fallout4.esm",
+      "CombinedMesh": 851700405
+    },
+    {
+      "Reference": "12BC7F:Fallout4.esm",
+      "CombinedMesh": 2572799697
+    },
+    {
+      "Reference": "16D271:Fallout4.esm",
+      "CombinedMesh": 4071857571
+    },
+    {
+      "Reference": "16D2B1:Fallout4.esm",
+      "CombinedMesh": 736777074
+    },
+    {
+      "Reference": "121A25:Fallout4.esm",
+      "CombinedMesh": 28861806
+    },
+    {
+      "Reference": "16D29F:Fallout4.esm",
+      "CombinedMesh": 1924373923
+    },
+    {
+      "Reference": "16D25F:Fallout4.esm",
+      "CombinedMesh": 2998115747
+    },
+    {
+      "Reference": "12BA4F:Fallout4.esm",
+      "CombinedMesh": 2572799697
+    },
+    {
+      "Reference": "12BA5E:Fallout4.esm",
+      "CombinedMesh": 3090262729
+    },
+    {
+      "Reference": "16D260:Fallout4.esm",
+      "CombinedMesh": 850632099
+    },
+    {
+      "Reference": "16D2A0:Fallout4.esm",
+      "CombinedMesh": 850632099
+    },
+    {
+      "Reference": "16D23C:Fallout4.esm",
+      "CombinedMesh": 850632099
+    },
+    {
+      "Reference": "16D257:Fallout4.esm",
+      "CombinedMesh": 2998115747
+    },
+    {
+      "Reference": "16D297:Fallout4.esm",
+      "CombinedMesh": 4071857571
+    },
+    {
+      "Reference": "121A2D:Fallout4.esm",
+      "CombinedMesh": 1001525887
+    },
+    {
+      "Reference": "121922:Fallout4.esm",
+      "CombinedMesh": 1043282813
+    },
+    {
+      "Reference": "16D2D2:Fallout4.esm",
+      "CombinedMesh": 850632099
+    },
+    {
+      "Reference": "12BC80:Fallout4.esm",
+      "CombinedMesh": 2572799697
+    },
+    {
+      "Reference": "16D279:Fallout4.esm",
+      "CombinedMesh": 1924373923
+    },
+    {
+      "Reference": "16D252:Fallout4.esm",
+      "CombinedMesh": 850632099
+    },
+    {
+      "Reference": "16D2D7:Fallout4.esm",
+      "CombinedMesh": 850632099
+    },
+    {
+      "Reference": "16D2BC:Fallout4.esm",
+      "CombinedMesh": 850632099
+    },
+    {
+      "Reference": "16D27C:Fallout4.esm",
+      "CombinedMesh": 3090262729
+    },
+    {
+      "Reference": "12BC85:Fallout4.esm",
+      "CombinedMesh": 425316049
+    },
+    {
+      "Reference": "16D24B:Fallout4.esm",
+      "CombinedMesh": 2998115747
+    },
+    {
+      "Reference": "16D265:Fallout4.esm",
+      "CombinedMesh": 850632099
+    },
+    {
+      "Reference": "16D2CE:Fallout4.esm",
+      "CombinedMesh": 850632099
+    },
+    {
+      "Reference": "16D2A5:Fallout4.esm",
+      "CombinedMesh": 850632099
+    },
+    {
+      "Reference": "121A22:Fallout4.esm",
+      "CombinedMesh": 942779081
+    },
+    {
+      "Reference": "16D298:Fallout4.esm",
+      "CombinedMesh": 1924373923
+    },
+    {
+      "Reference": "16D276:Fallout4.esm",
+      "CombinedMesh": 4071857571
+    },
+    {
+      "Reference": "16D2B6:Fallout4.esm",
+      "CombinedMesh": 1924373923
+    },
+    {
+      "Reference": "16D241:Fallout4.esm",
+      "CombinedMesh": 850632099
+    },
+    {
+      "Reference": "12BA51:Fallout4.esm",
+      "CombinedMesh": 2809591212
+    },
+    {
+      "Reference": "16D281:Fallout4.esm",
+      "CombinedMesh": 850632099
+    },
+    {
+      "Reference": "16D2C4:Fallout4.esm",
+      "CombinedMesh": 883756055
+    },
+    {
+      "Reference": "16D2AF:Fallout4.esm",
+      "CombinedMesh": 850632099
+    },
+    {
+      "Reference": "16D26F:Fallout4.esm",
+      "CombinedMesh": 4071857571
+    },
+    {
+      "Reference": "12BA54:Fallout4.esm",
+      "CombinedMesh": 2809591212
+    },
+    {
+      "Reference": "12BA5D:Fallout4.esm",
+      "CombinedMesh": 2884260722
+    },
+    {
+      "Reference": "121A1F:Fallout4.esm",
+      "CombinedMesh": 1001525887
+    },
+    {
+      "Reference": "16D244:Fallout4.esm",
+      "CombinedMesh": 2998115747
+    },
+    {
+      "Reference": "12191C:Fallout4.esm",
+      "CombinedMesh": 662107564
+    },
+    {
+      "Reference": "12191F:Fallout4.esm",
+      "CombinedMesh": 662107564
+    },
+    {
+      "Reference": "121A1E:Fallout4.esm",
+      "CombinedMesh": 662107564
+    },
+    {
+      "Reference": "121925:Fallout4.esm",
+      "CombinedMesh": 662107564
+    },
+    {
+      "Reference": "1219DD:Fallout4.esm",
+      "CombinedMesh": 425316049
+    },
+    {
+      "Reference": "1219DC:Fallout4.esm",
+      "CombinedMesh": 425316049
+    },
+    {
+      "Reference": "16D2C1:Fallout4.esm",
+      "CombinedMesh": 850632099
+    },
+    {
+      "Reference": "1219DA:Fallout4.esm",
+      "CombinedMesh": 736777074
+    },
+    {
+      "Reference": "1219D9:Fallout4.esm",
+      "CombinedMesh": 736777074
+    },
+    {
+      "Reference": "16D26A:Fallout4.esm",
+      "CombinedMesh": 2998115747
+    },
+    {
+      "Reference": "1219F1:Fallout4.esm",
+      "CombinedMesh": 425316049
+    },
+    {
+      "Reference": "121956:Fallout4.esm",
+      "CombinedMesh": 942779081
+    },
+    {
+      "Reference": "16D29D:Fallout4.esm",
+      "CombinedMesh": 850632099
+    },
+    {
+      "Reference": "121955:Fallout4.esm",
+      "CombinedMesh": 176306026
+    },
+    {
+      "Reference": "121954:Fallout4.esm",
+      "CombinedMesh": 176306026
+    },
+    {
+      "Reference": "121930:Fallout4.esm",
+      "CombinedMesh": 850632099
+    },
+    {
+      "Reference": "12192D:Fallout4.esm",
+      "CombinedMesh": 425316049
+    },
+    {
+      "Reference": "12192C:Fallout4.esm",
+      "CombinedMesh": 425316049
+    },
+    {
+      "Reference": "12192B:Fallout4.esm",
+      "CombinedMesh": 425316049
+    },
+    {
+      "Reference": "12192A:Fallout4.esm",
+      "CombinedMesh": 425316049
+    },
+    {
+      "Reference": "121929:Fallout4.esm",
+      "CombinedMesh": 425316049
+    },
+    {
+      "Reference": "121927:Fallout4.esm",
+      "CombinedMesh": 1043282813
+    },
+    {
+      "Reference": "121926:Fallout4.esm",
+      "CombinedMesh": 662107564
+    },
+    {
+      "Reference": "16D273:Fallout4.esm",
+      "CombinedMesh": 4071857571
+    },
+    {
+      "Reference": "121924:Fallout4.esm",
+      "CombinedMesh": 662107564
+    },
+    {
+      "Reference": "16D2B3:Fallout4.esm",
+      "CombinedMesh": 736777074
+    },
+    {
+      "Reference": "12BA58:Fallout4.esm",
+      "CombinedMesh": 2809591212
+    },
+    {
+      "Reference": "16D2D8:Fallout4.esm",
+      "CombinedMesh": 176306026
+    }
+  ],
+  "MajorFlags": [
+    "0x40000"
+  ],
+  "Temporary": [
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000800:SBS - PermaFrostMurkwater.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "00003B:Fallout4.esm",
+      "Position": "5143.503, -95302.766, 624.7163"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000820:SBS - PermaFrostMurkwater.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "0E004B:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostMurkwater.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "16D28E:Fallout4.esm"
+        }
+      ],
+      "Position": "4188.97, -95781.31, 592.6969",
+      "Rotation": "0, 0, 2.9092202"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000826:SBS - PermaFrostMurkwater.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "0E004B:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostMurkwater.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "16D28E:Fallout4.esm"
+        }
+      ],
+      "Position": "5106.3535, -96042.04, 601.8661",
+      "Rotation": "0, 0, 6.6425576"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000827:SBS - PermaFrostMurkwater.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "0E004B:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostMurkwater.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "16D28E:Fallout4.esm"
+        }
+      ],
+      "Position": "5080.9146, -95942.42, 594.31",
+      "Rotation": "0, 0, 5.466171"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000828:SBS - PermaFrostMurkwater.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "0E004B:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostMurkwater.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "16D28E:Fallout4.esm"
+        }
+      ],
+      "Position": "5095.058, -96175.09, 598.2529",
+      "Rotation": "0, 0, 1.3725605"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000829:SBS - PermaFrostMurkwater.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "0E004B:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostMurkwater.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "16D28E:Fallout4.esm"
+        }
+      ],
+      "Position": "5061.8975, -96404.47, 597.5636",
+      "Rotation": "0, 0, 6.165569"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "00082A:SBS - PermaFrostMurkwater.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "0E004B:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostMurkwater.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "16D28E:Fallout4.esm"
+        }
+      ],
+      "Position": "5164.3267, -96386.55, 600.3813",
+      "Rotation": "0, 0, 4.807097"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "00082B:SBS - PermaFrostMurkwater.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "0E004B:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostMurkwater.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "16D28E:Fallout4.esm"
+        }
+      ],
+      "Position": "5310.335, -96355.11, 629.79596",
+      "Rotation": "0, 0, 3.1715474"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "00082C:SBS - PermaFrostMurkwater.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "18C56F:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostMurkwater.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "16D28E:Fallout4.esm"
+        }
+      ],
+      "Position": "5883.2856, -96338.07, 686.38947",
+      "Rotation": "0, 0, 4.1351924"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "00082D:SBS - PermaFrostMurkwater.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "0DB83B:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostMurkwater.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "16D28E:Fallout4.esm"
+        }
+      ],
+      "Position": "4571.644, -95280.48, 621.8839",
+      "Rotation": "0, 0, 3.4240878"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "00082E:SBS - PermaFrostMurkwater.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "0DB83B:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostMurkwater.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "16D28E:Fallout4.esm"
+        }
+      ],
+      "Position": "4626.2944, -95163.29, 625.22186",
+      "Rotation": "0, 0, 0.36624366"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "00082F:SBS - PermaFrostMurkwater.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "054578:DLCCoast.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostMurkwater.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "16D28E:Fallout4.esm"
+        }
+      ],
+      "Position": "5069.638, -95310.78, 873.99805",
+      "Rotation": "0, 0, 5.0089927"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000830:SBS - PermaFrostMurkwater.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "05458D:DLCCoast.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostMurkwater.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "16D28E:Fallout4.esm"
+        }
+      ],
+      "Position": "6094.2705, -96049.03, 917.7011",
+      "Rotation": "0, 0, 2.5467987"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000831:SBS - PermaFrostMurkwater.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "0E0B99:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostMurkwater.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "16D28E:Fallout4.esm"
+        }
+      ],
+      "Position": "4725.9956, -95588.91, 649.5154",
+      "Rotation": "0, 0, 1.8645594"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000832:SBS - PermaFrostMurkwater.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "0E0B87:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostMurkwater.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "16D28E:Fallout4.esm"
+        }
+      ],
+      "Position": "6025.4526, -95756.75, 691.86993",
+      "Rotation": "0, 0, 1.0111145"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000833:SBS - PermaFrostMurkwater.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "0E0B84:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostMurkwater.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "16D28E:Fallout4.esm"
+        }
+      ],
+      "Position": "5807.9253, -95909.99, 687.87",
+      "Rotation": "0, 0, 2.5484567"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000834:SBS - PermaFrostMurkwater.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "0E0BA4:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostMurkwater.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "16D28E:Fallout4.esm"
+        }
+      ],
+      "Position": "5743.169, -96175.555, 685.603",
+      "Rotation": "0, 0, 0.9637623"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000835:SBS - PermaFrostMurkwater.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "21060C:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostMurkwater.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "16D28E:Fallout4.esm"
+        }
+      ],
+      "Position": "6305.2046, -95960.68, 911.87",
+      "Rotation": "0, 0, -2.163953"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000836:SBS - PermaFrostMurkwater.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "0E0B85:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostMurkwater.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "16D28E:Fallout4.esm"
+        }
+      ],
+      "Position": "5595.6533, -96053.086, 687.87",
+      "Rotation": "0, 0, 0.9776631"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000837:SBS - PermaFrostMurkwater.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "VirtualMachineAdapter": {
+        "Scripts": [
+          {
+            "Name": "DefaultDisableHavokOnLoad"
+          }
+        ]
+      },
+      "Base": "000816:SettlerBuiltSettlements.esp",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostMurkwater.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "16D28E:Fallout4.esm"
+        }
+      ],
+      "Position": "4525.06, -94272.38, 618.0436",
+      "Rotation": "0, 0, 6.5325646"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000838:SBS - PermaFrostMurkwater.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "0E0BAB:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostMurkwater.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "16D28E:Fallout4.esm"
+        }
+      ],
+      "Position": "5772.005, -96008.266, 686.8719",
+      "Rotation": "0, 0, 4.166174"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000839:SBS - PermaFrostMurkwater.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "054597:DLCCoast.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostMurkwater.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "16D28E:Fallout4.esm"
+        }
+      ],
+      "Position": "5192.052, -95348.19, 617.99805",
+      "Rotation": "0, 0, -1.2742133"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "00083A:SBS - PermaFrostMurkwater.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "0E0B7F:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostMurkwater.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "16D28E:Fallout4.esm"
+        }
+      ],
+      "Position": "5701.7896, -95981.54, 687.87",
+      "Rotation": "0, 0, -6.876334"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "00083B:SBS - PermaFrostMurkwater.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "00085A:DLCworkshop02.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostMurkwater.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "16D28E:Fallout4.esm"
+        }
+      ],
+      "Position": "5843.6997, -95963.055, 895.87",
+      "Rotation": "0, 0, -2.1639428"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "00083C:SBS - PermaFrostMurkwater.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "002B79:DLCCoast.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostMurkwater.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "16D28E:Fallout4.esm"
+        }
+      ],
+      "Position": "6169.359, -95790.02, 690.9073",
+      "Rotation": "0, 0, 4.172839"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "00083D:SBS - PermaFrostMurkwater.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "027EB9:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostMurkwater.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "16D28E:Fallout4.esm"
+        }
+      ],
+      "Position": "6015.4316, -96140.13, 687.87006",
+      "Rotation": "0, 0, 1.1529411"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "00083E:SBS - PermaFrostMurkwater.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "0E0B86:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostMurkwater.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "16D28E:Fallout4.esm"
+        }
+      ],
+      "Position": "6269.4307, -95907.62, 911.87",
+      "Rotation": "0, 0, 2.5484555"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "00083F:SBS - PermaFrostMurkwater.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "0E0BA4:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostMurkwater.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "16D28E:Fallout4.esm"
+        }
+      ],
+      "Position": "5827.596, -96282.65, 687.87",
+      "Rotation": "0, 0, -0.5931682"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000840:SBS - PermaFrostMurkwater.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "0E0B99:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostMurkwater.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "16D28E:Fallout4.esm"
+        }
+      ],
+      "Position": "6275.272, -95821.9, 716.38416",
+      "Rotation": "0, 0, 2.5639048"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000841:SBS - PermaFrostMurkwater.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "00088A:DLCworkshop02.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostMurkwater.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "16D28E:Fallout4.esm"
+        }
+      ],
+      "Position": "4680.205, -95451.83, 636.588",
+      "Rotation": "0, 0, 1.8469273"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000842:SBS - PermaFrostMurkwater.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "000B01:DLCworkshop01.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostMurkwater.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "16D28E:Fallout4.esm"
+        }
+      ],
+      "Position": "5785.6416, -95794.8, 823.5254",
+      "Rotation": "0, 0, 2.4931722"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000843:SBS - PermaFrostMurkwater.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "01AC44:DLCCoast.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostMurkwater.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "16D28E:Fallout4.esm"
+        }
+      ],
+      "Position": "4702.42, -95627.234, 617.99805",
+      "Rotation": "0, 0, 4.6706867"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000844:SBS - PermaFrostMurkwater.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "21060C:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostMurkwater.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "16D28E:Fallout4.esm"
+        }
+      ],
+      "Position": "5774.529, -96318.414, 911.87",
+      "Rotation": "0, 0, 0.9776339"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000845:SBS - PermaFrostMurkwater.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "054596:DLCCoast.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostMurkwater.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "16D28E:Fallout4.esm"
+        }
+      ],
+      "Position": "5107.049, -95188.37, 617.99805",
+      "Rotation": "0, 0, -2.844998"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000846:SBS - PermaFrostMurkwater.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "VirtualMachineAdapter": {
+        "Scripts": [
+          {
+            "Name": "DefaultDisableHavokOnLoad"
+          }
+        ]
+      },
+      "Base": "000806:SettlerBuiltSettlements.esp",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostMurkwater.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "16D28E:Fallout4.esm"
+        }
+      ],
+      "Position": "6073.377, -96185.69, 689.3746",
+      "Rotation": "0, 0, 2.623456"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000847:SBS - PermaFrostMurkwater.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "VirtualMachineAdapter": {
+        "Scripts": [
+          {
+            "Name": "DefaultDisableHavokOnLoad"
+          }
+        ]
+      },
+      "Base": "000809:SettlerBuiltSettlements.esp",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostMurkwater.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "16D28E:Fallout4.esm"
+        }
+      ],
+      "Position": "6063.3125, -95863.62, 719.29694",
+      "Rotation": "0, 0, 0.49823168"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000848:SBS - PermaFrostMurkwater.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "23AE15:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostMurkwater.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "16D28E:Fallout4.esm"
+        }
+      ],
+      "Position": "4425.5273, -94374.37, 722.33856",
+      "Rotation": "0, 0, 6.5827045"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000849:SBS - PermaFrostMurkwater.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "000B01:DLCworkshop01.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostMurkwater.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "16D28E:Fallout4.esm"
+        }
+      ],
+      "Position": "4438.9473, -94322.93, 758.48346",
+      "Rotation": "0, 0, 4.9032283"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "00084A:SBS - PermaFrostMurkwater.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "VirtualMachineAdapter": {
+        "Scripts": [
+          {
+            "Name": "DefaultDisableHavokOnLoad"
+          }
+        ]
+      },
+      "Base": "00080A:SettlerBuiltSettlements.esp",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostMurkwater.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "16D28E:Fallout4.esm"
+        }
+      ],
+      "Position": "5733.079, -96288.14, 689.23645",
+      "Rotation": "0, 0, 4.143889"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "00084B:SBS - PermaFrostMurkwater.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "0711B5:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostMurkwater.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "16D28E:Fallout4.esm"
+        }
+      ],
+      "Position": "6264.955, -96017.875, 687.8825",
+      "Rotation": "0, 0, -0.6507266"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "00084C:SBS - PermaFrostMurkwater.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "000919:DLCworkshop01.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostMurkwater.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "16D28E:Fallout4.esm"
+        }
+      ],
+      "Position": "5837.529, -95822.08, 756.949",
+      "Rotation": "0, 0, 2.5508478"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "00084D:SBS - PermaFrostMurkwater.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "0E0B86:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostMurkwater.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "16D28E:Fallout4.esm"
+        }
+      ],
+      "Position": "5738.7534, -96265.35, 911.87",
+      "Rotation": "0, 0, 2.5484388"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "00084E:SBS - PermaFrostMurkwater.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "01F449:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostMurkwater.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "16D28E:Fallout4.esm"
+        }
+      ],
+      "Position": "6083.5957, -95893.64, 687.297",
+      "Rotation": "0, 0, -0.62337023"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "00084F:SBS - PermaFrostMurkwater.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "00088A:DLCworkshop02.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostMurkwater.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "16D28E:Fallout4.esm"
+        }
+      ],
+      "Position": "4726.238, -95562.52, 636.588",
+      "Rotation": "0, 0, 3.3919718"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000850:SBS - PermaFrostMurkwater.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "VirtualMachineAdapter": {
+        "Scripts": [
+          {
+            "Name": "DefaultDisableHavokOnLoad"
+          }
+        ]
+      },
+      "Base": "000806:SettlerBuiltSettlements.esp",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostMurkwater.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "16D28E:Fallout4.esm"
+        }
+      ],
+      "Position": "4483.7036, -94463.01, 618.0373",
+      "Rotation": "0, 0, 5.209489"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000851:SBS - PermaFrostMurkwater.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "027EB8:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostMurkwater.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "16D28E:Fallout4.esm"
+        }
+      ],
+      "Position": "5791.3887, -96220.82, 687.88074",
+      "Rotation": "0, 0, 2.5100634"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000852:SBS - PermaFrostMurkwater.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "18B995:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostMurkwater.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "16D28E:Fallout4.esm"
+        }
+      ],
+      "Position": "5827.596, -96282.65, 687.87",
+      "Rotation": "0, 0, 5.6900167"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000853:SBS - PermaFrostMurkwater.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "VirtualMachineAdapter": {
+        "Scripts": [
+          {
+            "Name": "DefaultDisableHavokOnLoad"
+          }
+        ]
+      },
+      "Base": "000918:DLCworkshop01.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostMurkwater.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "16D28E:Fallout4.esm"
+        }
+      ],
+      "Position": "6014.78, -95764.484, 683.17365",
+      "Rotation": "0, 0, 1.9243284"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000854:SBS - PermaFrostMurkwater.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "00161E:DLCCoast.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostMurkwater.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "16D28E:Fallout4.esm"
+        }
+      ],
+      "Position": "5595.9663, -96281.52, 862.98676",
+      "Rotation": "0, 0, -8.429424"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000855:SBS - PermaFrostMurkwater.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "054570:DLCCoast.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostMurkwater.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "16D28E:Fallout4.esm"
+        }
+      ],
+      "Position": "4750, -95480.8, 601.99805",
+      "Rotation": "0, 0, -2.8450205"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000856:SBS - PermaFrostMurkwater.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "054565:DLCCoast.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostMurkwater.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "16D28E:Fallout4.esm"
+        }
+      ],
+      "Position": "4957.4077, -95678.02, 873.99805",
+      "Rotation": "0, 0, -5.9865828"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000857:SBS - PermaFrostMurkwater.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "05458D:DLCCoast.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostMurkwater.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "16D28E:Fallout4.esm"
+        }
+      ],
+      "Position": "5950.823, -95837, 917.7011",
+      "Rotation": "0, 0, -6.877987"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000858:SBS - PermaFrostMurkwater.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "VirtualMachineAdapter": {
+        "Scripts": [
+          {
+            "Name": "DefaultDisableHavokOnLoad"
+          }
+        ]
+      },
+      "Base": "000918:DLCworkshop01.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostMurkwater.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "16D28E:Fallout4.esm"
+        }
+      ],
+      "Position": "5586.8154, -96062.516, 685.87",
+      "Rotation": "0, 0, 4.8594975"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000859:SBS - PermaFrostMurkwater.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "0E0B84:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostMurkwater.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "16D28E:Fallout4.esm"
+        }
+      ],
+      "Position": "5807.926, -95909.984, 911.87",
+      "Rotation": "0, 0, 0.97764826"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "00085A:SBS - PermaFrostMurkwater.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "23AE15:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostMurkwater.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "16D28E:Fallout4.esm"
+        }
+      ],
+      "Position": "5650.345, -96107.96, 818.1339",
+      "Rotation": "0, 0, 7.258591"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "00085B:SBS - PermaFrostMurkwater.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "0E0B99:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostMurkwater.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "16D28E:Fallout4.esm"
+        }
+      ],
+      "Position": "6132.9907, -95877.85, 709.0388",
+      "Rotation": "0, 0, 2.582075"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "00085C:SBS - PermaFrostMurkwater.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "00088A:DLCworkshop02.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostMurkwater.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "16D28E:Fallout4.esm"
+        }
+      ],
+      "Position": "4722.7925, -95580.92, 636.588",
+      "Rotation": "0, 0, 3.473122"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "00085D:SBS - PermaFrostMurkwater.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "VirtualMachineAdapter": {
+        "Scripts": [
+          {
+            "Name": "DefaultDisableHavokOnLoad"
+          }
+        ]
+      },
+      "Base": "000805:SettlerBuiltSettlements.esp",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostMurkwater.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "16D28E:Fallout4.esm"
+        }
+      ],
+      "Position": "5775.0317, -96080.34, 687.8726",
+      "Rotation": "0, 0, 5.9087667"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "00085E:SBS - PermaFrostMurkwater.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "0E0BB3:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostMurkwater.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "16D28E:Fallout4.esm"
+        }
+      ],
+      "Position": "5894.6914, -95775.79, 635.2033",
+      "Rotation": "0, 0, 4.1192517"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "00085F:SBS - PermaFrostMurkwater.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "002B7A:DLCCoast.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostMurkwater.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "16D28E:Fallout4.esm"
+        }
+      ],
+      "Position": "6239.1367, -95781.54, 688.6134",
+      "Rotation": "0, 0, -0.52861136"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000860:SBS - PermaFrostMurkwater.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "000B01:DLCworkshop01.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostMurkwater.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "16D28E:Fallout4.esm"
+        }
+      ],
+      "Position": "4712.4043, -94710.72, 768.64233",
+      "Rotation": "0, 0, 1.8673807"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000861:SBS - PermaFrostMurkwater.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "00085A:DLCworkshop02.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostMurkwater.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "16D28E:Fallout4.esm"
+        }
+      ],
+      "Position": "5949.835, -95891.51, 895.87",
+      "Rotation": "0, 0, 4.119238"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000862:SBS - PermaFrostMurkwater.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "000E81:DLCworkshop01.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostMurkwater.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "16D28E:Fallout4.esm"
+        }
+      ],
+      "Position": "6149.5903, -95766.31, 696.827",
+      "Rotation": "0, 0, 7.252294"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000863:SBS - PermaFrostMurkwater.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "0EA1B9:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostMurkwater.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "16D28E:Fallout4.esm"
+        }
+      ],
+      "Position": "5998.461, -96263.86, 689.19025",
+      "Rotation": "0, 0, 5.5569835"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000864:SBS - PermaFrostMurkwater.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "05457B:DLCCoast.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostMurkwater.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "16D28E:Fallout4.esm"
+        }
+      ],
+      "Position": "4824.817, -95235.95, 873.998",
+      "Rotation": "0, 0, 1.8674017"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000865:SBS - PermaFrostMurkwater.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "000B01:DLCworkshop01.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostMurkwater.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "16D28E:Fallout4.esm"
+        }
+      ],
+      "Position": "6140.6875, -96236.91, 812.2708",
+      "Rotation": "0, 0, 2.5457048"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000866:SBS - PermaFrostMurkwater.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "00091A:DLCworkshop01.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostMurkwater.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "16D28E:Fallout4.esm"
+        }
+      ],
+      "Position": "6203.089, -95811.68, 690.49677",
+      "Rotation": "0, 0, 0.5452491"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000867:SBS - PermaFrostMurkwater.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "00088A:DLCworkshop02.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostMurkwater.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "16D28E:Fallout4.esm"
+        }
+      ],
+      "Position": "4663.211, -95447.78, 636.588",
+      "Rotation": "0, 0, 1.8251579"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000868:SBS - PermaFrostMurkwater.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "0E0B85:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostMurkwater.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "16D28E:Fallout4.esm"
+        }
+      ],
+      "Position": "5701.7896, -95981.54, 687.87",
+      "Rotation": "0, 0, 2.5484483"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000869:SBS - PermaFrostMurkwater.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "0E0BA4:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostMurkwater.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "16D28E:Fallout4.esm"
+        }
+      ],
+      "Position": "6267.6772, -96022.09, 687.87",
+      "Rotation": "0, 0, -2.163954"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "00086A:SBS - PermaFrostMurkwater.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "000E81:DLCworkshop01.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostMurkwater.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "16D28E:Fallout4.esm"
+        }
+      ],
+      "Position": "4713.7886, -95507.305, 627.59314",
+      "Rotation": "0, 0, 2.7256906"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "00086B:SBS - PermaFrostMurkwater.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "02C59C:DLCCoast.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostMurkwater.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "16D28E:Fallout4.esm"
+        }
+      ],
+      "Position": "4545.7295, -95719.164, 590.10895",
+      "Rotation": "0, 0, 3.6694903"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "00086C:SBS - PermaFrostMurkwater.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "0E0BA4:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostMurkwater.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "16D28E:Fallout4.esm"
+        }
+      ],
+      "Position": "6039.8657, -96139.55, 687.87",
+      "Rotation": "0, 0, -0.5931625"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "00086D:SBS - PermaFrostMurkwater.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "0E0B98:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostMurkwater.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "16D28E:Fallout4.esm"
+        }
+      ],
+      "Position": "4645.9883, -95446.67, 649.5888",
+      "Rotation": "0, 0, 6.5546503"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "00086E:SBS - PermaFrostMurkwater.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "054594:DLCCoast.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostMurkwater.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "16D28E:Fallout4.esm"
+        }
+      ],
+      "Position": "5879.0986, -95730.984, 661.7011",
+      "Rotation": "0, 0, 2.5467765"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "00086F:SBS - PermaFrostMurkwater.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "054592:DLCCoast.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostMurkwater.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "16D28E:Fallout4.esm"
+        }
+      ],
+      "Position": "4702.406, -95198.56, 617.99805",
+      "Rotation": "0, 0, 1.8673886"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000870:SBS - PermaFrostMurkwater.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "00161D:DLCCoast.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostMurkwater.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "16D28E:Fallout4.esm"
+        }
+      ],
+      "Position": "5875.755, -95733.24, 947.0473",
+      "Rotation": "0, 0, -6.8780007"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000871:SBS - PermaFrostMurkwater.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "23AE15:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostMurkwater.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "16D28E:Fallout4.esm"
+        }
+      ],
+      "Position": "4386.643, -94501.586, 722.49585",
+      "Rotation": "0, 0, 6.5828624"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000872:SBS - PermaFrostMurkwater.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "21060C:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostMurkwater.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "16D28E:Fallout4.esm"
+        }
+      ],
+      "Position": "5969.506, -96264.16, 911.87",
+      "Rotation": "0, 0, -0.59316486"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000873:SBS - PermaFrostMurkwater.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "VirtualMachineAdapter": {
+        "Scripts": [
+          {
+            "Name": "DefaultDisableHavokOnLoad"
+          }
+        ]
+      },
+      "Base": "00080E:SettlerBuiltSettlements.esp",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostMurkwater.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "16D28E:Fallout4.esm"
+        }
+      ],
+      "Position": "4998.5283, -95200.984, 625.2764",
+      "Rotation": "0, 0, 0.3578731"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000874:SBS - PermaFrostMurkwater.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "0E0B84:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostMurkwater.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "16D28E:Fallout4.esm"
+        }
+      ],
+      "Position": "5810.304, -96371.48, 911.87",
+      "Rotation": "0, 0, -0.59315395"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000875:SBS - PermaFrostMurkwater.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "0E0B88:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostMurkwater.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "16D28E:Fallout4.esm"
+        }
+      ],
+      "Position": "5896.7676, -95927.28, 687.87",
+      "Rotation": "0, 0, 2.5484464"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000876:SBS - PermaFrostMurkwater.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "00085A:DLCworkshop02.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostMurkwater.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "16D28E:Fallout4.esm"
+        }
+      ],
+      "Position": "6003.8315, -95801.13, 901.7011",
+      "Rotation": "0, 0, -2.1656027"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000877:SBS - PermaFrostMurkwater.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "VirtualMachineAdapter": {
+        "Scripts": [
+          {
+            "Name": "DefaultDisableHavokOnLoad"
+          }
+        ]
+      },
+      "Base": "000816:SettlerBuiltSettlements.esp",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostMurkwater.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "16D28E:Fallout4.esm"
+        }
+      ],
+      "Position": "5674.69, -96019.27, 685.87",
+      "Rotation": "0, 0, 2.7868829"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000878:SBS - PermaFrostMurkwater.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "00091B:DLCworkshop01.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostMurkwater.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "16D28E:Fallout4.esm"
+        }
+      ],
+      "Position": "4637.987, -95292.92, 745.99805",
+      "Rotation": "0, 0, 2.454262"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000879:SBS - PermaFrostMurkwater.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "VirtualMachineAdapter": {
+        "Scripts": [
+          {
+            "Name": "DefaultDisableHavokOnLoad"
+          }
+        ]
+      },
+      "Base": "000806:SettlerBuiltSettlements.esp",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostMurkwater.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "16D28E:Fallout4.esm"
+        }
+      ],
+      "Position": "4678.8438, -94344.1, 618.0373",
+      "Rotation": "0, 0, 0.1971132"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "00087A:SBS - PermaFrostMurkwater.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "001515:DLCCoast.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostMurkwater.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "16D28E:Fallout4.esm"
+        }
+      ],
+      "Position": "6184.5264, -95725.49, 832.0015",
+      "Rotation": "0, 0, -6.8796563"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "00087B:SBS - PermaFrostMurkwater.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "05455E:DLCCoast.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostMurkwater.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "16D28E:Fallout4.esm"
+        }
+      ],
+      "Position": "5829.873, -95918.71, 661.7011",
+      "Rotation": "0, 0, 0.9760038"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "00087C:SBS - PermaFrostMurkwater.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "0E0B7F:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostMurkwater.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "16D28E:Fallout4.esm"
+        }
+      ],
+      "Position": "6020.1973, -95766.89, 687.87",
+      "Rotation": "0, 0, -0.5931409"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "00087D:SBS - PermaFrostMurkwater.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "000889:DLCworkshop02.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostMurkwater.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "16D28E:Fallout4.esm"
+        }
+      ],
+      "Position": "6181.8516, -95813.16, 758.6716",
+      "Rotation": "0, 0, 5.683097"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "00087E:SBS - PermaFrostMurkwater.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "000E81:DLCworkshop01.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostMurkwater.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "16D28E:Fallout4.esm"
+        }
+      ],
+      "Position": "6242.251, -95786.29, 696.1478",
+      "Rotation": "0, 0, 2.5634947"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "00087F:SBS - PermaFrostMurkwater.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "000E75:DLCworkshop01.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostMurkwater.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "16D28E:Fallout4.esm"
+        }
+      ],
+      "Position": "6185.3936, -95820.26, 705.9073",
+      "Rotation": "0, 0, 4.1292744"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000880:SBS - PermaFrostMurkwater.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "0E0B88:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostMurkwater.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "16D28E:Fallout4.esm"
+        }
+      ],
+      "Position": "6252.137, -95996.45, 911.87",
+      "Rotation": "0, 0, 2.5484467"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000881:SBS - PermaFrostMurkwater.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "054570:DLCCoast.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostMurkwater.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "16D28E:Fallout4.esm"
+        }
+      ],
+      "Position": "4994.824, -95555.61, 601.99805",
+      "Rotation": "0, 0, -2.8450153"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000882:SBS - PermaFrostMurkwater.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "0E0B87:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostMurkwater.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "16D28E:Fallout4.esm"
+        }
+      ],
+      "Position": "5807.9253, -95909.99, 911.87",
+      "Rotation": "0, 0, 2.548457"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000883:SBS - PermaFrostMurkwater.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "02C59C:DLCCoast.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostMurkwater.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "16D28E:Fallout4.esm"
+        }
+      ],
+      "Position": "4613.5923, -95741.95, 595.1093",
+      "Rotation": "0, 0, 3.1617124"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000884:SBS - PermaFrostMurkwater.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "18B995:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostMurkwater.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "16D28E:Fallout4.esm"
+        }
+      ],
+      "Position": "6252.1367, -95996.45, 687.87",
+      "Rotation": "0, 0, -6.8763347"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000885:SBS - PermaFrostMurkwater.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "054597:DLCCoast.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostMurkwater.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "16D28E:Fallout4.esm"
+        }
+      ],
+      "Position": "6056.8403, -95765.27, 661.7011",
+      "Rotation": "0, 0, 4.117574"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000886:SBS - PermaFrostMurkwater.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "054565:DLCCoast.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostMurkwater.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "16D28E:Fallout4.esm"
+        }
+      ],
+      "Position": "4862.227, -95113.55, 873.99805",
+      "Rotation": "0, 0, 3.4381952"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000887:SBS - PermaFrostMurkwater.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "0E0BA4:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostMurkwater.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "16D28E:Fallout4.esm"
+        }
+      ],
+      "Position": "6252.1367, -95996.45, 687.87",
+      "Rotation": "0, 0, -0.59315056"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000888:SBS - PermaFrostMurkwater.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "0EC530:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostMurkwater.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "16D28E:Fallout4.esm"
+        }
+      ],
+      "Position": "6039.866, -96139.55, 911.87",
+      "Rotation": "0, 0, 2.548435"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000889:SBS - PermaFrostMurkwater.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "02C59C:DLCCoast.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostMurkwater.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "16D28E:Fallout4.esm"
+        }
+      ],
+      "Position": "4677.0737, -95761.805, 595.6558",
+      "Rotation": "0, 0, 4.004883"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "00088A:SBS - PermaFrostMurkwater.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "0E0B88:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostMurkwater.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "16D28E:Fallout4.esm"
+        }
+      ],
+      "Position": "6039.8657, -96139.55, 687.87",
+      "Rotation": "0, 0, 5.690028"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "00088B:SBS - PermaFrostMurkwater.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "00091A:DLCworkshop01.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostMurkwater.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "16D28E:Fallout4.esm"
+        }
+      ],
+      "Position": "4671.6562, -95525.586, 626.177",
+      "Rotation": "0, 0, 2.104224"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "00088C:SBS - PermaFrostMurkwater.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "21060C:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostMurkwater.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "16D28E:Fallout4.esm"
+        }
+      ],
+      "Position": "6287.9116, -96049.516, 911.87",
+      "Rotation": "0, 0, -0.5931398"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "00088D:SBS - PermaFrostMurkwater.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "0E0B84:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostMurkwater.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "16D28E:Fallout4.esm"
+        }
+      ],
+      "Position": "5595.653, -96053.086, 687.87",
+      "Rotation": "0, 0, 2.5484595"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "00088E:SBS - PermaFrostMurkwater.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "054595:DLCCoast.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostMurkwater.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "16D28E:Fallout4.esm"
+        }
+      ],
+      "Position": "4862.2266, -95113.555, 617.99805",
+      "Rotation": "0, 0, 3.4381907"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "00088F:SBS - PermaFrostMurkwater.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "VirtualMachineAdapter": {
+        "Scripts": [
+          {
+            "Name": "DefaultDisableHavokOnLoad"
+          }
+        ]
+      },
+      "Base": "000918:DLCworkshop01.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostMurkwater.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "16D28E:Fallout4.esm"
+        }
+      ],
+      "Position": "5051.562, -95658.2, 618.3382",
+      "Rotation": "0, 0, 0.3249191"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000890:SBS - PermaFrostMurkwater.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "0E0B85:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostMurkwater.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "16D28E:Fallout4.esm"
+        }
+      ],
+      "Position": "5879.474, -96016.125, 911.87",
+      "Rotation": "0, 0, 0.97764826"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000891:SBS - PermaFrostMurkwater.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "054595:DLCCoast.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostMurkwater.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "16D28E:Fallout4.esm"
+        }
+      ],
+      "Position": "4957.416, -95678.02, 617.99805",
+      "Rotation": "0, 0, -5.98661"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000892:SBS - PermaFrostMurkwater.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "0E0B88:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostMurkwater.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "16D28E:Fallout4.esm"
+        }
+      ],
+      "Position": "5827.596, -96282.64, 911.87",
+      "Rotation": "0, 0, -0.5931615"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000893:SBS - PermaFrostMurkwater.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "05456E:DLCCoast.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostMurkwater.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "16D28E:Fallout4.esm"
+        }
+      ],
+      "Position": "4693.889, -95664.414, 601.99805",
+      "Rotation": "0, 0, 3.43817"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000894:SBS - PermaFrostMurkwater.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "05457C:DLCCoast.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostMurkwater.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "16D28E:Fallout4.esm"
+        }
+      ],
+      "Position": "4994.8174, -95555.61, 873.99805",
+      "Rotation": "0, 0, -1.2742034"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000895:SBS - PermaFrostMurkwater.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "054564:DLCCoast.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostMurkwater.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "16D28E:Fallout4.esm"
+        }
+      ],
+      "Position": "5107.049, -95188.37, 873.99805",
+      "Rotation": "0, 0, -2.8450012"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000896:SBS - PermaFrostMurkwater.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "000C6E:DLCworkshop01.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostMurkwater.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "16D28E:Fallout4.esm"
+        }
+      ],
+      "Position": "4687.635, -95513.74, 629.588",
+      "Rotation": "0, 0, 6.592072"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000897:SBS - PermaFrostMurkwater.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "054593:DLCCoast.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostMurkwater.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "16D28E:Fallout4.esm"
+        }
+      ],
+      "Position": "4627.5854, -95443.39, 617.99805",
+      "Rotation": "0, 0, 1.8673978"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000898:SBS - PermaFrostMurkwater.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "054564:DLCCoast.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostMurkwater.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "16D28E:Fallout4.esm"
+        }
+      ],
+      "Position": "4712.5854, -95603.22, 873.99805",
+      "Rotation": "0, 0, -5.9865637"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000899:SBS - PermaFrostMurkwater.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "00091A:DLCworkshop01.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostMurkwater.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "16D28E:Fallout4.esm"
+        }
+      ],
+      "Position": "6149.9194, -95807.18, 689.2606",
+      "Rotation": "0, 0, 0.11774145"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "00089A:SBS - PermaFrostMurkwater.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "05459A:DLCCoast.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostMurkwater.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "16D28E:Fallout4.esm"
+        }
+      ],
+      "Position": "5117.236, -95593.016, 617.99805",
+      "Rotation": "0, 0, -1.2742194"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "00089B:SBS - PermaFrostMurkwater.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "0E0BA4:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostMurkwater.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "16D28E:Fallout4.esm"
+        }
+      ],
+      "Position": "5844.6294, -96313.234, 687.87",
+      "Rotation": "0, 0, 0.9776312"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "00089C:SBS - PermaFrostMurkwater.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "0E0BA4:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostMurkwater.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "16D28E:Fallout4.esm"
+        }
+      ],
+      "Position": "6170.7866, -95884.54, 681.40765",
+      "Rotation": "0, 0, 4.135428"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "00089D:SBS - PermaFrostMurkwater.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "0E0B7F:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostMurkwater.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "16D28E:Fallout4.esm"
+        }
+      ],
+      "Position": "5595.6533, -96053.086, 687.87",
+      "Rotation": "0, 0, -3.7347307"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "00089E:SBS - PermaFrostMurkwater.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "VirtualMachineAdapter": {
+        "Scripts": [
+          {
+            "Name": "DefaultDisableHavokOnLoad"
+          }
+        ]
+      },
+      "Base": "000806:SettlerBuiltSettlements.esp",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostMurkwater.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "16D28E:Fallout4.esm"
+        }
+      ],
+      "Position": "5888.1626, -96322.56, 689.8144",
+      "Rotation": "0, 0, 2.4762485"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "00089F:SBS - PermaFrostMurkwater.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "05457B:DLCCoast.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostMurkwater.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "16D28E:Fallout4.esm"
+        }
+      ],
+      "Position": "4749.9956, -95480.78, 873.998",
+      "Rotation": "0, 0, -4.415794"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0008A0:SBS - PermaFrostMurkwater.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "VirtualMachineAdapter": {
+        "Scripts": [
+          {
+            "Name": "DefaultDisableHavokOnLoad"
+          }
+        ]
+      },
+      "Base": "00080E:SettlerBuiltSettlements.esp",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostMurkwater.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "16D28E:Fallout4.esm"
+        }
+      ],
+      "Position": "4410.576, -94655.89, 617.97424",
+      "Rotation": "0, 0, 3.6326652"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0008A1:SBS - PermaFrostMurkwater.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "VirtualMachineAdapter": {
+        "Scripts": [
+          {
+            "Name": "DefaultDisableHavokOnLoad"
+          }
+        ]
+      },
+      "Base": "000918:DLCworkshop01.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostMurkwater.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "16D28E:Fallout4.esm"
+        }
+      ],
+      "Position": "4868.511, -94381.516, 617.9743",
+      "Rotation": "0, 0, 4.639015"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0008A2:SBS - PermaFrostMurkwater.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "0E0B85:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostMurkwater.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "16D28E:Fallout4.esm"
+        }
+      ],
+      "Position": "5844.8877, -96193.805, 911.87",
+      "Rotation": "0, 0, 2.5484426"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0008A3:SBS - PermaFrostMurkwater.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "000E81:DLCworkshop01.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostMurkwater.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "16D28E:Fallout4.esm"
+        }
+      ],
+      "Position": "6129.5894, -95857.07, 696.40735",
+      "Rotation": "0, 0, -0.5831136"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0008A4:SBS - PermaFrostMurkwater.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "097609:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostMurkwater.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "16D28E:Fallout4.esm"
+        }
+      ],
+      "Position": "4708.7207, -95503.555, 819.4078",
+      "Rotation": "0, 0, 4.344115"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0008A5:SBS - PermaFrostMurkwater.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "05456F:DLCCoast.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostMurkwater.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "16D28E:Fallout4.esm"
+        }
+      ],
+      "Position": "4938.7134, -95739.23, 601.99805",
+      "Rotation": "0, 0, 0.2965674"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0008A6:SBS - PermaFrostMurkwater.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "0E0BAA:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostMurkwater.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "16D28E:Fallout4.esm"
+        }
+      ],
+      "Position": "5851.8613, -96113.15, 686.8764",
+      "Rotation": "0, 0, 4.119564"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0008A7:SBS - PermaFrostMurkwater.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "054599:DLCCoast.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostMurkwater.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "16D28E:Fallout4.esm"
+        }
+      ],
+      "Position": "4712.5854, -95603.22, 617.99805",
+      "Rotation": "0, 0, 6.579798"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0008A8:SBS - PermaFrostMurkwater.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "001511:DLCCoast.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostMurkwater.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "16D28E:Fallout4.esm"
+        }
+      ],
+      "Position": "5648.35, -96082.94, 830.53467",
+      "Rotation": "0, 0, -6.822135"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0008A9:SBS - PermaFrostMurkwater.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "0A46FB:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostMurkwater.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "16D28E:Fallout4.esm"
+        }
+      ],
+      "Position": "5785.494, -94501.375, 472.6058",
+      "Rotation": "0, 0, -1.9941921"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0008AA:SBS - PermaFrostMurkwater.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "000B01:DLCworkshop01.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostMurkwater.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "16D28E:Fallout4.esm"
+        }
+      ],
+      "Position": "5624.79, -96198.84, 801.5351",
+      "Rotation": "0, 0, 4.11645"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0008AB:SBS - PermaFrostMurkwater.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "01F74E:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostMurkwater.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "16D28E:Fallout4.esm"
+        }
+      ],
+      "Position": "4732.6025, -94629.83, 617.99817",
+      "Rotation": "0, 0, 4.750847"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0008AC:SBS - PermaFrostMurkwater.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "VirtualMachineAdapter": {
+        "Scripts": [
+          {
+            "Name": "DefaultDisableHavokOnLoad"
+          }
+        ]
+      },
+      "Base": "0330FF:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostMurkwater.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "16D28E:Fallout4.esm"
+        }
+      ],
+      "Position": "6226.5244, -95810.28, 774.64905",
+      "Rotation": "0, 0, 5.906963"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0008AD:SBS - PermaFrostMurkwater.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "VirtualMachineAdapter": {
+        "Scripts": [
+          {
+            "Name": "DefaultDisableHavokOnLoad"
+          }
+        ]
+      },
+      "Base": "000806:SettlerBuiltSettlements.esp",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostMurkwater.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "16D28E:Fallout4.esm"
+        }
+      ],
+      "Position": "4610.9307, -94677.62, 618.0373",
+      "Rotation": "0, 0, 3.3749287"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0008AE:SBS - PermaFrostMurkwater.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "06F9DC:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostMurkwater.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "16D28E:Fallout4.esm"
+        }
+      ],
+      "Position": "4766.75, -95569.06, 617.99805",
+      "Rotation": "0, 0, 6.4903817"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0008AF:SBS - PermaFrostMurkwater.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "01AC44:DLCCoast.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostMurkwater.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "16D28E:Fallout4.esm"
+        }
+      ],
+      "Position": "6106.924, -95921.36, 719.29694",
+      "Rotation": "0, 0, 4.1315575"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0008B0:SBS - PermaFrostMurkwater.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "VirtualMachineAdapter": {
+        "Scripts": [
+          {
+            "Name": "DefaultDisableHavokOnLoad"
+          }
+        ]
+      },
+      "Base": "000809:SettlerBuiltSettlements.esp",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostMurkwater.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "16D28E:Fallout4.esm"
+        }
+      ],
+      "Position": "4410.449, -94659.625, 654.64703",
+      "Rotation": "0, 0, -2.3859723"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0008B1:SBS - PermaFrostMurkwater.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "VirtualMachineAdapter": {
+        "Scripts": [
+          {
+            "Name": "DefaultDisableHavokOnLoad"
+          }
+        ]
+      },
+      "Base": "000806:SettlerBuiltSettlements.esp",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostMurkwater.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "16D28E:Fallout4.esm"
+        }
+      ],
+      "Position": "5712.053, -96137.33, 687.873",
+      "Rotation": "0, 0, 5.646264"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0008B2:SBS - PermaFrostMurkwater.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "1A6E37:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostMurkwater.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "16D28E:Fallout4.esm"
+        }
+      ],
+      "Position": "6181.784, -96110.14, 687.881",
+      "Rotation": "0, 0, -0.56718636"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0008B3:SBS - PermaFrostMurkwater.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "000B01:DLCworkshop01.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostMurkwater.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "16D28E:Fallout4.esm"
+        }
+      ],
+      "Position": "4364.1177, -94560.42, 757.4153",
+      "Rotation": "0, 0, -1.1497064"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0008B4:SBS - PermaFrostMurkwater.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "00094C:DLCworkshop01.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostMurkwater.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "16D28E:Fallout4.esm"
+        }
+      ],
+      "Position": "5820.512, -95770.016, 813.20544",
+      "Rotation": "0, 0, 2.546131"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0008B5:SBS - PermaFrostMurkwater.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "000956:DLCworkshop01.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostMurkwater.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "16D28E:Fallout4.esm"
+        }
+      ],
+      "Position": "5815.578, -95773.36, 820.8374",
+      "Rotation": "0, 0, 2.5463245"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0008B6:SBS - PermaFrostMurkwater.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "00094D:DLCworkshop01.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostMurkwater.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "16D28E:Fallout4.esm"
+        }
+      ],
+      "Position": "5815.672, -95773.29, 813.2079",
+      "Rotation": "0, 0, 2.5470436"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0008B7:SBS - PermaFrostMurkwater.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "00095E:DLCworkshop01.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostMurkwater.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "16D28E:Fallout4.esm"
+        }
+      ],
+      "Position": "5811.0815, -95776.39, 820.9212",
+      "Rotation": "0, 0, 2.5458844"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0008B8:SBS - PermaFrostMurkwater.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "00095E:DLCworkshop01.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostMurkwater.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "16D28E:Fallout4.esm"
+        }
+      ],
+      "Position": "5825.6025, -95766.58, 821.4798",
+      "Rotation": "0, 0, 2.5476627"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0008B9:SBS - PermaFrostMurkwater.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "00095F:DLCworkshop01.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostMurkwater.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "16D28E:Fallout4.esm"
+        }
+      ],
+      "Position": "5820.685, -95769.9, 821.1961",
+      "Rotation": "0, 0, 2.5466537"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0008BA:SBS - PermaFrostMurkwater.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "22C663:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostMurkwater.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "16D28E:Fallout4.esm"
+        }
+      ],
+      "Position": "4644.6187, -94511.695, 617.99805",
+      "Rotation": "0, 0, -1.2742171"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0008BB:SBS - PermaFrostMurkwater.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "000856:DLCworkshop02.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostMurkwater.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "16D28E:Fallout4.esm"
+        }
+      ],
+      "Position": "4528.975, -95547.1, 601.99805",
+      "Rotation": "0, 0, -4.415817"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0008BC:SBS - PermaFrostMurkwater.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "000864:DLCworkshop02.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostMurkwater.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "16D28E:Fallout4.esm"
+        }
+      ],
+      "Position": "4585.0854, -95363.484, 617.99805",
+      "Rotation": "0, 0, -1.2742354"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0008BD:SBS - PermaFrostMurkwater.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "000864:DLCworkshop02.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostMurkwater.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "16D28E:Fallout4.esm"
+        }
+      ],
+      "Position": "4697.3057, -94996.25, 617.99805",
+      "Rotation": "0, 0, 1.8673686"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0008BE:SBS - PermaFrostMurkwater.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "000856:DLCworkshop02.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostMurkwater.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "16D28E:Fallout4.esm"
+        }
+      ],
+      "Position": "4641.1953, -95179.87, 729.99805",
+      "Rotation": "0, 0, 1.8673681"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0008BF:SBS - PermaFrostMurkwater.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "000856:DLCworkshop02.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostMurkwater.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "16D28E:Fallout4.esm"
+        }
+      ],
+      "Position": "4753.4185, -94812.63, 601.99805",
+      "Rotation": "0, 0, 8.150564"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0008C0:SBS - PermaFrostMurkwater.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "0E0B9E:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostMurkwater.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "16D28E:Fallout4.esm"
+        }
+      ],
+      "Position": "4607.2104, -94634.11, 617.99805",
+      "Rotation": "0, 0, 0.2965717"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0008C1:SBS - PermaFrostMurkwater.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "000C38:DLCworkshop02.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostMurkwater.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "16D28E:Fallout4.esm"
+        }
+      ],
+      "Position": "4945.5547, -94402.89, 489.99808",
+      "Rotation": "0, 0, 1.8673505"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0008C2:SBS - PermaFrostMurkwater.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "000C38:DLCworkshop02.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostMurkwater.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "16D28E:Fallout4.esm"
+        }
+      ],
+      "Position": "4865.646, -94445.39, 489.99805",
+      "Rotation": "0, 0, 3.4381382"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0008C3:SBS - PermaFrostMurkwater.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "000C38:DLCworkshop02.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostMurkwater.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "16D28E:Fallout4.esm"
+        }
+      ],
+      "Position": "4780.6396, -94285.58, 489.99808",
+      "Rotation": "0, 0, 0.2965736"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0008C4:SBS - PermaFrostMurkwater.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "000C38:DLCworkshop02.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostMurkwater.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "16D28E:Fallout4.esm"
+        }
+      ],
+      "Position": "4903.052, -94322.984, 489.99808",
+      "Rotation": "0, 0, 0.29655883"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0008C5:SBS - PermaFrostMurkwater.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "000C38:DLCworkshop02.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostMurkwater.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "16D28E:Fallout4.esm"
+        }
+      ],
+      "Position": "4658.2275, -94248.17, 489.99808",
+      "Rotation": "0, 0, 0.2965784"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0008C6:SBS - PermaFrostMurkwater.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "000C38:DLCworkshop02.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostMurkwater.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "16D28E:Fallout4.esm"
+        }
+      ],
+      "Position": "4455.9062, -94253.266, 489.99808",
+      "Rotation": "0, 0, -1.2742378"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0008C7:SBS - PermaFrostMurkwater.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "000C38:DLCworkshop02.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostMurkwater.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "16D28E:Fallout4.esm"
+        }
+      ],
+      "Position": "4535.815, -94210.766, 489.99805",
+      "Rotation": "0, 0, 0.29656884"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0008C8:SBS - PermaFrostMurkwater.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "000C38:DLCworkshop02.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostMurkwater.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "16D28E:Fallout4.esm"
+        }
+      ],
+      "Position": "4418.4985, -94375.68, 489.99808",
+      "Rotation": "0, 0, -1.274227"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0008C9:SBS - PermaFrostMurkwater.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "000C38:DLCworkshop02.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostMurkwater.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "16D28E:Fallout4.esm"
+        }
+      ],
+      "Position": "4381.092, -94498.086, 489.99808",
+      "Rotation": "0, 0, -1.2742174"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0008CA:SBS - PermaFrostMurkwater.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "000C38:DLCworkshop02.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostMurkwater.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "16D28E:Fallout4.esm"
+        }
+      ],
+      "Position": "4343.685, -94620.5, 489.99802",
+      "Rotation": "0, 0, -1.2742383"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0008CB:SBS - PermaFrostMurkwater.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "0E0BAE:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostMurkwater.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "16D28E:Fallout4.esm"
+        }
+      ],
+      "Position": "4484.798, -94596.7, 617.99805",
+      "Rotation": "0, 0, -4.4158235"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0008CC:SBS - PermaFrostMurkwater.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "0E0BA2:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostMurkwater.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "16D28E:Fallout4.esm"
+        }
+      ],
+      "Position": "4522.207, -94474.29, 617.99805",
+      "Rotation": "0, 0, 1.8673855"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0008CD:SBS - PermaFrostMurkwater.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "0E0BAB:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostMurkwater.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "16D28E:Fallout4.esm"
+        }
+      ],
+      "Position": "4559.616, -94351.875, 617.99805",
+      "Rotation": "0, 0, 3.4381893"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0008CE:SBS - PermaFrostMurkwater.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "0E0B9D:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostMurkwater.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "16D28E:Fallout4.esm"
+        }
+      ],
+      "Position": "4682.028, -94389.29, 617.99805",
+      "Rotation": "0, 0, -2.845002"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0008CF:SBS - PermaFrostMurkwater.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "0E0BAA:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostMurkwater.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "16D28E:Fallout4.esm"
+        }
+      ],
+      "Position": "4804.439, -94426.695, 617.99805",
+      "Rotation": "0, 0, 5.0089784"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0008D0:SBS - PermaFrostMurkwater.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "0E0BB7:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostMurkwater.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "16D28E:Fallout4.esm"
+        }
+      ],
+      "Position": "4644.618, -94511.695, 617.99805",
+      "Rotation": "0, 0, -1.2742281"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0008D1:SBS - PermaFrostMurkwater.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "000856:DLCworkshop02.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostMurkwater.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "16D28E:Fallout4.esm"
+        }
+      ],
+      "Position": "4828.2334, -94567.805, 601.99805",
+      "Rotation": "0, 0, 5.0089602"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0008D2:SBS - PermaFrostMurkwater.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "0E0BB3:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostMurkwater.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "16D28E:Fallout4.esm"
+        }
+      ],
+      "Position": "4870.3193, -94647.586, 575.33136",
+      "Rotation": "0, 0, 6.579759"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0008D3:SBS - PermaFrostMurkwater.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "0E0BB3:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostMurkwater.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "16D28E:Fallout4.esm"
+        }
+      ],
+      "Position": "4907.7266, -94525.18, 575.33136",
+      "Rotation": "0, 0, 0.29656455"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0008D4:SBS - PermaFrostMurkwater.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "0E0B98:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostMurkwater.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "16D28E:Fallout4.esm"
+        }
+      ],
+      "Position": "4804.439, -94426.69, 617.99805",
+      "Rotation": "0, 0, -1.2741997"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0008D5:SBS - PermaFrostMurkwater.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "0E0B84:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostMurkwater.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "16D28E:Fallout4.esm"
+        }
+      ],
+      "Position": "4879.24, -94383.6, 634.6095",
+      "Rotation": "0, 0, 5.001247"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0008D6:SBS - PermaFrostMurkwater.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "0E0B85:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostMurkwater.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "16D28E:Fallout4.esm"
+        }
+      ],
+      "Position": "4879.525, -94393.24, 631.43555",
+      "Rotation": "0, 0, 3.409965"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0008D7:SBS - PermaFrostMurkwater.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "0E0B99:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostMurkwater.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "16D28E:Fallout4.esm"
+        }
+      ],
+      "Position": "4729.621, -94671.516, 617.99805",
+      "Rotation": "0, 0, 0.29656026"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0008D8:SBS - PermaFrostMurkwater.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "0E0B87:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostMurkwater.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "16D28E:Fallout4.esm"
+        }
+      ],
+      "Position": "4371.4253, -94760.766, 631.97424",
+      "Rotation": "0, 0, 3.405256"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0008D9:SBS - PermaFrostMurkwater.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "05457F:DLCCoast.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostMurkwater.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "16D28E:Fallout4.esm"
+        }
+      ],
+      "Position": "4636.9507, -94509.375, 824.0038",
+      "Rotation": "0, 0, 1.8571563"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0008DA:SBS - PermaFrostMurkwater.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "0E0B87:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostMurkwater.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "16D28E:Fallout4.esm"
+        }
+      ],
+      "Position": "6128.709, -96156.836, 911.87",
+      "Rotation": "0, 0, 5.6900344"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0008DB:SBS - PermaFrostMurkwater.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "027EB8:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostMurkwater.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "16D28E:Fallout4.esm"
+        }
+      ],
+      "Position": "4635.287, -94479.445, 617.99817",
+      "Rotation": "0, 0, 3.4328566"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0008DC:SBS - PermaFrostMurkwater.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "0009A4:DLCworkshop01.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostMurkwater.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "16D28E:Fallout4.esm"
+        }
+      ],
+      "Position": "4714.987, -94734.49, 761.1603",
+      "Rotation": "0, 0, 14.433728"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0008DD:SBS - PermaFrostMurkwater.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "249EA7:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostMurkwater.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "16D28E:Fallout4.esm"
+        }
+      ],
+      "Position": "5863.9, -95727.41, 872.4281",
+      "Rotation": "0, 0, 2.5093439"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0008DE:SBS - PermaFrostMurkwater.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "1A6E37:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostMurkwater.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "16D28E:Fallout4.esm"
+        }
+      ],
+      "Position": "5066.933, -95220.484, 623.34235",
+      "Rotation": "0, 0, 3.5630152"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0008DF:SBS - PermaFrostMurkwater.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "18C56F:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostMurkwater.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "16D28E:Fallout4.esm"
+        }
+      ],
+      "Position": "4592.613, -94682.21, 618.0373",
+      "Rotation": "0, 0, 5.018931"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0008E0:SBS - PermaFrostMurkwater.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "18C56F:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostMurkwater.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "16D28E:Fallout4.esm"
+        }
+      ],
+      "Position": "4463.384, -94470.836, 618.0373",
+      "Rotation": "0, 0, 6.5765643"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0008E1:SBS - PermaFrostMurkwater.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "18C56F:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostMurkwater.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "16D28E:Fallout4.esm"
+        }
+      ],
+      "Position": "4687.8687, -94337.945, 618.0373",
+      "Rotation": "0, 0, 1.8332008"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0008E2:SBS - PermaFrostMurkwater.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "18C56F:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostMurkwater.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "16D28E:Fallout4.esm"
+        }
+      ],
+      "Position": "5697.11, -96130.266, 687.8705",
+      "Rotation": "0, 0, 4.134922"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0008E3:SBS - PermaFrostMurkwater.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "18C56F:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostMurkwater.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "16D28E:Fallout4.esm"
+        }
+      ],
+      "Position": "6105.309, -96189.125, 688.43146",
+      "Rotation": "0, 0, 0.991034"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "16D2D9:Fallout4.esm",
+      "VersionControl": 5250683,
+      "FormVersion": 122,
+      "Version2": 2,
+      "Base": "01F6A3:Fallout4.esm",
+      "Position": "6326.997, -95967.54, 672.1217",
+      "Rotation": "0, -0, 4.1821866",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostMurkwater.esp",
+        "Flags": [
+          "SetEnableStateToOppositeOfParent"
+        ],
+        "Unknown": "0x000000"
+      }
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "16D2DD:Fallout4.esm",
+      "VersionControl": 8396036,
+      "FormVersion": 109,
+      "Version2": 1,
+      "Base": "0913FA:Fallout4.esm",
+      "Position": "5651.0186, -96134.375, 666.95074",
+      "Rotation": "0, -0, 5.6836843",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostMurkwater.esp",
+        "Flags": [
+          "SetEnableStateToOppositeOfParent"
+        ],
+        "Unknown": "0x000000"
+      }
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "16D2BA:Fallout4.esm",
+      "VersionControl": 8396036,
+      "FormVersion": 109,
+      "Base": "001DFD:Fallout4.esm",
+      "Position": "5142.076, -95494.71, 630.3014",
+      "Rotation": "0, -0, 4.6036396",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostMurkwater.esp",
+        "Flags": [
+          "SetEnableStateToOppositeOfParent"
+        ],
+        "Unknown": "0x000000"
+      }
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "16D2B9:Fallout4.esm",
+      "VersionControl": 9117401,
+      "FormVersion": 130,
+      "Version2": 1,
+      "Base": "001DFD:Fallout4.esm",
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "1C5EDD:Fallout4.esm",
+          "Reference": "16D2B8:Fallout4.esm"
+        }
+      ],
+      "Position": "5145.48, -95463.805, 650.64966",
+      "Rotation": "0.029503519, 0.0010247998, 4.712389",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostMurkwater.esp",
+        "Flags": [
+          "SetEnableStateToOppositeOfParent"
+        ],
+        "Unknown": "0x000000"
+      }
+    }
+  ]
+}

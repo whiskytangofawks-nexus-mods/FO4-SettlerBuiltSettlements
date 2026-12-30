@@ -37,26 +37,6 @@
     "File": "SetDressing\\Toolbox\\Toolbox_Large.nif",
     "Data": "0x0400000004000000000000000200000001000000033A5BE3646473002594F0C1DA565D80646473002594F0C1C4BF8860646473002594F0C148BECB31646473001CDB88C5FD3FD3E96267736D05AA6493"
   },
-  "Items": [
-    {
-      "Item": {
-        "Item": "0585A6:Fallout4.esm",
-        "Count": 1
-      }
-    },
-    {
-      "Item": {
-        "Item": "1081B9:Fallout4.esm",
-        "Count": 1
-      }
-    },
-    {
-      "Item": {
-        "Item": "21E0AC:Fallout4.esm",
-        "Count": 1
-      }
-    }
-  ],
   "Flags": [
     "Respawns"
   ],
