@@ -23,6 +23,7 @@ MASTERS = (
 NAMES: dict[str, str] = {name.lower(): name for name in MASTERS}
 CHILDREN = frozenset({'Temporary', 'Persistent', 'Landscape', 'NavigationMeshes'})
 BATCH = 800
+PLACED_OBJECT = 'refr'
 
 
 @dataclass(frozen=True)
@@ -111,6 +112,8 @@ def read_game(blueprint: Blueprint, hide: Collection[str]) -> Game:
     hidden = reading_hidden.result()
     if unknown := set(hide) - hidden.keys():
         raise PlanError(f'No game plugin holds {", ".join(sorted(unknown))}, which plan.toml hides.')
+    if others := sorted(key for key, found in hidden.items() if found.record_type != PLACED_OBJECT):
+        raise PlanError(f'{", ".join(others)} is no placed object, so a plan cannot hide it.')
     components = {held['FormKey']: held for held in reading_components.result()}
     return Game(
         types={key: found.record_type for key, found in bases.items()}, bases={key: found.body for key, found in bases.items()},
@@ -128,5 +131,5 @@ def originals_in(cells: Iterable[Cell]) -> dict[str, JsonRecord]:
         f"SELECT child FROM holdings WHERE parent IN ({parents}) AND plugin IN ({_listed(MASTERS)}) AND slot = 'Temporary'")}
     return {
         key: found.body for key, found in originals(keys).items()
-        if found.record_type == 'refr' and 'InitiallyDisabled' not in (found.body.get('Fallout4MajorRecordFlags') or [])
+        if found.record_type == PLACED_OBJECT and 'InitiallyDisabled' not in (found.body.get('Fallout4MajorRecordFlags') or [])
         and 'EnableParent' not in found.body}

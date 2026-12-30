@@ -199,7 +199,7 @@ def placed(item: Item, base: str, base_type: str, plugin: str, workshop: str) ->
 
 
 def hidden(original: JsonRecord, plugin: str) -> JsonRecord:
-    return original | {'EnableParent': _waits_for_marker(plugin, 'SetEnableStateToOppositeOfParent')}
+    return {'MutagenObjectType': 'PlacedObject'} | original | {'EnableParent': _waits_for_marker(plugin, 'SetEnableStateToOppositeOfParent')}
 
 
 def cost(built: Iterable[str], removed: Iterable[str], game: Game, settings: Settings) -> dict[str, int]:

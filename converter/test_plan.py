@@ -118,7 +118,7 @@ def test_a_container_is_the_frameworks_empty_one_or_a_new_one() -> None:
 def test_a_hidden_original_shows_until_the_plan_is_built_and_lowers_the_cost() -> None:
     plan = make_plan(blueprint(item(0), item(1)), Settings('Farm', hide=(RUBBLE,)), game())
     [(_, children)] = plan.cells
-    assert children[-1]['FormKey'] == RUBBLE
+    assert (children[-1]['MutagenObjectType'], children[-1]['FormKey']) == ('PlacedObject', RUBBLE)
     assert children[-1]['EnableParent']['Flags'] == ['SetEnableStateToOppositeOfParent']
     assert components(plan.recipe) == {WOOD: (80 - 20) // 4}
 

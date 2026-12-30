@@ -4308,6 +4308,54 @@
       ],
       "Position": "3160.7517, 61202.03, 1107.3685",
       "Rotation": "0, 0, 6.96299"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "038EE6:DLCCoast.esm",
+      "VersionControl": 9117771,
+      "Version2": 1,
+      "Base": "0E0B90:Fallout4.esm",
+      "Position": "3203.3958, 60547, 951.87506",
+      "Rotation": "0.029963778, -0.5107656, 0.6538462",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostDaltonFarm.esp",
+        "Flags": [
+          "SetEnableStateToOppositeOfParent"
+        ],
+        "Unknown": "0x000000"
+      }
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "038EE8:DLCCoast.esm",
+      "VersionControl": 9117771,
+      "Version2": 1,
+      "Base": "0E0B96:Fallout4.esm",
+      "Position": "3128.0547, 60532.426, 1000.2187",
+      "Rotation": "0.1986099, -0.7927392, 0.52105796",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostDaltonFarm.esp",
+        "Flags": [
+          "SetEnableStateToOppositeOfParent"
+        ],
+        "Unknown": "0x000000"
+      }
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "038EE9:DLCCoast.esm",
+      "VersionControl": 9117771,
+      "Version2": 1,
+      "Base": "0E0B99:Fallout4.esm",
+      "Position": "3151.0176, 60712.598, 1116.9252",
+      "Rotation": "-0.5998003, -0.5210661, 0.91595596",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostDaltonFarm.esp",
+        "Flags": [
+          "SetEnableStateToOppositeOfParent"
+        ],
+        "Unknown": "0x000000"
+      }
     }
   ]
 }
