@@ -4587,27 +4587,6 @@
     },
     {
       "MutagenObjectType": "PlacedObject",
-      "FormKey": "0008A7:SBS - PermaFrostLongfellowsCabin.esp",
-      "MajorRecordFlagsRaw": 2048,
-      "Fallout4MajorRecordFlags": [
-        "InitiallyDisabled"
-      ],
-      "Base": "18C56F:Fallout4.esm",
-      "EnableParent": {
-        "Reference": "000800:SBS - PermaFrostLongfellowsCabin.esp",
-        "Unknown": "0x000000"
-      },
-      "LinkedReferences": [
-        {
-          "KeywordOrReference": "054BA6:Fallout4.esm",
-          "Reference": "02064C:DLCCoast.esm"
-        }
-      ],
-      "Position": "54814.543, 42578.035, 1072.2325",
-      "Rotation": "0, 0, 1.5869297"
-    },
-    {
-      "MutagenObjectType": "PlacedObject",
       "FormKey": "0008A8:SBS - PermaFrostLongfellowsCabin.esp",
       "MajorRecordFlagsRaw": 2048,
       "Fallout4MajorRecordFlags": [

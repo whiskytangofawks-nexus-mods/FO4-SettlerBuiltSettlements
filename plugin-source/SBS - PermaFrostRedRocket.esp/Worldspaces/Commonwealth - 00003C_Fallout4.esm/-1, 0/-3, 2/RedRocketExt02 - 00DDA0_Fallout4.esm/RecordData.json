@@ -3060,6 +3060,40 @@
     },
     {
       "MutagenObjectType": "PlacedObject",
+      "FormKey": "0484F1:Fallout4.esm",
+      "VersionControl": 9510610,
+      "FormVersion": 129,
+      "Version2": 3,
+      "Base": "03A640:Fallout4.esm",
+      "Position": "-70086.09, 79379.22, 7369.0903",
+      "Rotation": "-0.0025879361, -0.0006430929, 5.3686876",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostRedRocket.esp",
+        "Flags": [
+          "SetEnableStateToOppositeOfParent"
+        ],
+        "Unknown": "0x000000"
+      }
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "0484F2:Fallout4.esm",
+      "VersionControl": 9510610,
+      "FormVersion": 129,
+      "Version2": 3,
+      "Base": "03A640:Fallout4.esm",
+      "Position": "-70097.28, 79382.7, 7403.5625",
+      "Rotation": "-0.0021265515, 0.0038490645, 5.3681955",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostRedRocket.esp",
+        "Flags": [
+          "SetEnableStateToOppositeOfParent"
+        ],
+        "Unknown": "0x000000"
+      }
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
       "FormKey": "0484EF:Fallout4.esm",
       "VersionControl": 9510610,
       "FormVersion": 129,
