@@ -16,6 +16,7 @@ from plan import (
     Game,
     JsonRecord,
     PlanError,
+    grid_of,
 )
 
 MASTERS = (
@@ -82,21 +83,32 @@ def _cell(key: str) -> Cell:
         frozenset(held['Reference'] for held in body.get('CombinedMeshReferences') or []))
 
 
-def settlement_cells(header_cell: str) -> tuple[Cell, ...]:
-    """The cells that share the workbench cell's location."""
-    location = medit.read(origin(header_cell), header_cell).get('Location')
+def settlement_cells(blueprint: Blueprint) -> tuple[Cell, ...]:
+    """The exterior cells that share the workbench cell's location, and each other cell that the blueprint builds in."""
+    header_cell = blueprint.header_cell
+    plugin = origin(header_cell)
+    location = medit.read(plugin, header_cell).get('Location')
     if location is None:
         raise PlanError(f'{header_cell} has no location, so its settlement is unknown.')
+    grids = {grid_of(position) for position in (blueprint.workshop_position, *(item.position for item in blueprint.items))}
+    in_settlement = ' OR '.join([f"""body LIKE '%"Location": "{location}"%'""", *(f"""body LIKE '%"Point": "{x}, {y}"%'""" for x, y in sorted(grids))])
+    found = [row['form_key'] for row in medit.select(
+        f"SELECT form_key FROM records WHERE record_type = 'cell' AND plugin = '{plugin}' AND ({in_settlement})")]
+    # Interiors can share the location, and each worldspace has a cell at the same grid.
     rows = medit.select(
-        f"SELECT form_key FROM records WHERE record_type = 'cell' AND plugin = '{origin(header_cell)}' "
-        f"""AND body LIKE '%"Location": "{location}"%'""")
+        f"SELECT child FROM holdings WHERE plugin = '{plugin}' AND parent = '{worldspace_key(header_cell)}' AND child IN ({_listed(found)})")
     with ThreadPoolExecutor() as reads:
-        return tuple(sorted(reads.map(_cell, [row['form_key'] for row in rows]), key=lambda cell: cell.grid))
+        return tuple(sorted(reads.map(_cell, [row['child'] for row in rows]), key=lambda cell: cell.grid))
+
+
+def worldspace_key(cell: str) -> str:
+    [row] = medit.select(f"SELECT parent FROM holdings WHERE plugin = '{origin(cell)}' AND child = '{cell}'")
+    return row['parent']
 
 
 def worldspace_of(cell: str) -> JsonRecord:
-    [row] = medit.select(f"SELECT parent FROM holdings WHERE plugin = '{origin(cell)}' AND child = '{cell}'")
-    return medit.read(origin(row['parent']), row['parent'])
+    key = worldspace_key(cell)
+    return medit.read(origin(key), key)
 
 
 def read_game(blueprint: Blueprint, hide: Collection[str]) -> Game:
@@ -104,7 +116,7 @@ def read_game(blueprint: Blueprint, hide: Collection[str]) -> Game:
         reading_bases = reads.submit(originals, {item.base for item in blueprint.items})
         reading_components = reads.submit(_of_type, 'cmpo')
         reading_recipes = reads.submit(workshop_recipes)
-        reading_cells = reads.submit(settlement_cells, blueprint.header_cell)
+        reading_cells = reads.submit(settlement_cells, blueprint)
         reading_hidden = reads.submit(originals, hide)
     bases = reading_bases.result()
     if missing := {item.base for item in blueprint.items} - bases.keys():

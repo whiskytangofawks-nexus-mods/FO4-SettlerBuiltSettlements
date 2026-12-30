@@ -1,0 +1,3 @@
+name = "PermaFrostNationalPark"
+# The broken terminal and the chair where a fire barrel stands.
+hide = ["0092C7:DLCCoast.esm", "0092C2:DLCCoast.esm"]

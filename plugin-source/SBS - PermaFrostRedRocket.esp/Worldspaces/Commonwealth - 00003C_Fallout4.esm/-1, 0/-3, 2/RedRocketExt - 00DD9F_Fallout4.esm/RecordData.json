@@ -1,0 +1,3727 @@
+{
+  "FormKey": "00DD9F:Fallout4.esm",
+  "IsCompressed": true,
+  "MajorRecordFlagsRaw": 262144,
+  "VersionControl": 2760484,
+  "EditorID": "RedRocketExt",
+  "Version2": 10,
+  "Fallout4MajorRecordFlags": [
+    "Compressed"
+  ],
+  "Flags": [
+    "HasWater"
+  ],
+  "PreVisFilesTimestamp": 7972,
+  "InPreVisFileOf": "00DDC1:Fallout4.esm",
+  "PreCombinedFilesTimestamp": 7972,
+  "Grid": {
+    "Point": "-17, 19",
+    "Flags": "-1659747840"
+  },
+  "MaxHeightData": {
+    "Offset": 6656.0,
+    "HeightMap": [
+      [
+        5,
+        6,
+        6,
+        10,
+        7,
+        6,
+        6,
+        6,
+        6,
+        7,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        8,
+        8,
+        8
+      ],
+      [
+        12,
+        6,
+        6,
+        7,
+        7,
+        6,
+        6,
+        6,
+        6,
+        6,
+        7,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        8,
+        7,
+        7
+      ],
+      [
+        9,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        10,
+        10,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        10,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        7
+      ],
+      [
+        7,
+        9,
+        6,
+        6,
+        6,
+        6,
+        7,
+        7,
+        7,
+        6,
+        6,
+        6,
+        6,
+        10,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        10,
+        10,
+        10,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6
+      ],
+      [
+        11,
+        11,
+        5,
+        6,
+        6,
+        6,
+        7,
+        7,
+        7,
+        7,
+        6,
+        6,
+        6,
+        6,
+        6,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        10,
+        10,
+        10,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6
+      ],
+      [
+        10,
+        5,
+        5,
+        6,
+        6,
+        6,
+        6,
+        8,
+        8,
+        7,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9,
+        16,
+        10,
+        10,
+        10,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6
+      ],
+      [
+        5,
+        5,
+        5,
+        5,
+        8,
+        7,
+        6,
+        6,
+        7,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        9,
+        9,
+        10,
+        9,
+        13,
+        17,
+        13,
+        10,
+        10,
+        10,
+        6,
+        6,
+        6,
+        6,
+        6
+      ],
+      [
+        5,
+        5,
+        5,
+        5,
+        8,
+        10,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        10,
+        10,
+        10,
+        13,
+        10,
+        10,
+        10,
+        10,
+        6,
+        6,
+        11,
+        6,
+        6
+      ],
+      [
+        5,
+        6,
+        5,
+        5,
+        5,
+        6,
+        7,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        7,
+        7,
+        10,
+        6,
+        6
+      ],
+      [
+        5,
+        5,
+        8,
+        7,
+        5,
+        5,
+        6,
+        6,
+        6,
+        6,
+        6,
+        7,
+        7,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        10,
+        9,
+        11,
+        10
+      ],
+      [
+        4,
+        6,
+        6,
+        5,
+        5,
+        5,
+        6,
+        6,
+        6,
+        6,
+        6,
+        7,
+        7,
+        7,
+        6,
+        6,
+        7,
+        7,
+        6,
+        6,
+        6,
+        6,
+        6,
+        10,
+        10,
+        10,
+        10,
+        6,
+        8,
+        6,
+        10,
+        7
+      ],
+      [
+        4,
+        10,
+        10,
+        5,
+        5,
+        5,
+        8,
+        5,
+        6,
+        6,
+        8,
+        7,
+        7,
+        7,
+        7,
+        6,
+        7,
+        7,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        7,
+        7,
+        6,
+        6,
+        6,
+        7,
+        7,
+        7
+      ],
+      [
+        4,
+        9,
+        10,
+        4,
+        4,
+        5,
+        9,
+        6,
+        6,
+        11,
+        10,
+        6,
+        8,
+        7,
+        7,
+        6,
+        7,
+        7,
+        7,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        7,
+        7,
+        6
+      ],
+      [
+        3,
+        11,
+        4,
+        4,
+        4,
+        4,
+        5,
+        6,
+        11,
+        10,
+        9,
+        8,
+        6,
+        7,
+        7,
+        7,
+        6,
+        7,
+        7,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6
+      ],
+      [
+        3,
+        3,
+        3,
+        4,
+        4,
+        4,
+        5,
+        6,
+        6,
+        6,
+        5,
+        5,
+        6,
+        6,
+        7,
+        7,
+        7,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6
+      ],
+      [
+        2,
+        3,
+        3,
+        3,
+        8,
+        7,
+        5,
+        5,
+        6,
+        5,
+        5,
+        5,
+        5,
+        5,
+        6,
+        7,
+        7,
+        8,
+        7,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6
+      ],
+      [
+        2,
+        2,
+        2,
+        9,
+        9,
+        5,
+        5,
+        6,
+        6,
+        6,
+        6,
+        5,
+        5,
+        13,
+        11,
+        7,
+        7,
+        10,
+        10,
+        10,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6
+      ],
+      [
+        2,
+        2,
+        5,
+        2,
+        3,
+        3,
+        4,
+        5,
+        5,
+        5,
+        6,
+        6,
+        5,
+        12,
+        11,
+        7,
+        6,
+        7,
+        10,
+        10,
+        10,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        6,
+        6,
+        6,
+        6,
+        6
+      ],
+      [
+        1,
+        1,
+        5,
+        2,
+        3,
+        3,
+        3,
+        3,
+        4,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        6,
+        6,
+        6,
+        10,
+        10,
+        10,
+        7,
+        8,
+        8,
+        8,
+        7,
+        7,
+        6,
+        5,
+        6,
+        6,
+        6
+      ],
+      [
+        1,
+        1,
+        8,
+        6,
+        2,
+        3,
+        3,
+        4,
+        4,
+        5,
+        5,
+        5,
+        5,
+        5,
+        6,
+        6,
+        6,
+        6,
+        6,
+        10,
+        7,
+        7,
+        6,
+        6,
+        6,
+        6,
+        6,
+        5,
+        5,
+        5,
+        5,
+        5
+      ],
+      [
+        1,
+        1,
+        9,
+        8,
+        3,
+        3,
+        3,
+        3,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        7,
+        5,
+        5,
+        6,
+        7,
+        7,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5
+      ],
+      [
+        1,
+        1,
+        5,
+        5,
+        4,
+        2,
+        2,
+        3,
+        3,
+        3,
+        3,
+        3,
+        4,
+        4,
+        4,
+        4,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5
+      ],
+      [
+        1,
+        1,
+        4,
+        5,
+        5,
+        3,
+        4,
+        4,
+        2,
+        2,
+        2,
+        3,
+        4,
+        4,
+        4,
+        4,
+        4,
+        7,
+        9,
+        10,
+        5,
+        4,
+        4,
+        4,
+        4,
+        4,
+        5,
+        5,
+        5,
+        5,
+        5,
+        11
+      ],
+      [
+        1,
+        1,
+        1,
+        5,
+        1,
+        1,
+        2,
+        2,
+        2,
+        2,
+        2,
+        7,
+        6,
+        3,
+        3,
+        4,
+        4,
+        11,
+        4,
+        9,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        5,
+        5,
+        5,
+        5
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        2,
+        2,
+        2,
+        2,
+        3,
+        3,
+        3,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        5,
+        5,
+        5
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        2,
+        2,
+        2,
+        2,
+        2,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        5,
+        5,
+        5
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        5,
+        5,
+        6,
+        6,
+        6,
+        6,
+        6,
+        6,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        5,
+        5,
+        5
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        5,
+        1,
+        2,
+        2,
+        2,
+        6,
+        6,
+        6,
+        2,
+        3,
+        3,
+        3,
+        3,
+        3,
+        4,
+        4,
+        4,
+        4,
+        4,
+        5,
+        5,
+        5,
+        5,
+        5
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        5,
+        1,
+        2,
+        2,
+        2,
+        2,
+        6,
+        6,
+        2,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        4,
+        4,
+        4,
+        5,
+        5,
+        6,
+        5,
+        10,
+        12
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        5,
+        1,
+        2,
+        2,
+        2,
+        2,
+        6,
+        6,
+        2,
+        2,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        4,
+        4,
+        5,
+        5,
+        7,
+        5,
+        10,
+        10
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2,
+        2,
+        2,
+        7,
+        7,
+        2,
+        2,
+        2,
+        3,
+        3,
+        3,
+        3,
+        3,
+        5,
+        4,
+        4,
+        5,
+        5,
+        9,
+        5,
+        5,
+        6
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        2,
+        2,
+        2,
+        2,
+        7,
+        7,
+        2,
+        3,
+        7,
+        6,
+        3,
+        3,
+        3,
+        7,
+        4,
+        4,
+        4,
+        5,
+        8,
+        5,
+        5,
+        6
+      ]
+    ]
+  },
+  "WaterHeight": 3.4028235e+38,
+  "Regions": [
+    "0E4755:Fallout4.esm",
+    "03A2CC:Fallout4.esm",
+    "001175:Fallout4.esm",
+    "049BE0:Fallout4.esm"
+  ],
+  "Location": "024FAB:Fallout4.esm",
+  "PhysicsReferences": [
+    "02F134:Fallout4.esm",
+    "02F13B:Fallout4.esm",
+    "02F135:Fallout4.esm",
+    "02F449:Fallout4.esm",
+    "03A647:Fallout4.esm",
+    "05C41D:Fallout4.esm",
+    "02F13C:Fallout4.esm",
+    "05C419:Fallout4.esm",
+    "02F139:Fallout4.esm",
+    "02F138:Fallout4.esm"
+  ],
+  "CombinedMeshes": [
+    28861806,
+    158464202,
+    175254844,
+    316928405,
+    324769019,
+    409061119,
+    425316049,
+    462555487,
+    524771173,
+    534514442,
+    563641934,
+    568854872,
+    662107564,
+    731522148,
+    851700405,
+    942779081,
+    965332903,
+    973764369,
+    1001525887,
+    1015007986,
+    1043282813,
+    1102603630,
+    1248996668,
+    1398510843,
+    1499057873,
+    1598512997,
+    1637383758,
+    1642596696,
+    1735849388,
+    1805263972,
+    1925442229,
+    2016520905,
+    2047506193,
+    2176345454,
+    2193514001,
+    2305947850,
+    2464412053,
+    2472252667,
+    2716338520,
+    2809591212,
+    2999184053,
+    3090262729,
+    3121248017,
+    3149009535,
+    4164004553
+  ],
+  "CombinedMeshReferences": [
+    {
+      "Reference": "021C35:Fallout4.esm",
+      "CombinedMesh": 662107564
+    },
+    {
+      "Reference": "152D3B:Fallout4.esm",
+      "CombinedMesh": 1642596696
+    },
+    {
+      "Reference": "152D7E:Fallout4.esm",
+      "CombinedMesh": 1642596696
+    },
+    {
+      "Reference": "021C70:Fallout4.esm",
+      "CombinedMesh": 851700405
+    },
+    {
+      "Reference": "152CBB:Fallout4.esm",
+      "CombinedMesh": 563641934
+    },
+    {
+      "Reference": "152D49:Fallout4.esm",
+      "CombinedMesh": 1642596696
+    },
+    {
+      "Reference": "152D22:Fallout4.esm",
+      "CombinedMesh": 324769019
+    },
+    {
+      "Reference": "0329C7:Fallout4.esm",
+      "CombinedMesh": 2305947850
+    },
+    {
+      "Reference": "157529:Fallout4.esm",
+      "CombinedMesh": 28861806
+    },
+    {
+      "Reference": "152D67:Fallout4.esm",
+      "CombinedMesh": 324769019
+    },
+    {
+      "Reference": "152D27:Fallout4.esm",
+      "CombinedMesh": 324769019
+    },
+    {
+      "Reference": "035B82:Fallout4.esm",
+      "CombinedMesh": 1642596696
+    },
+    {
+      "Reference": "0318F9:Fallout4.esm",
+      "CombinedMesh": 2176345454
+    },
+    {
+      "Reference": "19B39D:Fallout4.esm",
+      "CombinedMesh": 2016520905
+    },
+    {
+      "Reference": "15752C:Fallout4.esm",
+      "CombinedMesh": 316928405
+    },
+    {
+      "Reference": "157547:Fallout4.esm",
+      "CombinedMesh": 1805263972
+    },
+    {
+      "Reference": "152D62:Fallout4.esm",
+      "CombinedMesh": 1398510843
+    },
+    {
+      "Reference": "19B3AA:Fallout4.esm",
+      "CombinedMesh": 1598512997
+    },
+    {
+      "Reference": "021C5B:Fallout4.esm",
+      "CombinedMesh": 662107564
+    },
+    {
+      "Reference": "152CBE:Fallout4.esm",
+      "CombinedMesh": 324769019
+    },
+    {
+      "Reference": "152D7B:Fallout4.esm",
+      "CombinedMesh": 1642596696
+    },
+    {
+      "Reference": "157535:Fallout4.esm",
+      "CombinedMesh": 324769019
+    },
+    {
+      "Reference": "032320:Fallout4.esm",
+      "CombinedMesh": 2716338520
+    },
+    {
+      "Reference": "23FABC:Fallout4.esm",
+      "CombinedMesh": 1001525887
+    },
+    {
+      "Reference": "152D46:Fallout4.esm",
+      "CombinedMesh": 1642596696
+    },
+    {
+      "Reference": "021283:Fallout4.esm",
+      "CombinedMesh": 316928405
+    },
+    {
+      "Reference": "152CC6:Fallout4.esm",
+      "CombinedMesh": 851700405
+    },
+    {
+      "Reference": "152D68:Fallout4.esm",
+      "CombinedMesh": 324769019
+    },
+    {
+      "Reference": "152D34:Fallout4.esm",
+      "CombinedMesh": 324769019
+    },
+    {
+      "Reference": "152D5F:Fallout4.esm",
+      "CombinedMesh": 324769019
+    },
+    {
+      "Reference": "19B3A0:Fallout4.esm",
+      "CombinedMesh": 2016520905
+    },
+    {
+      "Reference": "157511:Fallout4.esm",
+      "CombinedMesh": 568854872
+    },
+    {
+      "Reference": "19B38E:Fallout4.esm",
+      "CombinedMesh": 973764369
+    },
+    {
+      "Reference": "021C7F:Fallout4.esm",
+      "CombinedMesh": 324769019
+    },
+    {
+      "Reference": "152D71:Fallout4.esm",
+      "CombinedMesh": 324769019
+    },
+    {
+      "Reference": "152D5A:Fallout4.esm",
+      "CombinedMesh": 563641934
+    },
+    {
+      "Reference": "152D31:Fallout4.esm",
+      "CombinedMesh": 1642596696
+    },
+    {
+      "Reference": "19B3A5:Fallout4.esm",
+      "CombinedMesh": 2016520905
+    },
+    {
+      "Reference": "157514:Fallout4.esm",
+      "CombinedMesh": 568854872
+    },
+    {
+      "Reference": "0219B2:Fallout4.esm",
+      "CombinedMesh": 973764369
+    },
+    {
+      "Reference": "021C7A:Fallout4.esm",
+      "CombinedMesh": 324769019
+    },
+    {
+      "Reference": "021331:Fallout4.esm",
+      "CombinedMesh": 462555487
+    },
+    {
+      "Reference": "152D43:Fallout4.esm",
+      "CombinedMesh": 324769019
+    },
+    {
+      "Reference": "152D28:Fallout4.esm",
+      "CombinedMesh": 324769019
+    },
+    {
+      "Reference": "152CC3:Fallout4.esm",
+      "CombinedMesh": 1925442229
+    },
+    {
+      "Reference": "0219AB:Fallout4.esm",
+      "CombinedMesh": 1102603630
+    },
+    {
+      "Reference": "021C63:Fallout4.esm",
+      "CombinedMesh": 1735849388
+    },
+    {
+      "Reference": "157548:Fallout4.esm",
+      "CombinedMesh": 1248996668
+    },
+    {
+      "Reference": "021C72:Fallout4.esm",
+      "CombinedMesh": 851700405
+    },
+    {
+      "Reference": "0219BA:Fallout4.esm",
+      "CombinedMesh": 2016520905
+    },
+    {
+      "Reference": "157532:Fallout4.esm",
+      "CombinedMesh": 1642596696
+    },
+    {
+      "Reference": "19B3AD:Fallout4.esm",
+      "CombinedMesh": 2016520905
+    },
+    {
+      "Reference": "152D39:Fallout4.esm",
+      "CombinedMesh": 324769019
+    },
+    {
+      "Reference": "021317:Fallout4.esm",
+      "CombinedMesh": 662107564
+    },
+    {
+      "Reference": "15752B:Fallout4.esm",
+      "CombinedMesh": 316928405
+    },
+    {
+      "Reference": "152D65:Fallout4.esm",
+      "CombinedMesh": 563641934
+    },
+    {
+      "Reference": "152D20:Fallout4.esm",
+      "CombinedMesh": 1398510843
+    },
+    {
+      "Reference": "152D4B:Fallout4.esm",
+      "CombinedMesh": 1398510843
+    },
+    {
+      "Reference": "157545:Fallout4.esm",
+      "CombinedMesh": 1805263972
+    },
+    {
+      "Reference": "19B39F:Fallout4.esm",
+      "CombinedMesh": 2016520905
+    },
+    {
+      "Reference": "152D60:Fallout4.esm",
+      "CombinedMesh": 324769019
+    },
+    {
+      "Reference": "035B80:Fallout4.esm",
+      "CombinedMesh": 563641934
+    },
+    {
+      "Reference": "152D25:Fallout4.esm",
+      "CombinedMesh": 324769019
+    },
+    {
+      "Reference": "152D79:Fallout4.esm",
+      "CombinedMesh": 1642596696
+    },
+    {
+      "Reference": "152CBC:Fallout4.esm",
+      "CombinedMesh": 563641934
+    },
+    {
+      "Reference": "152D12:Fallout4.esm",
+      "CombinedMesh": 1398510843
+    },
+    {
+      "Reference": "157537:Fallout4.esm",
+      "CombinedMesh": 324769019
+    },
+    {
+      "Reference": "19B3A8:Fallout4.esm",
+      "CombinedMesh": 1735849388
+    },
+    {
+      "Reference": "021C32:Fallout4.esm",
+      "CombinedMesh": 662107564
+    },
+    {
+      "Reference": "021C59:Fallout4.esm",
+      "CombinedMesh": 1735849388
+    },
+    {
+      "Reference": "0219AC:Fallout4.esm",
+      "CombinedMesh": 1102603630
+    },
+    {
+      "Reference": "152CC4:Fallout4.esm",
+      "CombinedMesh": 851700405
+    },
+    {
+      "Reference": "021C64:Fallout4.esm",
+      "CombinedMesh": 1735849388
+    },
+    {
+      "Reference": "19B395:Fallout4.esm",
+      "CombinedMesh": 2016520905
+    },
+    {
+      "Reference": "152D44:Fallout4.esm",
+      "CombinedMesh": 324769019
+    },
+    {
+      "Reference": "152D2F:Fallout4.esm",
+      "CombinedMesh": 324769019
+    },
+    {
+      "Reference": "152D73:Fallout4.esm",
+      "CombinedMesh": 324769019
+    },
+    {
+      "Reference": "021C7D:Fallout4.esm",
+      "CombinedMesh": 324769019
+    },
+    {
+      "Reference": "152D5D:Fallout4.esm",
+      "CombinedMesh": 324769019
+    },
+    {
+      "Reference": "152D36:Fallout4.esm",
+      "CombinedMesh": 324769019
+    },
+    {
+      "Reference": "04B1B1:Fallout4.esm",
+      "CombinedMesh": 973764369
+    },
+    {
+      "Reference": "19B3A2:Fallout4.esm",
+      "CombinedMesh": 2016520905
+    },
+    {
+      "Reference": "157538:Fallout4.esm",
+      "CombinedMesh": 1398510843
+    },
+    {
+      "Reference": "152D1D:Fallout4.esm",
+      "CombinedMesh": 324769019
+    },
+    {
+      "Reference": "152D76:Fallout4.esm",
+      "CombinedMesh": 324769019
+    },
+    {
+      "Reference": "152D33:Fallout4.esm",
+      "CombinedMesh": 1642596696
+    },
+    {
+      "Reference": "157516:Fallout4.esm",
+      "CombinedMesh": 568854872
+    },
+    {
+      "Reference": "19B3A7:Fallout4.esm",
+      "CombinedMesh": 1598512997
+    },
+    {
+      "Reference": "152D6F:Fallout4.esm",
+      "CombinedMesh": 324769019
+    },
+    {
+      "Reference": "152CC1:Fallout4.esm",
+      "CombinedMesh": 563641934
+    },
+    {
+      "Reference": "23FABB:Fallout4.esm",
+      "CombinedMesh": 973764369
+    },
+    {
+      "Reference": "152D2A:Fallout4.esm",
+      "CombinedMesh": 1398510843
+    },
+    {
+      "Reference": "152D41:Fallout4.esm",
+      "CombinedMesh": 1398510843
+    },
+    {
+      "Reference": "1B5F12:Fallout4.esm",
+      "CombinedMesh": 1015007986
+    },
+    {
+      "Reference": "04D281:Fallout4.esm",
+      "CombinedMesh": 568854872
+    },
+    {
+      "Reference": "02C733:Fallout4.esm",
+      "CombinedMesh": 3149009535
+    },
+    {
+      "Reference": "08B0D2:Fallout4.esm",
+      "CombinedMesh": 1735849388
+    },
+    {
+      "Reference": "02C6F6:Fallout4.esm",
+      "CombinedMesh": 1735849388
+    },
+    {
+      "Reference": "039DEF:Fallout4.esm",
+      "CombinedMesh": 851700405
+    },
+    {
+      "Reference": "152D82:Fallout4.esm",
+      "CombinedMesh": 1398510843
+    },
+    {
+      "Reference": "07123A:Fallout4.esm",
+      "CombinedMesh": 28861806
+    },
+    {
+      "Reference": "08B0E0:Fallout4.esm",
+      "CombinedMesh": 1735849388
+    },
+    {
+      "Reference": "02C6AF:Fallout4.esm",
+      "CombinedMesh": 2305947850
+    },
+    {
+      "Reference": "152D87:Fallout4.esm",
+      "CombinedMesh": 324769019
+    },
+    {
+      "Reference": "031985:Fallout4.esm",
+      "CombinedMesh": 2176345454
+    },
+    {
+      "Reference": "04D284:Fallout4.esm",
+      "CombinedMesh": 175254844
+    },
+    {
+      "Reference": "02C736:Fallout4.esm",
+      "CombinedMesh": 3149009535
+    },
+    {
+      "Reference": "189106:Fallout4.esm",
+      "CombinedMesh": 662107564
+    },
+    {
+      "Reference": "021C83:Fallout4.esm",
+      "CombinedMesh": 324769019
+    },
+    {
+      "Reference": "071235:Fallout4.esm",
+      "CombinedMesh": 1001525887
+    },
+    {
+      "Reference": "0358BB:Fallout4.esm",
+      "CombinedMesh": 662107564
+    },
+    {
+      "Reference": "02C712:Fallout4.esm",
+      "CombinedMesh": 3121248017
+    },
+    {
+      "Reference": "026ABC:Fallout4.esm",
+      "CombinedMesh": 973764369
+    },
+    {
+      "Reference": "039DE0:Fallout4.esm",
+      "CombinedMesh": 2472252667
+    },
+    {
+      "Reference": "02C6F9:Fallout4.esm",
+      "CombinedMesh": 2047506193
+    },
+    {
+      "Reference": "02C73C:Fallout4.esm",
+      "CombinedMesh": 1043282813
+    },
+    {
+      "Reference": "0358BE:Fallout4.esm",
+      "CombinedMesh": 942779081
+    },
+    {
+      "Reference": "02C739:Fallout4.esm",
+      "CombinedMesh": 2305947850
+    },
+    {
+      "Reference": "02C697:Fallout4.esm",
+      "CombinedMesh": 425316049
+    },
+    {
+      "Reference": "02C6A0:Fallout4.esm",
+      "CombinedMesh": 2999184053
+    },
+    {
+      "Reference": "050749:Fallout4.esm",
+      "CombinedMesh": 1735849388
+    },
+    {
+      "Reference": "071230:Fallout4.esm",
+      "CombinedMesh": 851700405
+    },
+    {
+      "Reference": "20949F:Fallout4.esm",
+      "CombinedMesh": 316928405
+    },
+    {
+      "Reference": "08B0D0:Fallout4.esm",
+      "CombinedMesh": 662107564
+    },
+    {
+      "Reference": "02C69F:Fallout4.esm",
+      "CombinedMesh": 1735849388
+    },
+    {
+      "Reference": "039DED:Fallout4.esm",
+      "CombinedMesh": 851700405
+    },
+    {
+      "Reference": "2094A0:Fallout4.esm",
+      "CombinedMesh": 851700405
+    },
+    {
+      "Reference": "02C6B1:Fallout4.esm",
+      "CombinedMesh": 2305947850
+    },
+    {
+      "Reference": "071238:Fallout4.esm",
+      "CombinedMesh": 973764369
+    },
+    {
+      "Reference": "152D80:Fallout4.esm",
+      "CombinedMesh": 1642596696
+    },
+    {
+      "Reference": "19C9D8:Fallout4.esm",
+      "CombinedMesh": 662107564
+    },
+    {
+      "Reference": "07123D:Fallout4.esm",
+      "CombinedMesh": 2176345454
+    },
+    {
+      "Reference": "02C6AD:Fallout4.esm",
+      "CombinedMesh": 2305947850
+    },
+    {
+      "Reference": "02C6C6:Fallout4.esm",
+      "CombinedMesh": 851700405
+    },
+    {
+      "Reference": "08B0E2:Fallout4.esm",
+      "CombinedMesh": 2016520905
+    },
+    {
+      "Reference": "152D85:Fallout4.esm",
+      "CombinedMesh": 1398510843
+    },
+    {
+      "Reference": "039DDF:Fallout4.esm",
+      "CombinedMesh": 2472252667
+    },
+    {
+      "Reference": "02C734:Fallout4.esm",
+      "CombinedMesh": 3121248017
+    },
+    {
+      "Reference": "08B0D5:Fallout4.esm",
+      "CombinedMesh": 158464202
+    },
+    {
+      "Reference": "039DE8:Fallout4.esm",
+      "CombinedMesh": 851700405
+    },
+    {
+      "Reference": "071237:Fallout4.esm",
+      "CombinedMesh": 524771173
+    },
+    {
+      "Reference": "07125C:Fallout4.esm",
+      "CombinedMesh": 2016520905
+    },
+    {
+      "Reference": "021C81:Fallout4.esm",
+      "CombinedMesh": 324769019
+    },
+    {
+      "Reference": "152D8F:Fallout4.esm",
+      "CombinedMesh": 324769019
+    },
+    {
+      "Reference": "05074E:Fallout4.esm",
+      "CombinedMesh": 28861806
+    },
+    {
+      "Reference": "152DB8:Fallout4.esm",
+      "CombinedMesh": 851700405
+    },
+    {
+      "Reference": "02C73E:Fallout4.esm",
+      "CombinedMesh": 1735849388
+    },
+    {
+      "Reference": "02C6FB:Fallout4.esm",
+      "CombinedMesh": 942779081
+    },
+    {
+      "Reference": "08B0DF:Fallout4.esm",
+      "CombinedMesh": 1735849388
+    },
+    {
+      "Reference": "02C710:Fallout4.esm",
+      "CombinedMesh": 3090262729
+    },
+    {
+      "Reference": "03198D:Fallout4.esm",
+      "CombinedMesh": 662107564
+    },
+    {
+      "Reference": "0358B9:Fallout4.esm",
+      "CombinedMesh": 942779081
+    },
+    {
+      "Reference": "02C695:Fallout4.esm",
+      "CombinedMesh": 425316049
+    },
+    {
+      "Reference": "02C73B:Fallout4.esm",
+      "CombinedMesh": 158464202
+    },
+    {
+      "Reference": "0358BC:Fallout4.esm",
+      "CombinedMesh": 1735849388
+    },
+    {
+      "Reference": "02C715:Fallout4.esm",
+      "CombinedMesh": 1001525887
+    },
+    {
+      "Reference": "026ABB:Fallout4.esm",
+      "CombinedMesh": 28861806
+    },
+    {
+      "Reference": "071259:Fallout4.esm",
+      "CombinedMesh": 965332903
+    },
+    {
+      "Reference": "071232:Fallout4.esm",
+      "CombinedMesh": 28861806
+    },
+    {
+      "Reference": "19C9D7:Fallout4.esm",
+      "CombinedMesh": 2809591212
+    },
+    {
+      "Reference": "152D8A:Fallout4.esm",
+      "CombinedMesh": 1398510843
+    },
+    {
+      "Reference": "021C84:Fallout4.esm",
+      "CombinedMesh": 324769019
+    },
+    {
+      "Reference": "02C6C9:Fallout4.esm",
+      "CombinedMesh": 2999184053
+    },
+    {
+      "Reference": "02C6A2:Fallout4.esm",
+      "CombinedMesh": 2999184053
+    },
+    {
+      "Reference": "152D90:Fallout4.esm",
+      "CombinedMesh": 324769019
+    },
+    {
+      "Reference": "02C716:Fallout4.esm",
+      "CombinedMesh": 1001525887
+    },
+    {
+      "Reference": "0358BF:Fallout4.esm",
+      "CombinedMesh": 942779081
+    },
+    {
+      "Reference": "02C738:Fallout4.esm",
+      "CombinedMesh": 3149009535
+    },
+    {
+      "Reference": "032052:Fallout4.esm",
+      "CombinedMesh": 2176345454
+    },
+    {
+      "Reference": "02C70F:Fallout4.esm",
+      "CombinedMesh": 4164004553
+    },
+    {
+      "Reference": "031992:Fallout4.esm",
+      "CombinedMesh": 2809591212
+    },
+    {
+      "Reference": "19C9D4:Fallout4.esm",
+      "CombinedMesh": 1735849388
+    },
+    {
+      "Reference": "071231:Fallout4.esm",
+      "CombinedMesh": 851700405
+    },
+    {
+      "Reference": "07125A:Fallout4.esm",
+      "CombinedMesh": 965332903
+    },
+    {
+      "Reference": "152D8C:Fallout4.esm",
+      "CombinedMesh": 324769019
+    },
+    {
+      "Reference": "021C82:Fallout4.esm",
+      "CombinedMesh": 324769019
+    },
+    {
+      "Reference": "189107:Fallout4.esm",
+      "CombinedMesh": 158464202
+    },
+    {
+      "Reference": "071234:Fallout4.esm",
+      "CombinedMesh": 28861806
+    },
+    {
+      "Reference": "03198E:Fallout4.esm",
+      "CombinedMesh": 662107564
+    },
+    {
+      "Reference": "0358BA:Fallout4.esm",
+      "CombinedMesh": 662107564
+    },
+    {
+      "Reference": "02C713:Fallout4.esm",
+      "CombinedMesh": 3121248017
+    },
+    {
+      "Reference": "02C6F8:Fallout4.esm",
+      "CombinedMesh": 942779081
+    },
+    {
+      "Reference": "02C73D:Fallout4.esm",
+      "CombinedMesh": 425316049
+    },
+    {
+      "Reference": "039DE1:Fallout4.esm",
+      "CombinedMesh": 1642596696
+    },
+    {
+      "Reference": "152D86:Fallout4.esm",
+      "CombinedMesh": 1642596696
+    },
+    {
+      "Reference": "02C6C5:Fallout4.esm",
+      "CombinedMesh": 851700405
+    },
+    {
+      "Reference": "08B0E1:Fallout4.esm",
+      "CombinedMesh": 2016520905
+    },
+    {
+      "Reference": "02C6AE:Fallout4.esm",
+      "CombinedMesh": 2305947850
+    },
+    {
+      "Reference": "08B0CF:Fallout4.esm",
+      "CombinedMesh": 662107564
+    },
+    {
+      "Reference": "071255:Fallout4.esm",
+      "CombinedMesh": 563641934
+    },
+    {
+      "Reference": "07123E:Fallout4.esm",
+      "CombinedMesh": 28861806
+    },
+    {
+      "Reference": "04D285:Fallout4.esm",
+      "CombinedMesh": 731522148
+    },
+    {
+      "Reference": "021274:Fallout4.esm",
+      "CombinedMesh": 316928405
+    },
+    {
+      "Reference": "02C737:Fallout4.esm",
+      "CombinedMesh": 3149009535
+    },
+    {
+      "Reference": "039DEE:Fallout4.esm",
+      "CombinedMesh": 851700405
+    },
+    {
+      "Reference": "02C6F7:Fallout4.esm",
+      "CombinedMesh": 1735849388
+    },
+    {
+      "Reference": "189108:Fallout4.esm",
+      "CombinedMesh": 158464202
+    },
+    {
+      "Reference": "152D83:Fallout4.esm",
+      "CombinedMesh": 324769019
+    },
+    {
+      "Reference": "032050:Fallout4.esm",
+      "CombinedMesh": 2176345454
+    },
+    {
+      "Reference": "0358BD:Fallout4.esm",
+      "CombinedMesh": 524771173
+    },
+    {
+      "Reference": "19C9D6:Fallout4.esm",
+      "CombinedMesh": 2016520905
+    },
+    {
+      "Reference": "071258:Fallout4.esm",
+      "CombinedMesh": 965332903
+    },
+    {
+      "Reference": "071233:Fallout4.esm",
+      "CombinedMesh": 28861806
+    },
+    {
+      "Reference": "02C6C8:Fallout4.esm",
+      "CombinedMesh": 2999184053
+    },
+    {
+      "Reference": "02C70D:Fallout4.esm",
+      "CombinedMesh": 524771173
+    },
+    {
+      "Reference": "02C6A3:Fallout4.esm",
+      "CombinedMesh": 2999184053
+    },
+    {
+      "Reference": "152D8B:Fallout4.esm",
+      "CombinedMesh": 324769019
+    },
+    {
+      "Reference": "021C85:Fallout4.esm",
+      "CombinedMesh": 1642596696
+    },
+    {
+      "Reference": "071236:Fallout4.esm",
+      "CombinedMesh": 942779081
+    },
+    {
+      "Reference": "189105:Fallout4.esm",
+      "CombinedMesh": 1001525887
+    },
+    {
+      "Reference": "021C80:Fallout4.esm",
+      "CombinedMesh": 324769019
+    },
+    {
+      "Reference": "02C73F:Fallout4.esm",
+      "CombinedMesh": 662107564
+    },
+    {
+      "Reference": "02C6FA:Fallout4.esm",
+      "CombinedMesh": 662107564
+    },
+    {
+      "Reference": "19C9CA:Fallout4.esm",
+      "CombinedMesh": 662107564
+    },
+    {
+      "Reference": "152DB9:Fallout4.esm",
+      "CombinedMesh": 1925442229
+    },
+    {
+      "Reference": "02C711:Fallout4.esm",
+      "CombinedMesh": 3121248017
+    },
+    {
+      "Reference": "071257:Fallout4.esm",
+      "CombinedMesh": 965332903
+    },
+    {
+      "Reference": "039DDE:Fallout4.esm",
+      "CombinedMesh": 2464412053
+    },
+    {
+      "Reference": "152D84:Fallout4.esm",
+      "CombinedMesh": 324769019
+    },
+    {
+      "Reference": "0358C0:Fallout4.esm",
+      "CombinedMesh": 28861806
+    },
+    {
+      "Reference": "02C6C7:Fallout4.esm",
+      "CombinedMesh": 851700405
+    },
+    {
+      "Reference": "02C735:Fallout4.esm",
+      "CombinedMesh": 3121248017
+    },
+    {
+      "Reference": "08B0D4:Fallout4.esm",
+      "CombinedMesh": 1499057873
+    },
+    {
+      "Reference": "08B0D1:Fallout4.esm",
+      "CombinedMesh": 1102603630
+    },
+    {
+      "Reference": "02C6F5:Fallout4.esm",
+      "CombinedMesh": 1598512997
+    },
+    {
+      "Reference": "02C69E:Fallout4.esm",
+      "CombinedMesh": 1043282813
+    },
+    {
+      "Reference": "02C6B0:Fallout4.esm",
+      "CombinedMesh": 2305947850
+    },
+    {
+      "Reference": "071239:Fallout4.esm",
+      "CombinedMesh": 662107564
+    },
+    {
+      "Reference": "152D81:Fallout4.esm",
+      "CombinedMesh": 324769019
+    },
+    {
+      "Reference": "157515:Fallout4.esm",
+      "CombinedMesh": 568854872
+    },
+    {
+      "Reference": "19B3A4:Fallout4.esm",
+      "CombinedMesh": 2016520905
+    },
+    {
+      "Reference": "021C3E:Fallout4.esm",
+      "CombinedMesh": 662107564
+    },
+    {
+      "Reference": "152D30:Fallout4.esm",
+      "CombinedMesh": 324769019
+    },
+    {
+      "Reference": "021C7B:Fallout4.esm",
+      "CombinedMesh": 324769019
+    },
+    {
+      "Reference": "152D42:Fallout4.esm",
+      "CombinedMesh": 324769019
+    },
+    {
+      "Reference": "152D29:Fallout4.esm",
+      "CombinedMesh": 324769019
+    },
+    {
+      "Reference": "0318F7:Fallout4.esm",
+      "CombinedMesh": 2193514001
+    },
+    {
+      "Reference": "157549:Fallout4.esm",
+      "CombinedMesh": 1805263972
+    },
+    {
+      "Reference": "152D6C:Fallout4.esm",
+      "CombinedMesh": 324769019
+    },
+    {
+      "Reference": "152CC2:Fallout4.esm",
+      "CombinedMesh": 851700405
+    },
+    {
+      "Reference": "021C62:Fallout4.esm",
+      "CombinedMesh": 1735849388
+    },
+    {
+      "Reference": "032321:Fallout4.esm",
+      "CombinedMesh": 2472252667
+    },
+    {
+      "Reference": "152D47:Fallout4.esm",
+      "CombinedMesh": 1642596696
+    },
+    {
+      "Reference": "237F7C:Fallout4.esm",
+      "CombinedMesh": 851700405
+    },
+    {
+      "Reference": "19B396:Fallout4.esm",
+      "CombinedMesh": 1102603630
+    },
+    {
+      "Reference": "152D69:Fallout4.esm",
+      "CombinedMesh": 324769019
+    },
+    {
+      "Reference": "152CC7:Fallout4.esm",
+      "CombinedMesh": 851700405
+    },
+    {
+      "Reference": "19B3A1:Fallout4.esm",
+      "CombinedMesh": 2016520905
+    },
+    {
+      "Reference": "152D35:Fallout4.esm",
+      "CombinedMesh": 324769019
+    },
+    {
+      "Reference": "152D5E:Fallout4.esm",
+      "CombinedMesh": 324769019
+    },
+    {
+      "Reference": "021C7E:Fallout4.esm",
+      "CombinedMesh": 324769019
+    },
+    {
+      "Reference": "19B38F:Fallout4.esm",
+      "CombinedMesh": 1001525887
+    },
+    {
+      "Reference": "15753E:Fallout4.esm",
+      "CombinedMesh": 1805263972
+    },
+    {
+      "Reference": "0318F8:Fallout4.esm",
+      "CombinedMesh": 2176345454
+    },
+    {
+      "Reference": "152D26:Fallout4.esm",
+      "CombinedMesh": 324769019
+    },
+    {
+      "Reference": "152D4D:Fallout4.esm",
+      "CombinedMesh": 324769019
+    },
+    {
+      "Reference": "152D63:Fallout4.esm",
+      "CombinedMesh": 324769019
+    },
+    {
+      "Reference": "15752D:Fallout4.esm",
+      "CombinedMesh": 409061119
+    },
+    {
+      "Reference": "19B39C:Fallout4.esm",
+      "CombinedMesh": 2016520905
+    },
+    {
+      "Reference": "152D3F:Fallout4.esm",
+      "CombinedMesh": 1398510843
+    },
+    {
+      "Reference": "19B3AB:Fallout4.esm",
+      "CombinedMesh": 1598512997
+    },
+    {
+      "Reference": "04850E:Fallout4.esm",
+      "CombinedMesh": 851700405
+    },
+    {
+      "Reference": "0243D6:Fallout4.esm",
+      "CombinedMesh": 2999184053
+    },
+    {
+      "Reference": "152D7A:Fallout4.esm",
+      "CombinedMesh": 1642596696
+    },
+    {
+      "Reference": "152D51:Fallout4.esm",
+      "CombinedMesh": 324769019
+    },
+    {
+      "Reference": "152D3A:Fallout4.esm",
+      "CombinedMesh": 1642596696
+    },
+    {
+      "Reference": "0243D3:Fallout4.esm",
+      "CombinedMesh": 462555487
+    },
+    {
+      "Reference": "152D7F:Fallout4.esm",
+      "CombinedMesh": 1642596696
+    },
+    {
+      "Reference": "03FA82:Fallout4.esm",
+      "CombinedMesh": 568854872
+    },
+    {
+      "Reference": "152D23:Fallout4.esm",
+      "CombinedMesh": 324769019
+    },
+    {
+      "Reference": "152D66:Fallout4.esm",
+      "CombinedMesh": 324769019
+    },
+    {
+      "Reference": "152CC8:Fallout4.esm",
+      "CombinedMesh": 851700405
+    },
+    {
+      "Reference": "157528:Fallout4.esm",
+      "CombinedMesh": 462555487
+    },
+    {
+      "Reference": "021C79:Fallout4.esm",
+      "CombinedMesh": 324769019
+    },
+    {
+      "Reference": "152D77:Fallout4.esm",
+      "CombinedMesh": 324769019
+    },
+    {
+      "Reference": "157539:Fallout4.esm",
+      "CombinedMesh": 1398510843
+    },
+    {
+      "Reference": "19B3A6:Fallout4.esm",
+      "CombinedMesh": 2016520905
+    },
+    {
+      "Reference": "157517:Fallout4.esm",
+      "CombinedMesh": 1642596696
+    },
+    {
+      "Reference": "021C57:Fallout4.esm",
+      "CombinedMesh": 662107564
+    },
+    {
+      "Reference": "152D59:Fallout4.esm",
+      "CombinedMesh": 563641934
+    },
+    {
+      "Reference": "152CC0:Fallout4.esm",
+      "CombinedMesh": 563641934
+    },
+    {
+      "Reference": "152D6E:Fallout4.esm",
+      "CombinedMesh": 324769019
+    },
+    {
+      "Reference": "152D2B:Fallout4.esm",
+      "CombinedMesh": 1398510843
+    },
+    {
+      "Reference": "152D40:Fallout4.esm",
+      "CombinedMesh": 324769019
+    },
+    {
+      "Reference": "19B394:Fallout4.esm",
+      "CombinedMesh": 2016520905
+    },
+    {
+      "Reference": "152CC5:Fallout4.esm",
+      "CombinedMesh": 1925442229
+    },
+    {
+      "Reference": "152D6B:Fallout4.esm",
+      "CombinedMesh": 1398510843
+    },
+    {
+      "Reference": "021C65:Fallout4.esm",
+      "CombinedMesh": 2016520905
+    },
+    {
+      "Reference": "152D45:Fallout4.esm",
+      "CombinedMesh": 1642596696
+    },
+    {
+      "Reference": "04B1A9:Fallout4.esm",
+      "CombinedMesh": 568854872
+    },
+    {
+      "Reference": "021C7C:Fallout4.esm",
+      "CombinedMesh": 324769019
+    },
+    {
+      "Reference": "03A7CA:Fallout4.esm",
+      "CombinedMesh": 1805263972
+    },
+    {
+      "Reference": "20949E:Fallout4.esm",
+      "CombinedMesh": 316928405
+    },
+    {
+      "Reference": "021287:Fallout4.esm",
+      "CombinedMesh": 28861806
+    },
+    {
+      "Reference": "19B38D:Fallout4.esm",
+      "CombinedMesh": 1001525887
+    },
+    {
+      "Reference": "20949C:Fallout4.esm",
+      "CombinedMesh": 462555487
+    },
+    {
+      "Reference": "04D282:Fallout4.esm",
+      "CombinedMesh": 568854872
+    },
+    {
+      "Reference": "19B3A3:Fallout4.esm",
+      "CombinedMesh": 2016520905
+    },
+    {
+      "Reference": "157512:Fallout4.esm",
+      "CombinedMesh": 568854872
+    },
+    {
+      "Reference": "04D283:Fallout4.esm",
+      "CombinedMesh": 731522148
+    },
+    {
+      "Reference": "032054:Fallout4.esm",
+      "CombinedMesh": 3090262729
+    },
+    {
+      "Reference": "0321BD:Fallout4.esm",
+      "CombinedMesh": 28861806
+    },
+    {
+      "Reference": "152D37:Fallout4.esm",
+      "CombinedMesh": 1398510843
+    },
+    {
+      "Reference": "0321BE:Fallout4.esm",
+      "CombinedMesh": 28861806
+    },
+    {
+      "Reference": "152D61:Fallout4.esm",
+      "CombinedMesh": 324769019
+    },
+    {
+      "Reference": "032318:Fallout4.esm",
+      "CombinedMesh": 2472252667
+    },
+    {
+      "Reference": "15752A:Fallout4.esm",
+      "CombinedMesh": 965332903
+    },
+    {
+      "Reference": "152D74:Fallout4.esm",
+      "CombinedMesh": 1398510843
+    },
+    {
+      "Reference": "152D6D:Fallout4.esm",
+      "CombinedMesh": 324769019
+    },
+    {
+      "Reference": "19B39E:Fallout4.esm",
+      "CombinedMesh": 2016520905
+    },
+    {
+      "Reference": "017E02:Fallout4.esm",
+      "CombinedMesh": 1642596696
+    },
+    {
+      "Reference": "0211C0:Fallout4.esm",
+      "CombinedMesh": 534514442
+    },
+    {
+      "Reference": "017E4E:Fallout4.esm",
+      "CombinedMesh": 1642596696
+    },
+    {
+      "Reference": "05074A:Fallout4.esm",
+      "CombinedMesh": 1735849388
+    },
+    {
+      "Reference": "05074B:Fallout4.esm",
+      "CombinedMesh": 662107564
+    },
+    {
+      "Reference": "152D4F:Fallout4.esm",
+      "CombinedMesh": 1398510843
+    },
+    {
+      "Reference": "050750:Fallout4.esm",
+      "CombinedMesh": 28861806
+    },
+    {
+      "Reference": "152D24:Fallout4.esm",
+      "CombinedMesh": 1398510843
+    },
+    {
+      "Reference": "152D4E:Fallout4.esm",
+      "CombinedMesh": 1398510843
+    },
+    {
+      "Reference": "050751:Fallout4.esm",
+      "CombinedMesh": 28861806
+    },
+    {
+      "Reference": "050752:Fallout4.esm",
+      "CombinedMesh": 965332903
+    },
+    {
+      "Reference": "157536:Fallout4.esm",
+      "CombinedMesh": 1398510843
+    },
+    {
+      "Reference": "152D3E:Fallout4.esm",
+      "CombinedMesh": 324769019
+    },
+    {
+      "Reference": "152D78:Fallout4.esm",
+      "CombinedMesh": 324769019
+    },
+    {
+      "Reference": "152D18:Fallout4.esm",
+      "CombinedMesh": 324769019
+    },
+    {
+      "Reference": "152CBD:Fallout4.esm",
+      "CombinedMesh": 324769019
+    },
+    {
+      "Reference": "02133D:Fallout4.esm",
+      "CombinedMesh": 316928405
+    },
+    {
+      "Reference": "0219BB:Fallout4.esm",
+      "CombinedMesh": 2016520905
+    },
+    {
+      "Reference": "152D56:Fallout4.esm",
+      "CombinedMesh": 568854872
+    },
+    {
+      "Reference": "152D19:Fallout4.esm",
+      "CombinedMesh": 324769019
+    },
+    {
+      "Reference": "152D3D:Fallout4.esm",
+      "CombinedMesh": 1642596696
+    },
+    {
+      "Reference": "152D1A:Fallout4.esm",
+      "CombinedMesh": 324769019
+    },
+    {
+      "Reference": "152D1B:Fallout4.esm",
+      "CombinedMesh": 324769019
+    },
+    {
+      "Reference": "19B3A9:Fallout4.esm",
+      "CombinedMesh": 1598512997
+    },
+    {
+      "Reference": "152D1C:Fallout4.esm",
+      "CombinedMesh": 324769019
+    },
+    {
+      "Reference": "152D1E:Fallout4.esm",
+      "CombinedMesh": 324769019
+    },
+    {
+      "Reference": "152D1F:Fallout4.esm",
+      "CombinedMesh": 1398510843
+    },
+    {
+      "Reference": "021C66:Fallout4.esm",
+      "CombinedMesh": 2016520905
+    },
+    {
+      "Reference": "152D2C:Fallout4.esm",
+      "CombinedMesh": 1398510843
+    },
+    {
+      "Reference": "152D2D:Fallout4.esm",
+      "CombinedMesh": 324769019
+    },
+    {
+      "Reference": "152CBF:Fallout4.esm",
+      "CombinedMesh": 1637383758
+    },
+    {
+      "Reference": "152D7D:Fallout4.esm",
+      "CombinedMesh": 1642596696
+    },
+    {
+      "Reference": "152D32:Fallout4.esm",
+      "CombinedMesh": 1642596696
+    },
+    {
+      "Reference": "021316:Fallout4.esm",
+      "CombinedMesh": 1001525887
+    },
+    {
+      "Reference": "152D38:Fallout4.esm",
+      "CombinedMesh": 324769019
+    },
+    {
+      "Reference": "152D48:Fallout4.esm",
+      "CombinedMesh": 1642596696
+    },
+    {
+      "Reference": "152D4C:Fallout4.esm",
+      "CombinedMesh": 1398510843
+    },
+    {
+      "Reference": "19B3AC:Fallout4.esm",
+      "CombinedMesh": 1598512997
+    },
+    {
+      "Reference": "152D50:Fallout4.esm",
+      "CombinedMesh": 1398510843
+    },
+    {
+      "Reference": "152D3C:Fallout4.esm",
+      "CombinedMesh": 1642596696
+    },
+    {
+      "Reference": "152D57:Fallout4.esm",
+      "CombinedMesh": 568854872
+    },
+    {
+      "Reference": "152D5B:Fallout4.esm",
+      "CombinedMesh": 1925442229
+    },
+    {
+      "Reference": "017DFA:Fallout4.esm",
+      "CombinedMesh": 1642596696
+    },
+    {
+      "Reference": "152D6A:Fallout4.esm",
+      "CombinedMesh": 324769019
+    },
+    {
+      "Reference": "152D64:Fallout4.esm",
+      "CombinedMesh": 324769019
+    },
+    {
+      "Reference": "19B39B:Fallout4.esm",
+      "CombinedMesh": 3090262729
+    },
+    {
+      "Reference": "017E03:Fallout4.esm",
+      "CombinedMesh": 1642596696
+    },
+    {
+      "Reference": "152D7C:Fallout4.esm",
+      "CombinedMesh": 1642596696
+    },
+    {
+      "Reference": "166907:Fallout4.esm",
+      "CombinedMesh": 563641934
+    },
+    {
+      "Reference": "166908:Fallout4.esm",
+      "CombinedMesh": 851700405
+    },
+    {
+      "Reference": "1CAF91:Fallout4.esm",
+      "CombinedMesh": 1735849388
+    },
+    {
+      "Reference": "1CAF92:Fallout4.esm",
+      "CombinedMesh": 1735849388
+    },
+    {
+      "Reference": "1CAF93:Fallout4.esm",
+      "CombinedMesh": 1735849388
+    },
+    {
+      "Reference": "152D21:Fallout4.esm",
+      "CombinedMesh": 324769019
+    },
+    {
+      "Reference": "20949D:Fallout4.esm",
+      "CombinedMesh": 462555487
+    },
+    {
+      "Reference": "152D4A:Fallout4.esm",
+      "CombinedMesh": 324769019
+    },
+    {
+      "Reference": "2498DC:Fallout4.esm",
+      "CombinedMesh": 568854872
+    }
+  ],
+  "MajorFlags": [
+    "0x40000"
+  ],
+  "Temporary": [
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000820:SBS - PermaFrostRedRocket.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "0DB83B:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostRedRocket.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "054BAE:Fallout4.esm"
+        }
+      ],
+      "Position": "-69432.54, 80694.2, 7363.115",
+      "Rotation": "0, 0, -0.791043"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000821:SBS - PermaFrostRedRocket.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "1B4ABC:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostRedRocket.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "054BAE:Fallout4.esm"
+        }
+      ],
+      "Position": "-69031.86, 81228.54, 7317.1914",
+      "Rotation": "0, 0, 2.2730777"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000822:SBS - PermaFrostRedRocket.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "1B4ABE:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostRedRocket.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "054BAE:Fallout4.esm"
+        }
+      ],
+      "Position": "-68762.555, 81320.22, 7332.1367",
+      "Rotation": "0, 0, -2.353489"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000823:SBS - PermaFrostRedRocket.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "1B4ABF:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostRedRocket.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "054BAE:Fallout4.esm"
+        }
+      ],
+      "Position": "-68210.93, 80805.35, 7346.1616",
+      "Rotation": "0, 0, -0.83080363"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000824:SBS - PermaFrostRedRocket.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "1B5F15:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostRedRocket.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "054BAE:Fallout4.esm"
+        }
+      ],
+      "Position": "-68401.34, 81151.43, 7332.2695",
+      "Rotation": "0, 0, 3.9281402"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000825:SBS - PermaFrostRedRocket.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "1B4ABA:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostRedRocket.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "054BAE:Fallout4.esm"
+        }
+      ],
+      "Position": "-69215.164, 81054.83, 7336.9272",
+      "Rotation": "0, 0, 2.359121"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000826:SBS - PermaFrostRedRocket.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "1B4ABB:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostRedRocket.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "054BAE:Fallout4.esm"
+        }
+      ],
+      "Position": "-69396.586, 80892.766, 7355.9053",
+      "Rotation": "0, 0, 2.390789"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000827:SBS - PermaFrostRedRocket.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "1B4ABC:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostRedRocket.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "054BAE:Fallout4.esm"
+        }
+      ],
+      "Position": "-69580.34, 80748.64, 7361.589",
+      "Rotation": "0, 0, 2.4018912"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "00082C:SBS - PermaFrostRedRocket.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "0E0B96:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostRedRocket.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "054BAE:Fallout4.esm"
+        }
+      ],
+      "Position": "-69462.83, 79540.44, 7362.0723",
+      "Rotation": "0, 0, -0.810934"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "00082F:SBS - PermaFrostRedRocket.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "000D08:DLCworkshop01.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostRedRocket.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "054BAE:Fallout4.esm"
+        }
+      ],
+      "Position": "-69111.75, 80430.38, 7360.055",
+      "Rotation": "0, 0, 0.7770641"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000830:SBS - PermaFrostRedRocket.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "000D08:DLCworkshop01.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostRedRocket.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "054BAE:Fallout4.esm"
+        }
+      ],
+      "Position": "-69266.05, 80591.13, 7361.1104",
+      "Rotation": "0, 0, 0.7848865"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000833:SBS - PermaFrostRedRocket.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "VirtualMachineAdapter": {
+        "Scripts": [
+          {
+            "Name": "DefaultDisableHavokOnLoad"
+          }
+        ]
+      },
+      "Base": "000918:DLCworkshop01.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostRedRocket.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "054BAE:Fallout4.esm"
+        }
+      ],
+      "Position": "-69374.945, 79635.07, 7438",
+      "Rotation": "0, 0, 0.81980175"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000834:SBS - PermaFrostRedRocket.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "1B4ABC:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostRedRocket.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "054BAE:Fallout4.esm"
+        }
+      ],
+      "Position": "-68278.8, 80546.72, 7340.445",
+      "Rotation": "0, 0, -0.8322568"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000835:SBS - PermaFrostRedRocket.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "1B4AB9:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostRedRocket.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "054BAE:Fallout4.esm"
+        }
+      ],
+      "Position": "-68444.45, 80362.016, 7335.998",
+      "Rotation": "0, 0, 5.4761496"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000836:SBS - PermaFrostRedRocket.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "1B4ABA:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostRedRocket.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "054BAE:Fallout4.esm"
+        }
+      ],
+      "Position": "-68616.74, 80184.82, 7339.3",
+      "Rotation": "0, 0, -0.8276857"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000837:SBS - PermaFrostRedRocket.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "1B4ABC:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostRedRocket.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "054BAE:Fallout4.esm"
+        }
+      ],
+      "Position": "-68776.484, 79996.57, 7352.7603",
+      "Rotation": "0, 0, -0.8899475"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000838:SBS - PermaFrostRedRocket.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "1B4AC1:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostRedRocket.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "054BAE:Fallout4.esm"
+        }
+      ],
+      "Position": "-68937.59, 79818.6, 7351.27",
+      "Rotation": "0, 0, 5.4560027"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000839:SBS - PermaFrostRedRocket.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "1B4ABA:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostRedRocket.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "054BAE:Fallout4.esm"
+        }
+      ],
+      "Position": "-69126.4, 79664.195, 7345.7075",
+      "Rotation": "0, 0, 5.747849"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "00083A:SBS - PermaFrostRedRocket.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "1A90C4:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostRedRocket.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "054BAE:Fallout4.esm"
+        }
+      ],
+      "Position": "-68761.516, 79806.77, 7372.8145",
+      "Rotation": "0, 0, 3.8910768"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "00083B:SBS - PermaFrostRedRocket.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "1A90C4:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostRedRocket.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "054BAE:Fallout4.esm"
+        }
+      ],
+      "Position": "-68906.65, 79653.81, 7365.72",
+      "Rotation": "0, 0, 6.951002"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "00083C:SBS - PermaFrostRedRocket.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "1A90C4:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostRedRocket.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "054BAE:Fallout4.esm"
+        }
+      ],
+      "Position": "-68528.016, 81475.16, 7368.0806",
+      "Rotation": "0, 0, 2.2637959"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "00083D:SBS - PermaFrostRedRocket.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "1A90C4:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostRedRocket.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "054BAE:Fallout4.esm"
+        }
+      ],
+      "Position": "-68084.54, 81041.69, 7371.8306",
+      "Rotation": "0, 0, 5.449574"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000843:SBS - PermaFrostRedRocket.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "0DB83B:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostRedRocket.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "054BAE:Fallout4.esm"
+        }
+      ],
+      "Position": "-68837.4, 80137.83, 7364.63",
+      "Rotation": "0, 0, 2.3177948"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000845:SBS - PermaFrostRedRocket.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "000D08:DLCworkshop01.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostRedRocket.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "054BAE:Fallout4.esm"
+        }
+      ],
+      "Position": "-68952.805, 80278.516, 7359.1035",
+      "Rotation": "0, 0, 0.7756156"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000846:SBS - PermaFrostRedRocket.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "0A46FB:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostRedRocket.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "054BAE:Fallout4.esm"
+        }
+      ],
+      "Position": "-68762.836, 80822.6, 7365.605",
+      "Rotation": "0, 0, 3.1436937"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000847:SBS - PermaFrostRedRocket.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "0E7744:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostRedRocket.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "054BAE:Fallout4.esm"
+        }
+      ],
+      "Position": "-68902.75, 80272.21, 7364.619",
+      "Rotation": "0, 0, 3.7631838"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000848:SBS - PermaFrostRedRocket.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "0E7744:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostRedRocket.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "054BAE:Fallout4.esm"
+        }
+      ],
+      "Position": "-69268.305, 80667.21, 7364.0513",
+      "Rotation": "0, 0, 2.4232635"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000849:SBS - PermaFrostRedRocket.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "0E7745:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostRedRocket.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "054BAE:Fallout4.esm"
+        }
+      ],
+      "Position": "-69182.555, 80583.664, 7368.661",
+      "Rotation": "0, 0, 3.5237007"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "00084A:SBS - PermaFrostRedRocket.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "0E7745:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostRedRocket.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "054BAE:Fallout4.esm"
+        }
+      ],
+      "Position": "-69041.16, 80415.01, 7367.242",
+      "Rotation": "0, 0, 3.464324"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "00084B:SBS - PermaFrostRedRocket.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "09D107:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostRedRocket.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "054BAE:Fallout4.esm"
+        }
+      ],
+      "Position": "-68965.36, 80326.49, 7374.5015",
+      "Rotation": "0, 0, 3.9665127"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "00084C:SBS - PermaFrostRedRocket.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "09D107:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostRedRocket.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "054BAE:Fallout4.esm"
+        }
+      ],
+      "Position": "-69136.195, 80494.805, 7372.272",
+      "Rotation": "0, 0, 2.7015998"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "00084D:SBS - PermaFrostRedRocket.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "09D107:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostRedRocket.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "054BAE:Fallout4.esm"
+        }
+      ],
+      "Position": "-69353.164, 80602.04, 7371.222",
+      "Rotation": "0, 0, 1.5871086"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "00084E:SBS - PermaFrostRedRocket.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "09D107:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostRedRocket.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "054BAE:Fallout4.esm"
+        }
+      ],
+      "Position": "-69274.484, 80539.71, 7372.158",
+      "Rotation": "0, 0, -1.382655"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "00084F:SBS - PermaFrostRedRocket.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "088FAC:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostRedRocket.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "054BAE:Fallout4.esm"
+        }
+      ],
+      "Position": "-69085.19, 80338.2, 7369.721",
+      "Rotation": "0, 0, 1.1608187"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000850:SBS - PermaFrostRedRocket.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "088FAC:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostRedRocket.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "054BAE:Fallout4.esm"
+        }
+      ],
+      "Position": "-69144.14, 80380.92, 7372.423",
+      "Rotation": "0, 0, -1.5235583"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000851:SBS - PermaFrostRedRocket.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "088FAD:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostRedRocket.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "054BAE:Fallout4.esm"
+        }
+      ],
+      "Position": "-68960.42, 80194.62, 7369.0044",
+      "Rotation": "0, 0, 3.1154156"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000852:SBS - PermaFrostRedRocket.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "Base": "088FAD:Fallout4.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostRedRocket.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "054BAE:Fallout4.esm"
+        }
+      ],
+      "Position": "-69008.98, 80260.27, 7371.457",
+      "Rotation": "0, 0, 1.2020509"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000853:SBS - PermaFrostRedRocket.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "VirtualMachineAdapter": {
+        "Scripts": [
+          {
+            "Name": "DefaultDisableHavokOnLoad"
+          }
+        ]
+      },
+      "Base": "000803:SBS - PermaFrostRedRocket.esp",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostRedRocket.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "054BAE:Fallout4.esm"
+        }
+      ],
+      "Position": "-69574.05, 79332.7, 7373.033",
+      "Rotation": "0, 0, -0.7900967"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000854:SBS - PermaFrostRedRocket.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "VirtualMachineAdapter": {
+        "Scripts": [
+          {
+            "Name": "DefaultDisableHavokOnLoad"
+          }
+        ]
+      },
+      "Base": "00080E:SettlerBuiltSettlements.esp",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostRedRocket.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "054BAE:Fallout4.esm"
+        }
+      ],
+      "Position": "-69590.64, 79858.77, 7362.0723",
+      "Rotation": "0, 0, 0.49856684"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "00085A:SBS - PermaFrostRedRocket.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "VirtualMachineAdapter": {
+        "Scripts": [
+          {
+            "Name": "DefaultDisableHavokOnLoad"
+          }
+        ]
+      },
+      "Base": "00080F:SettlerBuiltSettlements.esp",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostRedRocket.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "054BAE:Fallout4.esm"
+        }
+      ],
+      "Position": "-69400.01, 79685.4, 7438",
+      "Rotation": "0, 0, 3.175323"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "00085F:SBS - PermaFrostRedRocket.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "VirtualMachineAdapter": {
+        "Scripts": [
+          {
+            "Name": "DefaultDisableHavokOnLoad"
+          }
+        ]
+      },
+      "Base": "000918:DLCworkshop01.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostRedRocket.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "054BAE:Fallout4.esm"
+        }
+      ],
+      "Position": "-69399.61, 80809.234, 7350.1855",
+      "Rotation": "0, 0, 7.842435"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000860:SBS - PermaFrostRedRocket.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "VirtualMachineAdapter": {
+        "Scripts": [
+          {
+            "Name": "DefaultDisableHavokOnLoad"
+          }
+        ]
+      },
+      "Base": "000918:DLCworkshop01.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostRedRocket.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "054BAE:Fallout4.esm"
+        }
+      ],
+      "Position": "-68714.55, 80185.23, 7353.133",
+      "Rotation": "0, 0, 4.6974816"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000861:SBS - PermaFrostRedRocket.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "VirtualMachineAdapter": {
+        "Scripts": [
+          {
+            "Name": "DefaultDisableHavokOnLoad"
+          }
+        ]
+      },
+      "Base": "000918:DLCworkshop01.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostRedRocket.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "054BAE:Fallout4.esm"
+        }
+      ],
+      "Position": "-68783.23, 81377.64, 7342.618",
+      "Rotation": "0, 0, 8.339213"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "000862:SBS - PermaFrostRedRocket.esp",
+      "MajorRecordFlagsRaw": 2048,
+      "Fallout4MajorRecordFlags": [
+        "InitiallyDisabled"
+      ],
+      "VirtualMachineAdapter": {
+        "Scripts": [
+          {
+            "Name": "DefaultDisableHavokOnLoad"
+          }
+        ]
+      },
+      "Base": "000918:DLCworkshop01.esm",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostRedRocket.esp",
+        "Unknown": "0x000000"
+      },
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "054BA6:Fallout4.esm",
+          "Reference": "054BAE:Fallout4.esm"
+        }
+      ],
+      "Position": "-68167.195, 80823.97, 7351.8125",
+      "Rotation": "0, 0, 4.237111"
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "152D88:Fallout4.esm",
+      "VersionControl": 9510473,
+      "FormVersion": 119,
+      "Base": "03E000:Fallout4.esm",
+      "Scale": 1.03,
+      "Position": "-68446.4, 81526.125, 7354.7837",
+      "Rotation": "0.030750474, 0.113303535, 6.0084133",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostRedRocket.esp",
+        "Flags": [
+          "SetEnableStateToOppositeOfParent"
+        ],
+        "Unknown": "0x000000"
+      }
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "1B86BD:Fallout4.esm",
+      "VersionControl": 3022552,
+      "FormVersion": 130,
+      "Version2": 1,
+      "Base": "194639:Fallout4.esm",
+      "Position": "-68351.54, 81185.59, 7350.9976",
+      "Rotation": "0.013357758, 0.013333307, 3.9229715",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostRedRocket.esp",
+        "Flags": [
+          "SetEnableStateToOppositeOfParent"
+        ],
+        "Unknown": "0x000000"
+      }
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "152D89:Fallout4.esm",
+      "VersionControl": 9510473,
+      "FormVersion": 119,
+      "Base": "05325E:Fallout4.esm",
+      "Scale": 1.05,
+      "Position": "-68341.17, 81599.89, 7377.444",
+      "Rotation": "-0.12434359, 0.061938044, 4.712389",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostRedRocket.esp",
+        "Flags": [
+          "SetEnableStateToOppositeOfParent"
+        ],
+        "Unknown": "0x000000"
+      }
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "03A7C4:Fallout4.esm",
+      "VersionControl": 9510610,
+      "FormVersion": 129,
+      "Version2": 3,
+      "Base": "0211F6:Fallout4.esm",
+      "LinkedReferences": [
+        {
+          "KeywordOrReference": "1C5EDD:Fallout4.esm",
+          "Reference": "03A7C6:Fallout4.esm"
+        }
+      ],
+      "Position": "-69610.66, 79344.85, 7528.943",
+      "Rotation": "0, -0, 2.0831935",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostRedRocket.esp",
+        "Flags": [
+          "SetEnableStateToOppositeOfParent"
+        ],
+        "Unknown": "0x000000"
+      }
+    },
+    {
+      "MutagenObjectType": "PlacedObject",
+      "FormKey": "03A7C3:Fallout4.esm",
+      "VersionControl": 9510610,
+      "FormVersion": 129,
+      "Version2": 4,
+      "Base": "1A5947:Fallout4.esm",
+      "Position": "-69571.89, 79317.086, 7458.1655",
+      "Rotation": "0, -0, 3.2831933",
+      "EnableParent": {
+        "Reference": "000800:SBS - PermaFrostRedRocket.esp",
+        "Flags": [
+          "SetEnableStateToOppositeOfParent"
+        ],
+        "Unknown": "0x000000"
+      }
+    }
+  ]
+}

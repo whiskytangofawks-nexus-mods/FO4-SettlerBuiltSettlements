@@ -1,0 +1,13 @@
+{
+  "SpriggitSource": {
+    "PackageName": "Spriggit.Json.Fallout4",
+    "Version": "0.42.0"
+  },
+  "ModKey": "SBS - PermaFrostRedRocket.esp",
+  "GameRelease": "Fallout4",
+  "ModHeader": {
+    "Flags": [
+      "Small"
+    ]
+  }
+}

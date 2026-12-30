@@ -1,0 +1,72 @@
+{
+  "FormKey": "000803:SBS - PermaFrostRedRocket.esp",
+  "VersionControl": 79108,
+  "EditorID": "Prewar_Fancy_Bureau01_empty",
+  "Version2": 12,
+  "ObjectBounds": {
+    "First": "-33, -51, -10",
+    "Second": "26, 51, 212"
+  },
+  "PreviewTransform": "0F78F4:Fallout4.esm",
+  "Name": {
+    "TargetLanguage": "English",
+    "Values": [
+      {
+        "Language": "English",
+        "String": "Bureau"
+      },
+      {
+        "Language": "German",
+        "String": "Büro"
+      },
+      {
+        "Language": "Italian",
+        "String": "Credenza"
+      },
+      {
+        "Language": "Spanish",
+        "String": "Cómoda"
+      },
+      {
+        "Language": "Spanish_Mexico",
+        "String": "Cómoda"
+      },
+      {
+        "Language": "French",
+        "String": "Bureau"
+      },
+      {
+        "Language": "Polish",
+        "String": "Komoda"
+      },
+      {
+        "Language": "Portuguese_Brazil",
+        "String": "Agência"
+      },
+      {
+        "Language": "Chinese",
+        "String": "衣櫥"
+      },
+      {
+        "Language": "Russian",
+        "String": "Бюро"
+      },
+      {
+        "Language": "Japanese",
+        "String": "寝室用たんす"
+      }
+    ]
+  },
+  "Model": {
+    "File": "SetDressing\\WoodFurnitureFancy\\FancyBureau01.nif",
+    "Data": "0x04000000040000000000000002000000010000005D9A8B38646473000BD8000284F68D5B646473000BD800029A1F58BB646473000BD800029ADEFF7E646473001CDB88C5ADE10AEB6267736DC23D6406"
+  },
+  "Flags": [
+    "Respawns"
+  ],
+  "Keywords": [
+    "249FC6:Fallout4.esm"
+  ],
+  "OpenSound": "22BC3A:Fallout4.esm",
+  "CloseSound": "22BC3B:Fallout4.esm"
+}

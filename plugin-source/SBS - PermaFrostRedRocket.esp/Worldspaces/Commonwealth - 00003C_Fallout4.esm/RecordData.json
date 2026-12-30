@@ -1,0 +1,11 @@
+{
+  "FormKey": "00003C:Fallout4.esm",
+  "EditorID": "Commonwealth",
+  "MajorRecordFlagsRaw": 16384,
+  "Fallout4MajorRecordFlags": [
+    "0x4000"
+  ],
+  "MajorFlags": [
+    "PartialForm"
+  ]
+}
